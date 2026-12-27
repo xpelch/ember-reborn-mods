@@ -1,0 +1,25 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "gen4-learnsets",
+    "version": "1.0.0",
+    "name": {
+      "en": "Gen 4 Learnsets",
+      "fr": "Capacites par niveau Gen 4"
+    },
+    "description": {
+      "en": "Gen 4 level-up moves for all 386 Pokemon.",
+      "fr": "Capacites Gen 4 apprises par niveau pour les 386 Pokemon."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-mechanics"
+    ]
+  },
+  "trainers": []
+}

@@ -2,11 +2,12 @@
   "schema_version": 1,
   "id": "firered-deluxe",
   "name": "FireRed Deluxe",
-  "description": "Explicit load-order stack combining Gen 4 mechanics, Gen 4 cross-gen evolutions, and FireRed Deluxe campaign balance.",
+  "description": "Explicit load-order stack combining Gen 4 mechanics, Gen 4 cross-gen evolutions, Gen 4 learnsets, and FireRed Deluxe campaign balance.",
   "game": "pokemon:game/firered",
   "mods": [
     "gen4-mechanics",
     "gen4-crossgen-evos",
+    "gen4-learnsets",
     "firered-deluxe"
   ]
 }

@@ -4,7 +4,7 @@
   "format_version": 3,
   "mod": {
     "id": "firered-deluxe",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "name": {
       "en": "FireRed Deluxe",
       "fr": "FireRed Deluxe"
@@ -19,7 +19,8 @@
     "game": "pokemon:game/firered",
     "requires": [
       "gen4-mechanics",
-      "gen4-crossgen-evos"
+      "gen4-crossgen-evos",
+      "gen4-learnsets"
     ]
   },
   "trainers": []
