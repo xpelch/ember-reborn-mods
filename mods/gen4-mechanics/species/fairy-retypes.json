@@ -1,0 +1,610 @@
+[
+  {
+    "id": "pokemon:species/azumarill",
+    "types": [
+      "pokemon:type/water",
+      "gen4-mechanics:type/fairy"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/water-gun"
+      },
+      {
+        "level": 3,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/water-gun"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/rollout"
+      },
+      {
+        "level": 18,
+        "move": "gen4-mechanics:move/aqua-jet"
+      },
+      {
+        "level": 24,
+        "move": "pokemon:move/bubble-beam"
+      },
+      {
+        "level": 29,
+        "move": "gen4-mechanics:move/play-rough"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/double-edge"
+      },
+      {
+        "level": 40,
+        "move": "gen4-mechanics:move/aqua-tail"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/rain-dance"
+      },
+      {
+        "level": 57,
+        "move": "pokemon:move/hydro-pump"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/azurill",
+    "types": [
+      "pokemon:type/normal",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/clefable",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/magic-guard"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/disarming-voice"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/moonblast"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-slap"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/metronome"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/minimize"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/sing"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/clefairy",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/magic-guard"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/growl"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/pound"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/encore"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/sing"
+      },
+      {
+        "level": 11,
+        "move": "gen4-mechanics:move/disarming-voice"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/double-slap"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/follow-me"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/minimize"
+      },
+      {
+        "level": 23,
+        "move": "gen4-mechanics:move/draining-kiss"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/metronome"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/cosmic-power"
+      },
+      {
+        "level": 35,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 37,
+        "move": "pokemon:move/moonlight"
+      },
+      {
+        "level": 41,
+        "move": "pokemon:move/light-screen"
+      },
+      {
+        "level": 43,
+        "move": "gen4-mechanics:move/moonblast"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/meteor-mash"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/cleffa",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/magic-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/gardevoir",
+    "types": [
+      "pokemon:type/psychic",
+      "gen4-mechanics:type/fairy"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/moonblast"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/confusion"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/growl"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/teleport"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/confusion"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 14,
+        "move": "gen4-mechanics:move/disarming-voice"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/teleport"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/calm-mind"
+      },
+      {
+        "level": 23,
+        "move": "gen4-mechanics:move/draining-kiss"
+      },
+      {
+        "level": 26,
+        "move": "pokemon:move/psychic"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/imprison"
+      },
+      {
+        "level": 37,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 42,
+        "move": "pokemon:move/future-sight"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/moonblast"
+      },
+      {
+        "level": 51,
+        "move": "pokemon:move/hypnosis"
+      },
+      {
+        "level": 60,
+        "move": "pokemon:move/dream-eater"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/granbull",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/intimidate",
+      "gen4-mechanics:ability/quick-feet"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/fire-fang"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/ice-fang"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/thunder-fang"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/scary-face"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/charm"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/bite"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/lick"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/roar"
+      },
+      {
+        "level": 33,
+        "move": "gen4-mechanics:move/play-rough"
+      },
+      {
+        "level": 38,
+        "move": "pokemon:move/rage"
+      },
+      {
+        "level": 49,
+        "move": "pokemon:move/take-down"
+      },
+      {
+        "level": 61,
+        "move": "pokemon:move/crunch"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/igglybuff",
+    "types": [
+      "pokemon:type/normal",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/jigglypuff",
+    "types": [
+      "pokemon:type/normal",
+      "gen4-mechanics:type/fairy"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/sing"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/pound"
+      },
+      {
+        "level": 11,
+        "move": "gen4-mechanics:move/disarming-voice"
+      },
+      {
+        "level": 14,
+        "move": "pokemon:move/disable"
+      },
+      {
+        "level": 16,
+        "move": "gen4-mechanics:move/baby-doll-eyes"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/rollout"
+      },
+      {
+        "level": 24,
+        "move": "pokemon:move/double-slap"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/rest"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/body-slam"
+      },
+      {
+        "level": 36,
+        "move": "gen4-mechanics:move/play-rough"
+      },
+      {
+        "level": 39,
+        "move": "pokemon:move/mimic"
+      },
+      {
+        "level": 41,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 44,
+        "move": "pokemon:move/hyper-voice"
+      },
+      {
+        "level": 49,
+        "move": "pokemon:move/double-edge"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/kirlia",
+    "types": [
+      "pokemon:type/psychic",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/marill",
+    "types": [
+      "pokemon:type/water",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/mawile",
+    "types": [
+      "pokemon:type/steel",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/mr-mime",
+    "types": [
+      "pokemon:type/psychic",
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/soundproof",
+      "gen4-mechanics:ability/filter"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/barrier"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/confusion"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/substitute"
+      },
+      {
+        "level": 10,
+        "move": "gen4-mechanics:move/fairy-wind"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/meditate"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/double-slap"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/light-screen"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/reflect"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/magical-leaf"
+      },
+      {
+        "level": 26,
+        "move": "pokemon:move/encore"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/psybeam"
+      },
+      {
+        "level": 31,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/recycle"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/trick"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/role-play"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/psychic"
+      },
+      {
+        "level": 45,
+        "move": "gen4-mechanics:move/moonblast"
+      },
+      {
+        "level": 47,
+        "move": "pokemon:move/baton-pass"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/safeguard"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/ralts",
+    "types": [
+      "pokemon:type/psychic",
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/snubbull",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/togepi",
+    "types": [
+      "gen4-mechanics:type/fairy"
+    ]
+  },
+  {
+    "id": "pokemon:species/togetic",
+    "types": [
+      "gen4-mechanics:type/fairy",
+      "pokemon:type/flying"
+    ]
+  },
+  {
+    "id": "pokemon:species/wigglytuff",
+    "types": [
+      "pokemon:type/normal",
+      "gen4-mechanics:type/fairy"
+    ],
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/frisk"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/play-rough"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/disable"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-slap"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/hyper-voice"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/sing"
+      }
+    ]
+  }
+]

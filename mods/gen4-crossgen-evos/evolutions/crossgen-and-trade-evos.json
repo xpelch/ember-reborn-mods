@@ -1,0 +1,270 @@
+[
+  {
+    "from": "pokemon:species/electabuzz",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/electirizer",
+    "into": "gen4-crossgen-evos:species/electivire"
+  },
+  {
+    "from": "pokemon:species/magmar",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/magmarizer",
+    "into": "gen4-crossgen-evos:species/magmortar"
+  },
+  {
+    "from": "pokemon:species/rhydon",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/protector",
+    "into": "gen4-crossgen-evos:species/rhyperior"
+  },
+  {
+    "from": "pokemon:species/magneton",
+    "method": "level",
+    "level": 1,
+    "map": "pokemon:map/power-plant",
+    "into": "gen4-crossgen-evos:species/magnezone"
+  },
+  {
+    "from": "pokemon:species/magneton",
+    "method": "item",
+    "item": "pokemon:item/thunder-stone",
+    "into": "gen4-crossgen-evos:species/magnezone"
+  },
+  {
+    "from": "pokemon:species/tangela",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/ancient-power",
+    "into": "gen4-crossgen-evos:species/tangrowth"
+  },
+  {
+    "from": "pokemon:species/lickitung",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/rollout",
+    "into": "gen4-crossgen-evos:species/lickilicky"
+  },
+  {
+    "from": "pokemon:species/porygon2",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dubious-disc",
+    "into": "gen4-crossgen-evos:species/porygon-z"
+  },
+  {
+    "from": "pokemon:species/eevee",
+    "method": "item",
+    "item": "pokemon:item/leaf-stone",
+    "into": "gen4-crossgen-evos:species/leafeon"
+  },
+  {
+    "from": "pokemon:species/eevee",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/ice-stone",
+    "into": "gen4-crossgen-evos:species/glaceon"
+  },
+  {
+    "from": "pokemon:species/eevee",
+    "method": "level",
+    "level": 1,
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "into": "gen4-crossgen-evos:species/glaceon"
+  },
+  {
+    "from": "pokemon:species/sneasel",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/razor-claw",
+    "into": "gen4-crossgen-evos:species/weavile"
+  },
+  {
+    "from": "pokemon:species/murkrow",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dusk-stone",
+    "into": "gen4-crossgen-evos:species/honchkrow"
+  },
+  {
+    "from": "pokemon:species/misdreavus",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dusk-stone",
+    "into": "gen4-crossgen-evos:species/mismagius"
+  },
+  {
+    "from": "pokemon:species/togetic",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/shiny-stone",
+    "into": "gen4-crossgen-evos:species/togekiss"
+  },
+  {
+    "from": "pokemon:species/gligar",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/razor-fang",
+    "into": "gen4-crossgen-evos:species/gliscor"
+  },
+  {
+    "from": "pokemon:species/piloswine",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/ancient-power",
+    "into": "gen4-crossgen-evos:species/mamoswine"
+  },
+  {
+    "from": "pokemon:species/yanma",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/ancient-power",
+    "into": "gen4-crossgen-evos:species/yanmega"
+  },
+  {
+    "from": "pokemon:species/aipom",
+    "method": "level",
+    "level": 32,
+    "into": "gen4-crossgen-evos:species/ambipom"
+  },
+  {
+    "from": "pokemon:species/kirlia",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dawn-stone",
+    "gender": "male",
+    "into": "gen4-crossgen-evos:species/gallade"
+  },
+  {
+    "from": "pokemon:species/snorunt",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dawn-stone",
+    "gender": "female",
+    "into": "gen4-crossgen-evos:species/froslass"
+  },
+  {
+    "from": "pokemon:species/kadabra",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "into": "pokemon:species/alakazam",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/machoke",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "into": "pokemon:species/machamp",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/graveler",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "into": "pokemon:species/golem",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/haunter",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "into": "pokemon:species/gengar",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/poliwhirl",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/kings-rock",
+    "into": "pokemon:species/politoed",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/slowpoke",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/kings-rock",
+    "into": "pokemon:species/slowking",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/onix",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/metal-coat",
+    "into": "pokemon:species/steelix",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/scyther",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/metal-coat",
+    "into": "pokemon:species/scizor",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/seadra",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/dragon-scale",
+    "into": "pokemon:species/kingdra",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/porygon",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/up-grade",
+    "into": "pokemon:species/porygon2",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/clamperl",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/deep-sea-tooth",
+    "into": "pokemon:species/huntail",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/clamperl",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "held_item": "pokemon:item/deep-sea-scale",
+    "into": "pokemon:species/gorebyss",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/golbat",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/crobat",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/chansey",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/blissey",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/gloom",
+    "method": "item",
+    "item": "pokemon:item/sun-stone",
+    "into": "pokemon:species/bellossom",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/togepi",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/togetic",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/eevee",
+    "method": "item",
+    "item": "pokemon:item/sun-stone",
+    "into": "pokemon:species/espeon",
+    "replace": true
+  },
+  {
+    "from": "pokemon:species/eevee",
+    "method": "item",
+    "item": "pokemon:item/moon-stone",
+    "into": "pokemon:species/umbreon",
+    "replace": true
+  }
+]

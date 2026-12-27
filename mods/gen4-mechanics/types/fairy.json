@@ -1,0 +1,76 @@
+[
+  {
+    "id": "gen4-mechanics:type/fairy",
+    "name": {
+      "en": "FAIRY",
+      "fr": "FÉE"
+    },
+    "damage_class": "special",
+    "color": "#EE99AC",
+    "offensive_matchups": [
+      {
+        "type": "pokemon:type/dark",
+        "multiplier": "super_effective"
+      },
+      {
+        "type": "pokemon:type/dragon",
+        "multiplier": "super_effective"
+      },
+      {
+        "type": "pokemon:type/fighting",
+        "multiplier": "super_effective"
+      },
+      {
+        "type": "pokemon:type/fire",
+        "multiplier": "not_very_effective"
+      },
+      {
+        "type": "pokemon:type/poison",
+        "multiplier": "not_very_effective"
+      },
+      {
+        "type": "pokemon:type/steel",
+        "multiplier": "not_very_effective"
+      }
+    ],
+    "defensive_matchups": [
+      {
+        "type": "pokemon:type/bug",
+        "multiplier": "not_very_effective"
+      },
+      {
+        "type": "pokemon:type/dark",
+        "multiplier": "not_very_effective"
+      },
+      {
+        "type": "pokemon:type/dragon",
+        "multiplier": "immune"
+      },
+      {
+        "type": "pokemon:type/fighting",
+        "multiplier": "not_very_effective"
+      },
+      {
+        "type": "pokemon:type/poison",
+        "multiplier": "super_effective"
+      },
+      {
+        "type": "pokemon:type/steel",
+        "multiplier": "super_effective"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:type/steel",
+    "defensive_matchups": [
+      {
+        "type": "pokemon:type/dark",
+        "multiplier": "neutral"
+      },
+      {
+        "type": "pokemon:type/ghost",
+        "multiplier": "neutral"
+      }
+    ]
+  }
+]

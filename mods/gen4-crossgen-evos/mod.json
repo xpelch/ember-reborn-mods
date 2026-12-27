@@ -1,0 +1,26 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "gen4-crossgen-evos",
+    "version": "1.1.0",
+    "name": {
+      "en": "Gen 4 Cross-Gen Evolutions",
+      "fr": "Evolutions inter-generations Gen 4"
+    },
+    "description": {
+      "en": "Kanto and Johto Gen 4 cross-gen evolutions and trade-evolution replacements.",
+      "fr": "Evolutions inter-generations Gen 4 de Kanto/Johto et remplacements des evolutions par echange."
+    },
+    "authors": [
+      "xpelch",
+      "RHH (Rom Hacking Hideout) - sprites, cries, item icons"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-mechanics"
+    ]
+  },
+  "trainers": []
+}

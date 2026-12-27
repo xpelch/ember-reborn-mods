@@ -1,0 +1,286 @@
+[
+  {
+    "id": "pokemon:species/tangela",
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/constrict"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/ingrain"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/sleep-powder"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/absorb"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/growth"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/poison-powder"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/vine-whip"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/bind"
+      },
+      {
+        "level": 26,
+        "move": "pokemon:move/mega-drain"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/stun-spore"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/giga-drain"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/slam"
+      },
+      {
+        "level": 47,
+        "move": "pokemon:move/tickle"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/body-slam"
+      },
+      {
+        "level": 54,
+        "move": "pokemon:move/solar-beam"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/lickitung",
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/lick"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/wrap"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/stomp"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/disable"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/slam"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/rollout"
+      },
+      {
+        "level": 37,
+        "move": "pokemon:move/mimic"
+      },
+      {
+        "level": 41,
+        "move": "pokemon:move/refresh"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 49,
+        "move": "pokemon:move/solar-beam"
+      },
+      {
+        "level": 53,
+        "move": "pokemon:move/body-slam"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/yanma",
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/foresight"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 14,
+        "move": "pokemon:move/sonic-boom"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/detect"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 27,
+        "move": "pokemon:move/uproar"
+      },
+      {
+        "level": 30,
+        "move": "pokemon:move/pursuit"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 38,
+        "move": "pokemon:move/hypnosis"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/wing-attack"
+      },
+      {
+        "level": 46,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 49,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 54,
+        "move": "pokemon:move/aerial-ace"
+      },
+      {
+        "level": 57,
+        "move": "pokemon:move/signal-beam"
+      }
+    ]
+  },
+  {
+    "id": "pokemon:species/piloswine",
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/mud-sport"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/odor-sleuth"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/peck"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/powder-snow"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/mud-sport"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/powder-snow"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/mud-slap"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/endure"
+      },
+      {
+        "level": 20,
+        "move": "pokemon:move/mud-shot"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/icy-wind"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/aurora-beam"
+      },
+      {
+        "level": 32,
+        "move": "pokemon:move/take-down"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/fury-attack"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/earthquake"
+      },
+      {
+        "level": 48,
+        "move": "pokemon:move/mist"
+      },
+      {
+        "level": 56,
+        "move": "pokemon:move/blizzard"
+      },
+      {
+        "level": 65,
+        "move": "pokemon:move/amnesia"
+      }
+    ]
+  }
+]

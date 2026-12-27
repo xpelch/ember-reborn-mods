@@ -1,0 +1,2659 @@
+[
+  {
+    "id": "gen4-mechanics:move/air-slash",
+    "like": "pokemon:move/extrasensory",
+    "name": {
+      "en": "AIR SLASH",
+      "fr": "LAME D'AIR"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 75,
+    "accuracy": 95,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/air-cutter",
+    "description": {
+      "en": "Attacks with a\nblade of air that\nmay make the foe\nflinch.",
+      "fr": "Une lame d'air qui\npeut apeurer\nl'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/aqua-jet",
+    "like": "pokemon:move/quick-attack",
+    "name": {
+      "en": "AQUA JET",
+      "fr": "AQUA-JET"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 40,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/waterfall",
+    "description": {
+      "en": "Lunges at the foe\nat blinding speed.\nAlways strikes\nfirst.",
+      "fr": "Fonce sur l'ennemi.\nFrappe toujours en\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/aqua-tail",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "AQUA TAIL",
+      "fr": "HYDROQUEUE"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 90,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/waterfall",
+    "description": {
+      "en": "Swings its tail as\nif it were a\nvicious wave in a\nstorm.",
+      "fr": "Frappe l'ennemi\navec sa queue telle\nune vague furieuse."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/attack-order",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "ATTACK ORDER",
+      "fr": "APPEL ATTAK"
+    },
+    "type": "pokemon:type/bug",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 90,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/pin-missile",
+    "description": {
+      "en": "Calls out its\nunderlings to\npummel the foe.\nHigh crit ratio.",
+      "fr": "Appelle ses sbires\npour attaquer. Taux\nde critique élevé."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/aura-sphere",
+    "like": "pokemon:move/shock-wave",
+    "name": {
+      "en": "AURA SPHERE",
+      "fr": "AURA SPHERE"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 80,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/aura-sphere",
+    "description": {
+      "en": "Looses a blast of\naura power. This\nattack never\nmisses.",
+      "fr": "Projette une sphère\nd'aura qui n'échoue\njamais."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/avalanche",
+    "like": "pokemon:move/revenge",
+    "name": {
+      "en": "AVALANCHE",
+      "fr": "AVALANCHE"
+    },
+    "type": "pokemon:type/ice",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 60,
+    "accuracy": 100,
+    "priority": -4,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/ice-ball",
+    "description": {
+      "en": "An icy attack that\ndoubles in power if\nhit by the foe.",
+      "fr": "Une attaque glacée\ndeux fois plus\nforte si blessé\navant."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/baby-doll-eyes",
+    "like": "pokemon:move/growl",
+    "name": {
+      "en": "BABYDOLL EYE",
+      "fr": "REGARD TOUCH"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "status",
+    "pp": 30,
+    "accuracy": 100,
+    "priority": 1,
+    "target": "selected_opponent",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "magic_coat_reflectable"
+    ],
+    "animation": "gen4-mechanics:animation/baby-doll-eyes",
+    "description": {
+      "en": "Stares with cute\neyes, lowering\nfoe's ATTACK.\nStrikes first.",
+      "fr": "Regard\nattendrissant qui\nbaisse l'ATTAQUE.\nFrappe en premier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/boomburst",
+    "like": "pokemon:move/hyper-voice",
+    "name": {
+      "en": "BOOMBURST",
+      "fr": "BANG SONIC"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 140,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/hyper-voice",
+    "description": {
+      "en": "Attacks everything\naround with an\nexplosively loud\nsound.",
+      "fr": "Un vacarme explosif\nqui blesse tous les\nPokémon autour."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/brave-bird",
+    "like": "pokemon:move/double-edge",
+    "name": {
+      "en": "BRAVE BIRD",
+      "fr": "RAPACE"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 3,
+      "basis": "damage_dealt"
+    },
+    "animation": "pokemon:move/sky-attack",
+    "description": {
+      "en": "Charges in a\nlow-altitude dive.\nAlso damages the\nuser.",
+      "fr": "Charge en piqué à\npleine vitesse.\nBlesse aussi le\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/brine",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "BRINE",
+      "fr": "SAUMURE"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 65,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "target_hp_threshold",
+      "threshold_numerator": 1,
+      "threshold_denominator": 2
+    },
+    "animation": "pokemon:move/water-pulse",
+    "description": {
+      "en": "If the foe's HP is\nhalf or less, this\nmove deals double\ndamage.",
+      "fr": "Double de puissance\nsi l'ennemi a moins\nde la moitié des\nPV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/bug-buzz",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "BUG BUZZ",
+      "fr": "BOURDON"
+    },
+    "type": "pokemon:type/bug",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 90,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/hyper-voice",
+    "description": {
+      "en": "Vibrates its wings\nto create a wave.\nMay lower SP. DEF.",
+      "fr": "Une onde sonore\nvibrante qui peut\nbaisser la\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/bulldoze",
+    "like": "pokemon:move/icy-wind",
+    "name": {
+      "en": "BULLDOZE",
+      "fr": "PIETISOL"
+    },
+    "type": "pokemon:type/ground",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 60,
+    "accuracy": 100,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/earthquake",
+    "description": {
+      "en": "Stomps down on the\nground to damage\nall and lower\nSPEED.",
+      "fr": "Piétine le sol pour\nblesser tous et\nbaisser la VITESSE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/bullet-punch",
+    "like": "pokemon:move/mach-punch",
+    "name": {
+      "en": "BULLET PUNCH",
+      "fr": "PISTO-POING"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "physical",
+    "pp": 30,
+    "power": 40,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ],
+    "animation": "pokemon:move/meteor-mash",
+    "description": {
+      "en": "Strikes with tough\npunches as fast as\nbullets. Strikes\nfirst.",
+      "fr": "Des coups aussi\nrapides que des\nballes. Frappe en\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/charge-beam",
+    "like": "pokemon:move/metal-claw",
+    "name": {
+      "en": "CHARGE BEAM",
+      "fr": "RAYON CHARGE"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 50,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "user_stats": {
+      "stats": [
+        "special_attack"
+      ],
+      "stages": 1
+    },
+    "chance": 70,
+    "animation": "pokemon:move/shock-wave",
+    "description": {
+      "en": "Fires a\nconcentrated bundle\nof electricity. May\nraise SP. ATK.",
+      "fr": "Un rayon électrique\nqui peut monter\nl'ATQ. SPE. du\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/close-combat",
+    "like": "pokemon:move/superpower",
+    "name": {
+      "en": "CLOSE COMBAT",
+      "fr": "CLOSE COMBAT"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "user_stats": {
+      "stats": [
+        "defense",
+        "special_defense"
+      ],
+      "stages": 1
+    },
+    "animation": "gen4-mechanics:animation/close-combat",
+    "description": {
+      "en": "Fights up close\nwithout guarding.\nLowers DEFENSE and\nSP. DEF.",
+      "fr": "Assaut sans\nretenue. Baisse la\nDEFENSE et la\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/cross-poison",
+    "like": "pokemon:move/poison-tail",
+    "name": {
+      "en": "CROSS POISON",
+      "fr": "POISON-CROIX"
+    },
+    "type": "pokemon:type/poison",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/poison-tail",
+    "description": {
+      "en": "A slashing attack\nwith a high crit\nratio. May also\npoison.",
+      "fr": "Entaille venimeuse\nà haut critique.\nPeut empoisonner."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/crush-grip",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "CRUSH GRIP",
+      "fr": "PRESSE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "target_hp_ratio",
+      "minimum_power": 1,
+      "power_offset": 1
+    },
+    "animation": "pokemon:move/strength",
+    "description": {
+      "en": "Crushes the foe\nwith great force.\nStronger at high\nfoe HP.",
+      "fr": "Écrase l'ennemi.\nPlus puissante si\nses PV sont élevés."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dark-pulse",
+    "like": "pokemon:move/extrasensory",
+    "name": {
+      "en": "DARK PULSE",
+      "fr": "VIBROBSCUR"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 20,
+    "animation": "gen4-mechanics:animation/dark-pulse",
+    "description": {
+      "en": "Releases a horrible\naura imbued with\ndark thoughts. May\nflinch.",
+      "fr": "Libère une aura\nsinistre qui peut\napeurer l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dark-void",
+    "like": "pokemon:move/lovely-kiss",
+    "name": {
+      "en": "DARK VOID",
+      "fr": "TROU NOIR"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "status",
+    "pp": 10,
+    "accuracy": 80,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "magic_coat_reflectable"
+    ],
+    "animation": "gen4-mechanics:animation/dark-pulse",
+    "description": {
+      "en": "Drags the foes into\na world of total\ndarkness, causing\nsleep.",
+      "fr": "Plonge les ennemis\ndans les ténèbres\npour les endormir."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dazzling-gleam",
+    "like": "pokemon:move/surf",
+    "name": {
+      "en": "DAZZLE GLEAM",
+      "fr": "ECLAT MAGIK"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 80,
+    "accuracy": 100,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/dazzling-gleam",
+    "description": {
+      "en": "Damages opposing\nPokémon by emitting\na powerful flash.",
+      "fr": "Inflige des dégâts\naux ennemis par un\nflash éblouissant."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/disarming-voice",
+    "like": "pokemon:move/swift",
+    "name": {
+      "en": "DISARM VOICE",
+      "fr": "VOIX ENJOL."
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 40,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/disarming-voice",
+    "description": {
+      "en": "Lets out a charming\ncry that deals\ndamage and never\nmisses.",
+      "fr": "Un cri enchanteur\nqui blesse l'ennemi\nsans jamais rater."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/discharge",
+    "like": "pokemon:move/thunderbolt",
+    "name": {
+      "en": "DISCHARGE",
+      "fr": "COUP D'JUS"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/thunderbolt",
+    "description": {
+      "en": "A flare of\nelectricity strikes\nall around. May\nparalyze.",
+      "fr": "Un arc électrique\nfrappe tous les\nPokémon. Peut\nparalyser."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/double-hit",
+    "like": "pokemon:move/double-kick",
+    "name": {
+      "en": "DOUBLE HIT",
+      "fr": "COUP DOUBLE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 35,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/double-slap",
+    "description": {
+      "en": "Slams the foe with\na tail or the like.\nHits twice in a\nrow.",
+      "fr": "Frappe l'ennemi\ndeux fois de suite\navec violence."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/draco-meteor",
+    "like": "pokemon:move/overheat",
+    "name": {
+      "en": "DRACO METEOR",
+      "fr": "DRACOMETEOR"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 130,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "user_stats": {
+      "stats": [
+        "special_attack"
+      ],
+      "stages": 2
+    },
+    "animation": "gen4-mechanics:animation/draco-meteor",
+    "description": {
+      "en": "Comets are summoned\nfrom the sky.\nHarshly lowers\nSP. ATK.",
+      "fr": "Fait pleuvoir des\ncomètes. Baisse\nfortement\nl'ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dragon-pulse",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "DRAGON PULSE",
+      "fr": "DRACOCHOC"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 85,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/dragon-breath",
+    "description": {
+      "en": "Attacks the foe\nwith a shock wave\ngenerated from its\nmouth.",
+      "fr": "Envoie une onde de\nchoc draconique sur\nl'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dragon-rush",
+    "like": "pokemon:move/headbutt",
+    "name": {
+      "en": "DRAGON RUSH",
+      "fr": "DRACOCHARGE"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 100,
+    "accuracy": 75,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 20,
+    "animation": "pokemon:move/outrage",
+    "description": {
+      "en": "Tackles the foe\nwhile exhibiting\nmalice. May cause\nflinching.",
+      "fr": "Charge l'ennemi\navec fureur. Peut\nl'apeurer."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/drain-punch",
+    "like": "pokemon:move/giga-drain",
+    "name": {
+      "en": "DRAIN PUNCH",
+      "fr": "VAMPIPOING"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 75,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ],
+    "animation": "pokemon:move/mega-punch",
+    "description": {
+      "en": "An energy-draining\npunch that restores\nhalf the damage\ndealt.",
+      "fr": "Un coup de poing\nqui restaure la\nmoitié des dégâts."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/draining-kiss",
+    "like": "pokemon:move/giga-drain",
+    "name": {
+      "en": "DRAIN KISS",
+      "fr": "VAMPIBAISER"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 50,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "animation": "gen4-mechanics:animation/draining-kiss",
+    "description": {
+      "en": "Steals the foe's\nenergy with a kiss,\nrestoring user's\nHP.",
+      "fr": "Un baiser qui\ndraine l'énergie et\nrestaure les PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/drill-run",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "DRILL RUN",
+      "fr": "TUNNELIER"
+    },
+    "type": "pokemon:type/ground",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 80,
+    "accuracy": 95,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/horn-drill",
+    "description": {
+      "en": "Crashes into the\nfoe while rotating\nlike a drill. High\ncrit.",
+      "fr": "Fonce en tournoyant\ntelle une foreuse.\nHaut critique."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/dual-chop",
+    "like": "pokemon:move/double-kick",
+    "name": {
+      "en": "DUAL CHOP",
+      "fr": "DOUBLE BAFFE"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 40,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/dragon-claw",
+    "description": {
+      "en": "Strikes the foe\nwith brutal\nstrikes. Hits twice\nin a row.",
+      "fr": "Assène deux coups\nbrutaux consécutifs\nà l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/earth-power",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "EARTH POWER",
+      "fr": "TELLURIFORCE"
+    },
+    "type": "pokemon:type/ground",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 90,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/earthquake",
+    "description": {
+      "en": "Makes the ground\nunder the foe\nerupt. May lower\nSP. DEF.",
+      "fr": "Fait trembler le\nsol sous l'ennemi.\nPeut baisser\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/electroweb",
+    "like": "pokemon:move/icy-wind",
+    "name": {
+      "en": "ELECTROWEB",
+      "fr": "TOILE ELEK"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 55,
+    "accuracy": 95,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/thunder-wave",
+    "description": {
+      "en": "Captures and\nattacks foes with\nan electric net.\nLowers SPEED.",
+      "fr": "Capture les ennemis\ndans une toile qui\nbaisse la VITESSE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/energy-ball",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "ENERGY BALL",
+      "fr": "ECO-SPHERE"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 90,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "gen4-mechanics:animation/energy-ball",
+    "description": {
+      "en": "Draws power from\nnature and fires\nit. May lower\nSP. DEF.",
+      "fr": "Puise son énergie\ndans la nature.\nPeut baisser\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/fairy-wind",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "FAIRY WIND",
+      "fr": "VENT FEERIK"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "special",
+    "pp": 30,
+    "power": 40,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/fairy-wind",
+    "description": {
+      "en": "Stirs up a fairy\nwind and strikes\nthe foe with it.",
+      "fr": "Déchaîne un vent\nféerique qui frappe\nl'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/fire-fang",
+    "like": "pokemon:move/ember",
+    "name": {
+      "en": "FIRE FANG",
+      "fr": "CROC FEU"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 65,
+    "accuracy": 95,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "second": {
+      "behavior": "flinch",
+      "chance": 10
+    },
+    "animation": "pokemon:move/bite",
+    "description": {
+      "en": "Bites with\nflame-cloaked\nfangs. May burn or\ncause flinching.",
+      "fr": "Morsure enflammée\nqui peut brûler ou\napeurer l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/flame-charge",
+    "like": "pokemon:move/metal-claw",
+    "name": {
+      "en": "FLAME CHARGE",
+      "fr": "NITROCHARGE"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 50,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "user_stats": {
+      "stats": [
+        "speed"
+      ],
+      "stages": 1
+    },
+    "chance": 100,
+    "animation": "pokemon:move/flame-wheel",
+    "description": {
+      "en": "Cloaks itself in\nflame and attacks.\nRaises the user's\nSPEED.",
+      "fr": "Enveloppé de\nflammes, charge et\naugmente sa\nVITESSE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/flare-blitz",
+    "like": "pokemon:move/volt-tackle",
+    "name": {
+      "en": "FLARE BLITZ",
+      "fr": "BOUTEFEU"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 3,
+      "basis": "damage_dealt",
+      "status": "burn",
+      "status_chance": 10
+    },
+    "animation": "pokemon:move/flame-wheel",
+    "description": {
+      "en": "Cloaks itself in\nfire and charges.\nRecoil damage. May\nburn.",
+      "fr": "Charge enflammée\nqui blesse le\nlanceur. Peut\nbrûler."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/flash-cannon",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "FLASH CANNON",
+      "fr": "LUMINOCANON"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "gen4-mechanics:animation/flash-cannon",
+    "description": {
+      "en": "Gathers all its\nlight energy and\nreleases it. May\nlower SP. DEF.",
+      "fr": "Concentre la\nlumière en un\nrayon. Peut baisser\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/focus-blast",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "FOCUS BLAST",
+      "fr": "EXPLOFORCE"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 70,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/hyper-beam",
+    "description": {
+      "en": "Heightens mental\nfocus and unleashes\npower. May lower\nSP. DEF.",
+      "fr": "Libère une force\nconcentrée. Peut\nbaisser la\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/force-palm",
+    "like": "pokemon:move/body-slam",
+    "name": {
+      "en": "FORCE PALM",
+      "fr": "FORTE-PAUME"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 60,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/vital-throw",
+    "description": {
+      "en": "Strikes the foe\nwith a shock wave.\nMay leave it\nparalyzed.",
+      "fr": "Frappe avec une\nonde de choc qui\npeut paralyser\nl'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/gear-grind",
+    "like": "pokemon:move/double-kick",
+    "name": {
+      "en": "GEAR GRIND",
+      "fr": "LANCECROU"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 50,
+    "accuracy": 85,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/metal-claw",
+    "description": {
+      "en": "Throws two steel\ngears at the foe.\nStrikes twice in a\nrow.",
+      "fr": "Lance deux\nengrenages d'acier\nqui frappent deux\nfois."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/giga-impact",
+    "like": "pokemon:move/hyper-beam",
+    "name": {
+      "en": "GIGA IMPACT",
+      "fr": "GIGA IMPACT"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 150,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/double-edge",
+    "description": {
+      "en": "Charges with every\nbit of power. Must\nrest on the next\nturn.",
+      "fr": "Charge de toute sa\npuissance. Doit se\nreposer au tour\nsuivant."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/gunk-shot",
+    "like": "pokemon:move/sludge-bomb",
+    "name": {
+      "en": "GUNK SHOT",
+      "fr": "DETRICANON"
+    },
+    "type": "pokemon:type/poison",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 80,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/sludge-bomb",
+    "description": {
+      "en": "Shoots filthy\ngarbage at the foe.\nMay also poison the\ntarget.",
+      "fr": "Projette des\ndétritus toxiques\nqui peuvent\nempoisonner."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/gyro-ball",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "GYRO BALL",
+      "fr": "GYROBALLE"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 1,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "speed_ratio",
+      "base_power": 1,
+      "power_step": 25,
+      "power_cap": 150
+    },
+    "animation": "pokemon:move/rapid-spin",
+    "description": {
+      "en": "Tackles with a\nhigh-speed spin.\nStronger if user is\nslower.",
+      "fr": "Tournoie sur\nl'ennemi. Plus\nforte si le lanceur\nest lent."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/hammer-arm",
+    "like": "pokemon:move/superpower",
+    "name": {
+      "en": "HAMMER ARM",
+      "fr": "MARTO-POING"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 100,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ],
+    "user_stats": {
+      "stats": [
+        "speed"
+      ],
+      "stages": 1
+    },
+    "animation": "pokemon:move/brick-break",
+    "description": {
+      "en": "Swings a strong,\nheavy fist. Lowers\nthe user's SPEED.",
+      "fr": "Assène un coup de\npoing lourd. Baisse\nla VITESSE du\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/head-charge",
+    "like": "pokemon:move/double-edge",
+    "name": {
+      "en": "HEAD CHARGE",
+      "fr": "PEIGNE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 4,
+      "basis": "damage_dealt"
+    },
+    "animation": "pokemon:move/double-edge",
+    "description": {
+      "en": "Charges using its\nguard hair. Also\ndamages the user.",
+      "fr": "Charge tête baissée\navec violence.\nBlesse aussi le\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/head-smash",
+    "like": "pokemon:move/double-edge",
+    "name": {
+      "en": "HEAD SMASH",
+      "fr": "FRACASS'TETE"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 150,
+    "accuracy": 80,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 2,
+      "basis": "damage_dealt"
+    },
+    "animation": "pokemon:move/rock-slide",
+    "description": {
+      "en": "A life-risking\nheadbutt with huge\nrecoil damage to\nthe user.",
+      "fr": "Un coup de tête\nterrible qui\ninflige de lourds\ndégâts en retour."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/horn-leech",
+    "like": "pokemon:move/giga-drain",
+    "name": {
+      "en": "HORN LEECH",
+      "fr": "ENCORNEBOIS"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 75,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "animation": "pokemon:move/horn-attack",
+    "description": {
+      "en": "Drains the foe's\nenergy with its\nhorns. Restores\nhalf damage.",
+      "fr": "Draine l'énergie\navec ses cornes et\nrécupère la moitié\nen PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/hurricane",
+    "like": "pokemon:move/water-pulse",
+    "name": {
+      "en": "HURRICANE",
+      "fr": "VENT VIOLENT"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 110,
+    "accuracy": 70,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "bypass_weather": "rain",
+    "animation": "pokemon:move/twister",
+    "description": {
+      "en": "Wraps the foe in a\nfierce wind. May\nalso confuse the\ntarget.",
+      "fr": "Enveloppe l'ennemi\ndans un ouragan.\nPeut rendre confus."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/ice-fang",
+    "like": "pokemon:move/ice-beam",
+    "name": {
+      "en": "ICE FANG",
+      "fr": "CROC GIVRE"
+    },
+    "type": "pokemon:type/ice",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 65,
+    "accuracy": 95,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "second": {
+      "behavior": "flinch",
+      "chance": 10
+    },
+    "animation": "pokemon:move/bite",
+    "description": {
+      "en": "Bites with\ncold-infused fangs.\nMay freeze or cause\nflinching.",
+      "fr": "Morsure glacée qui\npeut geler ou\napeurer l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/ice-shard",
+    "like": "pokemon:move/quick-attack",
+    "name": {
+      "en": "ICE SHARD",
+      "fr": "ECLATS GLACE"
+    },
+    "type": "pokemon:type/ice",
+    "damage_class": "physical",
+    "pp": 30,
+    "power": 40,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/icicle-spear",
+    "description": {
+      "en": "Flash-freezes\nchunks of ice and\nhurls them. Strikes\nfirst.",
+      "fr": "Projette des éclats\nde glace. Frappe\ntoujours en\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/icicle-crash",
+    "like": "pokemon:move/rock-slide",
+    "name": {
+      "en": "ICICLE CRASH",
+      "fr": "CHUTE GLACE"
+    },
+    "type": "pokemon:type/ice",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 85,
+    "accuracy": 90,
+    "target": "selected_opponent",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/blizzard",
+    "description": {
+      "en": "Drops large icicles\nonto the foe. May\nalso cause\nflinching.",
+      "fr": "Fait chuter de gros\nglaçons qui peuvent\napeurer l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/iron-head",
+    "like": "pokemon:move/headbutt",
+    "name": {
+      "en": "IRON HEAD",
+      "fr": "TETE DE FER"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/headbutt",
+    "description": {
+      "en": "Slams the foe with\nits steel-hard\nhead. May cause\nflinching.",
+      "fr": "Heurte l'ennemi\nd'un crâne d'acier.\nPeut l'apeurer."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/lava-plume",
+    "like": "pokemon:move/flamethrower",
+    "name": {
+      "en": "LAVA PLUME",
+      "fr": "EBULLILAVE"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/heat-wave",
+    "description": {
+      "en": "Scarlet flames\ntorch everything\naround. May leave a\nburn.",
+      "fr": "Un torrent de lave\nbrûle tous autour.\nPeut brûler."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/leaf-storm",
+    "like": "pokemon:move/overheat",
+    "name": {
+      "en": "LEAF STORM",
+      "fr": "TEMPETEVERTE"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 130,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "user_stats": {
+      "stats": [
+        "special_attack"
+      ],
+      "stages": 2
+    },
+    "animation": "pokemon:move/petal-dance",
+    "description": {
+      "en": "Whips up a storm of\nleaves. Harshly\nlowers the user's\nSP. ATK.",
+      "fr": "Déchaîne une\ntempête de\nfeuilles. Baisse\nfort l'ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/leaf-tornado",
+    "like": "pokemon:move/octazooka",
+    "name": {
+      "en": "LEAF TORNADO",
+      "fr": "PHYTOMIXEUR"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 65,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/razor-leaf",
+    "description": {
+      "en": "Attacks with a\nwhirlwind of sharp\nleaves. May lower\naccuracy.",
+      "fr": "Tourbillon de\nfeuilles tranchantes.\nPeut baisser la\nprécision."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/low-sweep",
+    "like": "pokemon:move/rock-tomb",
+    "name": {
+      "en": "LOW SWEEP",
+      "fr": "BALAYETTE"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 65,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/low-kick",
+    "description": {
+      "en": "Makes a swift\nattack on the foe's\nlegs, lowering its\nSPEED.",
+      "fr": "Fauche vivement les\njambes pour baisser\nla VITESSE ennemie."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/magma-storm",
+    "like": "pokemon:move/fire-spin",
+    "name": {
+      "en": "MAGMA STORM",
+      "fr": "VORTEX MAGMA"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 100,
+    "accuracy": 75,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "animation": "pokemon:move/fire-spin",
+    "description": {
+      "en": "Traps the foe\ninside a maelstrom\nof fire for several\nturns.",
+      "fr": "Piège l'ennemi dans\nun tourbillon de\nfeu plusieurs\ntours."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/magnet-bomb",
+    "like": "pokemon:move/aerial-ace",
+    "name": {
+      "en": "MAGNET BOMB",
+      "fr": "BOMB'AIMANT"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 60,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/metal-claw",
+    "description": {
+      "en": "Launches steel\nbombs that stick to\nthe foe. Never\nmisses.",
+      "fr": "Lance des bombes\nmagnétiques qui\nn'échouent jamais."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/mirror-shot",
+    "like": "pokemon:move/octazooka",
+    "name": {
+      "en": "MIRROR SHOT",
+      "fr": "MIROI-TIR"
+    },
+    "type": "pokemon:type/steel",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 65,
+    "accuracy": 85,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/swift",
+    "description": {
+      "en": "Looses a flash of\nenergy from its\npolished body.\nLowers acc.",
+      "fr": "Envoie un éclat\nmétallique qui peut\nbaisser la\nprécision."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/moonblast",
+    "like": "pokemon:move/mist-ball",
+    "name": {
+      "en": "MOONBLAST",
+      "fr": "POUVOIR LUNE"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 95,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "gen4-mechanics:animation/moonblast",
+    "description": {
+      "en": "Borrows the power\nof the moon to\nattack. May lower\nSP. ATK.",
+      "fr": "Attaque avec le\npouvoir lunaire.\nPeut baisser\nl'ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/mud-bomb",
+    "like": "pokemon:move/octazooka",
+    "name": {
+      "en": "MUD BOMB",
+      "fr": "BOUE-BOMBE"
+    },
+    "type": "pokemon:type/ground",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 65,
+    "accuracy": 85,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/mud-shot",
+    "description": {
+      "en": "Launches a\nhard-packed mud\nball. May lower\nfoe's accuracy.",
+      "fr": "Lance une boule de\nboue dure qui peut\nbaisser la\nprécision."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/mystical-fire",
+    "like": "pokemon:move/mist-ball",
+    "name": {
+      "en": "MYSTIC FIRE",
+      "fr": "FEU ENSORCEL"
+    },
+    "type": "pokemon:type/fire",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 75,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/flamethrower",
+    "description": {
+      "en": "Breathes a special\nhot fire that\nlowers the foe's\nSP. ATK.",
+      "fr": "Souffle une flamme\nmystique qui baisse\nl'ATQ. SPE.\nennemie."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/nasty-plot",
+    "like": "pokemon:move/tail-glow",
+    "name": {
+      "en": "NASTY PLOT",
+      "fr": "MACHINATION"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "status",
+    "pp": 20,
+    "animation": "gen4-mechanics:animation/nasty-plot",
+    "description": {
+      "en": "Stimulates its\nbrain with bad\nthoughts. Sharply\nraises SP. ATK.",
+      "fr": "Élabore de sombres\nplans. Monte\nfortement\nl'ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/night-daze",
+    "like": "pokemon:move/octazooka",
+    "name": {
+      "en": "NIGHT DAZE",
+      "fr": "EXPLONUIT"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 85,
+    "accuracy": 95,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 40,
+    "animation": "gen4-mechanics:animation/dark-pulse",
+    "description": {
+      "en": "Looses a\npitch-black shock\nwave. May lower\nfoe's accuracy.",
+      "fr": "Envoie une onde\nténébreuse qui peut\nbaisser la\nprécision."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/night-slash",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "NIGHT SLASH",
+      "fr": "TRANCHE-NUIT"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 70,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/slash",
+    "description": {
+      "en": "Slashes the foe the\ninstant an\nopportunity arises.\nHigh crit.",
+      "fr": "Tranche l'ennemi à\nla moindre faille.\nHaut taux de\ncritique."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/nuzzle",
+    "like": "pokemon:move/body-slam",
+    "name": {
+      "en": "NUZZLE",
+      "fr": "FROTT'FRIMO"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 20,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/spark",
+    "description": {
+      "en": "Nuzzles its\nelectrified cheeks\nagainst the foe to\nparalyze it.",
+      "fr": "Frotte ses joues\nélectriques pour\nparalyser l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/ominous-wind",
+    "like": "pokemon:move/ancient-power",
+    "name": {
+      "en": "OMINOUS WIND",
+      "fr": "VENT MAUVAIS"
+    },
+    "type": "pokemon:type/ghost",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 60,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/shadow-ball",
+    "description": {
+      "en": "Blasts the foe with\na gust of wind. May\nraise all stats.",
+      "fr": "Souffle un vent\nsinistre. Peut\nmonter toutes les\nstats."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/parabolic-charge",
+    "like": "pokemon:move/giga-drain",
+    "name": {
+      "en": "PARABOL CHRG",
+      "fr": "PARABOCHOC"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 65,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "animation": "pokemon:move/shock-wave",
+    "description": {
+      "en": "Attacks everything\naround and restores\nhalf the damage\ndealt.",
+      "fr": "Blesse tous autour\net récupère la\nmoitié des dégâts\nen PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/petal-blizzard",
+    "like": "pokemon:move/surf",
+    "name": {
+      "en": "PETAL BLIZZ.",
+      "fr": "TEMPETEFLOR"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 90,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/petal-dance",
+    "description": {
+      "en": "Stirs up a violent\npetal blizzard and\nattacks all around.",
+      "fr": "Déclenche une\ntempête de pétales\nblessant tous\nautour."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/play-rough",
+    "like": "pokemon:move/aurora-beam",
+    "name": {
+      "en": "PLAY ROUGH",
+      "fr": "CALINERIE"
+    },
+    "type": "gen4-mechanics:type/fairy",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 90,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "gen4-mechanics:animation/play-rough",
+    "description": {
+      "en": "Plays rough with\nthe foe and\nattacks. May lower\nATTACK.",
+      "fr": "Chahute violemment\nl'ennemi. Peut\nbaisser son\nATTAQUE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/poison-jab",
+    "like": "pokemon:move/sludge-bomb",
+    "name": {
+      "en": "POISON JAB",
+      "fr": "DIRECT TOXIK"
+    },
+    "type": "pokemon:type/poison",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/poison-sting",
+    "description": {
+      "en": "Stabs the foe with\na toxic arm or\ntentacle. May\npoison.",
+      "fr": "Transperce l'ennemi\nd'un dard toxique.\nPeut empoisonner."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/power-gem",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "POWER GEM",
+      "fr": "RAYON GEMME"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/ancient-power",
+    "description": {
+      "en": "Attacks with a ray\nof light that\nsparkles like\ngemstones.",
+      "fr": "Projette un rayon\nlumineux tel\nl'éclat de pierres\nprécieuses."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/power-up-punch",
+    "like": "pokemon:move/metal-claw",
+    "name": {
+      "en": "POWER-UP PCH",
+      "fr": "POING BOOST"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 40,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ],
+    "user_stats": {
+      "stats": [
+        "attack"
+      ],
+      "stages": 1
+    },
+    "chance": 100,
+    "animation": "pokemon:move/mach-punch",
+    "description": {
+      "en": "Striking repeatedly\nmakes fists harder.\nRaises user's\nATTACK.",
+      "fr": "Ses poings\ndurcissent à\nl'impact. Monte\nl'ATTAQUE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/power-whip",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "POWER WHIP",
+      "fr": "MEGAFOUET"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 120,
+    "accuracy": 85,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/vine-whip",
+    "description": {
+      "en": "Violently whirls\nits vines or\ntentacles to lash\nthe foe.",
+      "fr": "Fouette violemment\nl'ennemi avec ses\nlianes ou\ntentacules."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/psycho-cut",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "PSYCHO CUT",
+      "fr": "COUPE PSYKO"
+    },
+    "type": "pokemon:type/psychic",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/psybeam",
+    "description": {
+      "en": "Tears at the foe\nwith blades of\npsychic power. High\ncrit.",
+      "fr": "Lacère l'ennemi de\nlames psychiques.\nHaut taux de\ncritique."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/punishment",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "PUNISHMENT",
+      "fr": "PUNITION"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 60,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "target_stage_sum",
+      "base_power": 60,
+      "power_step": 20,
+      "power_cap": 200
+    },
+    "animation": "pokemon:move/faint-attack",
+    "description": {
+      "en": "This attack's power\nincreases the more\nthe foe powered up.",
+      "fr": "Sa puissance croît\nselon les hausses\nde stats de\nl'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/razor-shell",
+    "like": "pokemon:move/crush-claw",
+    "name": {
+      "en": "RAZOR SHELL",
+      "fr": "COQUI-LAME"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 75,
+    "accuracy": 95,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 50,
+    "animation": "pokemon:move/crabhammer",
+    "description": {
+      "en": "Cuts the foe with\nsharp shells. May\nalso lower DEFENSE.",
+      "fr": "Entaille l'ennemi\nde coquilles. Peut\nbaisser sa DEFENSE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/roar-of-time",
+    "like": "pokemon:move/hyper-beam",
+    "name": {
+      "en": "ROAR OF TIME",
+      "fr": "HURLE-TEMPS"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 150,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/hyper-beam",
+    "description": {
+      "en": "Blasts the foe with\npower that distorts\ntime. Must rest\nnext.",
+      "fr": "Distord le temps\npar un cri. Doit se\nreposer au tour\nsuivant."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/rock-climb",
+    "like": "pokemon:move/confusion",
+    "name": {
+      "en": "ROCK CLIMB",
+      "fr": "ESCALADE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 90,
+    "accuracy": 85,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 20,
+    "animation": "pokemon:move/take-down",
+    "description": {
+      "en": "Charges the foe\nwith great force.\nMay also leave it\nconfused.",
+      "fr": "Charge l'ennemi\navec force. Peut le\nrendre confus."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/rock-polish",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "ROCK POLISH",
+      "fr": "POLIROCHE"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "status",
+    "pp": 20,
+    "animation": "pokemon:move/rock-throw",
+    "description": {
+      "en": "Polishes its body\nto reduce drag.\nSharply raises\nSPEED.",
+      "fr": "Polit son corps\npour réduire la\ntraînée. Monte fort\nVITESSE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/rock-wrecker",
+    "like": "pokemon:move/hyper-beam",
+    "name": {
+      "en": "ROCK WRECKER",
+      "fr": "ROC-BOULET"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 150,
+    "accuracy": 90,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/rock-slide",
+    "description": {
+      "en": "Launches a huge\nboulder at the foe.\nMust rest next\nturn.",
+      "fr": "Projette un énorme\nrocher. Doit se\nreposer au tour\nsuivant."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/roost",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "ROOST",
+      "fr": "ATTERRISSAGE"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "status",
+    "pp": 10,
+    "effect": "roost",
+    "animation": "gen4-mechanics:animation/roost",
+    "description": {
+      "en": "Lands and rests its\nbody, restoring\nhalf of its max HP.",
+      "fr": "Se pose pour se\nreposer et\nrécupérer la moitié\nde ses PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/scald",
+    "like": "pokemon:move/flamethrower",
+    "name": {
+      "en": "SCALD",
+      "fr": "EBULLITION"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "gen4-mechanics:animation/scald",
+    "description": {
+      "en": "Shoots boiling hot\nwater at the foe.\nMay also leave a\nburn.",
+      "fr": "Projette de l'eau\nbouillante sur\nl'ennemi. Peut\nbrûler."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/seed-bomb",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "SEED BOMB",
+      "fr": "CANON GRAINE"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/bullet-seed",
+    "description": {
+      "en": "Slams a barrage of\nhard-shelled seeds\ndown on the foe.",
+      "fr": "Bombarde l'ennemi\nd'une pluie de\ngraines très dures."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/shadow-claw",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "SHADOW CLAW",
+      "fr": "GRIFFE OMBRE"
+    },
+    "type": "pokemon:type/ghost",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 70,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/shadow-punch",
+    "description": {
+      "en": "Slashes with a\nsharp claw made\nfrom shadows. High\ncrit ratio.",
+      "fr": "Griffe façonnée\nd'ombre. Taux de\ncritique élevé."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/shadow-sneak",
+    "like": "pokemon:move/quick-attack",
+    "name": {
+      "en": "SHADOW SNEAK",
+      "fr": "OMBRE PORTEE"
+    },
+    "type": "pokemon:type/ghost",
+    "damage_class": "physical",
+    "pp": 30,
+    "power": 40,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/shadow-punch",
+    "description": {
+      "en": "Extends its shadow\nto strike from\nbehind. Always goes\nfirst.",
+      "fr": "Étire son ombre\npour frapper par\nderrière. En\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/sludge-wave",
+    "like": "pokemon:move/sludge-bomb",
+    "name": {
+      "en": "SLUDGE WAVE",
+      "fr": "CRADOVAGUE"
+    },
+    "type": "pokemon:type/poison",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 95,
+    "accuracy": 100,
+    "target": "foes_and_ally",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "animation": "pokemon:move/sludge-bomb",
+    "description": {
+      "en": "Swamps the area\naround with a giant\nsludge wave. May\npoison.",
+      "fr": "Submerge la zone\nd'une vague de\nboue. Peut\nempoisonner."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/snarl",
+    "like": "pokemon:move/mist-ball",
+    "name": {
+      "en": "SNARL",
+      "fr": "ABOIE"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "special",
+    "pp": 15,
+    "power": 55,
+    "accuracy": 95,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/hyper-voice",
+    "description": {
+      "en": "Yells and rants at\nfoes, dealing\ndamage and lowering\nSP. ATK.",
+      "fr": "Aboie furieusement\npour blesser et\nbaisser l'ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/spacial-rend",
+    "like": "pokemon:move/aeroblast",
+    "name": {
+      "en": "SPACIAL REND",
+      "fr": "SPATIO-RIFT"
+    },
+    "type": "pokemon:type/dragon",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 100,
+    "accuracy": 95,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/dragon-breath",
+    "description": {
+      "en": "Tears the foe along\nwith the space\naround it. High\ncrit ratio.",
+      "fr": "Déchire l'espace\nautour de l'ennemi.\nHaut taux de\ncritique."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/stealth-rock",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "STEALTH ROCK",
+      "fr": "PIEGE DE ROC"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "status",
+    "pp": 20,
+    "effect": "stealth-rock",
+    "animation": "gen4-mechanics:animation/stealth-rock",
+    "description": {
+      "en": "Lays a trap of\nlevitating stones\nthat hurt switching\nfoes.",
+      "fr": "Piège le camp\nennemi de pierres\nblessant à\nl'entrée."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/stone-edge",
+    "like": "pokemon:move/slash",
+    "name": {
+      "en": "STONE EDGE",
+      "fr": "LAME DE ROC"
+    },
+    "type": "pokemon:type/rock",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 100,
+    "accuracy": 80,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/stone-edge",
+    "description": {
+      "en": "Stabs the foe with\nsharpened stones\nfrom below. High\ncrit.",
+      "fr": "Empale l'ennemi de\npierres acérées.\nHaut taux de\ncritique."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/struggle-bug",
+    "like": "pokemon:move/mist-ball",
+    "name": {
+      "en": "STRUGGLE BUG",
+      "fr": "SURVINSECTE"
+    },
+    "type": "pokemon:type/bug",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 50,
+    "accuracy": 100,
+    "target": "all_opponents",
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 100,
+    "animation": "pokemon:move/silver-wind",
+    "description": {
+      "en": "While resisting,\nattacks opposing\nPokémon and lowers\nSP. ATK.",
+      "fr": "Se débat contre les\nennemis et baisse\nleur ATQ. SPE."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/sucker-punch",
+    "like": "pokemon:move/surf",
+    "name": {
+      "en": "SUCKER PUNCH",
+      "fr": "COUP BAS"
+    },
+    "type": "pokemon:type/dark",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 80,
+    "accuracy": 100,
+    "priority": 1,
+    "effect": "sucker-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/sucker-punch",
+    "description": {
+      "en": "Strikes first if\nthe foe is readying\nan attack. Fails\nelse.",
+      "fr": "Frappe en premier\nsi l'ennemi\nattaque, sinon\néchoue."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/tail-slap",
+    "like": "pokemon:move/fury-swipes",
+    "name": {
+      "en": "TAIL SLAP",
+      "fr": "PLUMO-QUEUE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "physical",
+    "pp": 10,
+    "power": 25,
+    "accuracy": 85,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/double-slap",
+    "description": {
+      "en": "Strikes the foe\nwith its hard tail\ntwo to five times\nin a row.",
+      "fr": "Frappe l'ennemi de\ndeux à cinq fois\navec sa queue."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/tailwind",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "TAILWIND",
+      "fr": "VENT ARRIERE"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "status",
+    "pp": 15,
+    "effect": "tailwind",
+    "animation": "gen4-mechanics:animation/tailwind",
+    "description": {
+      "en": "Whips up a\nturbulent whirlwind\nthat doubles team\nSPEED.",
+      "fr": "Un vent arrière qui\ndouble la VITESSE\nde l'équipe."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/thunder-fang",
+    "like": "pokemon:move/thunderbolt",
+    "name": {
+      "en": "THUNDER FANG",
+      "fr": "CROC ECLAIR"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 65,
+    "accuracy": 95,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 10,
+    "second": {
+      "behavior": "flinch",
+      "chance": 10
+    },
+    "animation": "pokemon:move/bite",
+    "description": {
+      "en": "Bites with\nelectrified fangs.\nMay paralyze or\ncause flinch.",
+      "fr": "Morsure électrifiée\nqui peut paralyser\nou apeurer."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/toxic-spikes",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "TOXIC SPIKES",
+      "fr": "PICS TOXIK"
+    },
+    "type": "pokemon:type/poison",
+    "damage_class": "status",
+    "pp": 20,
+    "effect": "toxic-spikes",
+    "animation": "gen4-mechanics:animation/toxic-spikes",
+    "description": {
+      "en": "Lays a trap of\npoison spikes that\npoison switching\nfoes.",
+      "fr": "Pose des pics\ntoxiques\nempoisonnant les\nennemis à l'entrée."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/trick-room",
+    "like": "pokemon:move/agility",
+    "name": {
+      "en": "TRICK ROOM",
+      "fr": "DISTORSION"
+    },
+    "type": "pokemon:type/psychic",
+    "damage_class": "status",
+    "pp": 5,
+    "priority": -7,
+    "effect": "trick-room",
+    "animation": "gen4-mechanics:animation/trick-room",
+    "description": {
+      "en": "Creates a bizarre\narea where slower\nPokémon move first.",
+      "fr": "Zone étrange où les\nPokémon les plus\nlents agissent\nd'abord."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/trump-card",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "TRUMP CARD",
+      "fr": "ATOUT"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 1,
+    "accuracy": "none",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "pp_left_table",
+      "pp_powers": [
+        200,
+        80,
+        60,
+        50,
+        40
+      ]
+    },
+    "animation": "pokemon:move/swift",
+    "description": {
+      "en": "The fewer PP this\nmove has, the\ngreater its attack\npower.",
+      "fr": "Plus cette capacité\na peu de PP, plus\nelle est puissante."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/u-turn",
+    "like": "pokemon:move/surf",
+    "name": {
+      "en": "U-TURN",
+      "fr": "DEMI-TOUR"
+    },
+    "type": "pokemon:type/bug",
+    "damage_class": "physical",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "effect": "pivot-switch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/u-turn",
+    "description": {
+      "en": "After making its\nattack, the user\nrushes back to\nswitch out.",
+      "fr": "Après avoir frappé,\nle lanceur revient\net change de place."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/vacuum-wave",
+    "like": "pokemon:move/quick-attack",
+    "name": {
+      "en": "VACUUM WAVE",
+      "fr": "ONDE VIDE"
+    },
+    "type": "pokemon:type/fighting",
+    "damage_class": "special",
+    "pp": 30,
+    "power": 40,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/sonic-boom",
+    "description": {
+      "en": "Whirls its fists to\nsend a wave of\nvacuum. Strikes\nfirst.",
+      "fr": "Envoie une onde de\nvide. Frappe\ntoujours en\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/volt-switch",
+    "like": "pokemon:move/surf",
+    "name": {
+      "en": "VOLT SWITCH",
+      "fr": "CHANGE ECLAI"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 70,
+    "accuracy": 100,
+    "effect": "pivot-switch",
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "gen4-mechanics:animation/volt-switch",
+    "description": {
+      "en": "After attacking,\nthe user rushes\nback to switch with\nan ally.",
+      "fr": "Après son attaque\nélectrique, cède sa\nplace à un allié."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/water-shuriken",
+    "like": "pokemon:move/icicle-spear",
+    "name": {
+      "en": "WTR SHURIKEN",
+      "fr": "SHEAURIKEN"
+    },
+    "type": "pokemon:type/water",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 15,
+    "accuracy": 100,
+    "priority": 1,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/water-gun",
+    "description": {
+      "en": "Hits two to five\ntimes with stars of\nwater. Strikes\nfirst.",
+      "fr": "Lance 2 à 5 étoiles\nd'eau. Frappe\ntoujours en\npremier."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/wild-charge",
+    "like": "pokemon:move/double-edge",
+    "name": {
+      "en": "WILD CHARGE",
+      "fr": "ECLAIR FOU"
+    },
+    "type": "pokemon:type/electric",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 90,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 4,
+      "basis": "damage_dealt"
+    },
+    "animation": "pokemon:move/volt-tackle",
+    "description": {
+      "en": "Shrouds itself in\nelectricity and\nsmashes in. Recoil\ndamage.",
+      "fr": "Charge électrifiée\nqui blesse aussi\nlégèrement le\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/wood-hammer",
+    "like": "pokemon:move/double-edge",
+    "name": {
+      "en": "WOOD HAMMER",
+      "fr": "MARTOBOIS"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "recoil": {
+      "numerator": 1,
+      "denominator": 3,
+      "basis": "damage_dealt"
+    },
+    "animation": "pokemon:move/frenzy-plant",
+    "description": {
+      "en": "Slams its rugged\nbody into the foe.\nAlso hurts the\nuser.",
+      "fr": "Heurte l'ennemi de\nson corps dur.\nBlesse aussi le\nlanceur."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/wring-out",
+    "like": "pokemon:move/flail",
+    "name": {
+      "en": "WRING OUT",
+      "fr": "ESSORAGE"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "variable_power": {
+      "kind": "target_hp_ratio",
+      "minimum_power": 1,
+      "power_offset": 1
+    },
+    "animation": "pokemon:move/constrict",
+    "description": {
+      "en": "Powerfully wrings\nthe foe. Stronger\nwhen foe has high\nHP.",
+      "fr": "Essore l'ennemi.\nPlus forte quand\nses PV sont élevés."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/x-scissor",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "X-SCISSOR",
+      "fr": "PLAIE-CROIX"
+    },
+    "type": "pokemon:type/bug",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/slash",
+    "description": {
+      "en": "Slashes at the foe\nby crossing its\nscythes or claws\nlike an X.",
+      "fr": "Taillade l'ennemi\nen croix avec ses\nfaux ou ses\ngriffes."
+    }
+  },
+  {
+    "id": "gen4-mechanics:move/zen-headbutt",
+    "like": "pokemon:move/headbutt",
+    "name": {
+      "en": "ZEN HEADBUTT",
+      "fr": "PSYKOUDBOU"
+    },
+    "type": "pokemon:type/psychic",
+    "damage_class": "physical",
+    "pp": 15,
+    "power": 80,
+    "accuracy": 90,
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 20,
+    "animation": "pokemon:move/headbutt",
+    "description": {
+      "en": "Focuses willpower\nto its head and\nattacks. May cause\nflinch.",
+      "fr": "Un coup de tête\npsychique qui peut\napeurer l'ennemi."
+    }
+  }
+]

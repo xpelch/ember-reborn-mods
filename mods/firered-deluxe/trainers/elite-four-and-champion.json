@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "pokemon:trainer/elite-four-lorelei-410",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/dewgong",
+        "level": 53,
+        "ability": "pokemon:ability/thick-fat",
+        "held_item": "pokemon:item/chesto-berry",
+        "nature": "calm",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/surf",
+          "pokemon:move/ice-beam",
+          "pokemon:move/body-slam",
+          "pokemon:move/rest"
+        ]
+      },
+      {
+        "species": "pokemon:species/cloyster",
+        "level": 54,
+        "ability": "gen4-mechanics:ability/skill-link",
+        "held_item": "pokemon:item/never-melt-ice",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/spike-cannon",
+          "pokemon:move/ice-beam",
+          "pokemon:move/surf",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/mamoswine",
+        "level": 54,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/icicle-crash",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/glaceon",
+        "level": 55,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/mirror-shot",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/ice-shard"
+        ]
+      },
+      {
+        "species": "pokemon:species/lapras",
+        "level": 56,
+        "ability": "pokemon:ability/water-absorb",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/surf",
+          "pokemon:move/ice-beam",
+          "pokemon:move/thunderbolt",
+          "pokemon:move/psychic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-bruno-411",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/steelix",
+        "level": 54,
+        "ability": "pokemon:ability/sturdy",
+        "nature": "impish",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/iron-head",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/crunch"
+        ]
+      },
+      {
+        "species": "pokemon:species/hitmonchan",
+        "level": 55,
+        "ability": "gen4-mechanics:ability/iron-fist",
+        "held_item": "pokemon:item/black-belt",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/drain-punch",
+          "pokemon:move/ice-punch",
+          "pokemon:move/thunder-punch",
+          "pokemon:move/mach-punch"
+        ]
+      },
+      {
+        "species": "pokemon:species/hitmonlee",
+        "level": 55,
+        "ability": "pokemon:ability/limber",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/hi-jump-kick",
+          "pokemon:move/bulk-up",
+          "gen4-mechanics:move/stone-edge",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/gallade",
+        "level": 56,
+        "ability": "gen4-mechanics:ability/steadfast",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/psycho-cut",
+          "gen4-mechanics:move/drain-punch",
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/shadow-sneak"
+        ]
+      },
+      {
+        "species": "pokemon:species/machamp",
+        "level": 58,
+        "ability": "gen4-mechanics:ability/no-guard",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/dynamic-punch",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-agatha-412",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/crobat",
+        "level": 55,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/aerial-ace",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/dark-pulse"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/mismagius",
+        "level": 56,
+        "ability": "pokemon:ability/levitate",
+        "held_item": "pokemon:item/spell-tag",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/power-gem",
+          "gen4-mechanics:move/dazzling-gleam",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/honchkrow",
+        "level": 56,
+        "ability": "gen4-mechanics:ability/super-luck",
+        "held_item": "pokemon:item/black-glasses",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/sucker-punch",
+          "gen4-mechanics:move/brave-bird",
+          "gen4-mechanics:move/night-slash",
+          "pokemon:move/drill-peck"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/froslass",
+        "level": 57,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/blizzard",
+          "gen4-mechanics:move/ominous-wind",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/confuse-ray"
+        ]
+      },
+      {
+        "species": "pokemon:species/gengar",
+        "level": 59,
+        "ability": "pokemon:ability/levitate",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/shadow-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/thunderbolt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-lance-413",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 56,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/earthquake",
+          "pokemon:move/dragon-dance",
+          "gen4-mechanics:move/stone-edge"
+        ]
+      },
+      {
+        "species": "pokemon:species/kingdra",
+        "level": 57,
+        "ability": "pokemon:ability/swift-swim",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/surf",
+          "gen4-mechanics:move/dragon-pulse",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon"
+        ]
+      },
+      {
+        "species": "pokemon:species/charizard",
+        "level": 57,
+        "ability": "pokemon:ability/blaze",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dragon-pulse",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/aerial-ace"
+        ]
+      },
+      {
+        "species": "pokemon:species/aerodactyl",
+        "level": 59,
+        "ability": "pokemon:ability/rock-head",
+        "held_item": "pokemon:item/hard-stone",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/earthquake",
+          "pokemon:move/double-edge",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/dragonite",
+        "level": 61,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "adamant",
+        "ivs": 28,
+        "moves": [
+          "pokemon:move/dragon-claw",
+          "pokemon:move/earthquake",
+          "pokemon:move/flamethrower",
+          "pokemon:move/thunderbolt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-438",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 59,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "held_item": "pokemon:item/sharp-beak",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/return",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/quick-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 60,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 60,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/arcanine",
+        "level": 61,
+        "ability": "pokemon:ability/intimidate",
+        "held_item": "pokemon:item/charcoal",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "pokemon:move/extreme-speed",
+          "gen4-mechanics:move/play-rough",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/exeggutor",
+        "level": 62,
+        "ability": "pokemon:ability/chlorophyll",
+        "held_item": "pokemon:item/miracle-seed",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/psychic",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/sunny-day"
+        ]
+      },
+      {
+        "species": "pokemon:species/blastoise",
+        "level": 64,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 28,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon",
+          "gen4-mechanics:move/focus-blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-439",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 59,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "held_item": "pokemon:item/sharp-beak",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/return",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/quick-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 60,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 60,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 61,
+        "ability": "pokemon:ability/intimidate",
+        "held_item": "pokemon:item/mystic-water",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/dragon-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/arcanine",
+        "level": 62,
+        "ability": "pokemon:ability/intimidate",
+        "held_item": "pokemon:item/charcoal",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "pokemon:move/extreme-speed",
+          "gen4-mechanics:move/play-rough",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/venusaur",
+        "level": 64,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 28,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/sleep-powder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-440",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 59,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "held_item": "pokemon:item/sharp-beak",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/return",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/quick-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 60,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 60,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/exeggutor",
+        "level": 61,
+        "ability": "pokemon:ability/chlorophyll",
+        "held_item": "pokemon:item/miracle-seed",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/psychic",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/sunny-day"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 62,
+        "ability": "pokemon:ability/intimidate",
+        "held_item": "pokemon:item/mystic-water",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/dragon-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/charizard",
+        "level": 64,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 28,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dragon-pulse",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/aerial-ace"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-lorelei-735",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/cloyster",
+        "level": 65,
+        "ability": "gen4-mechanics:ability/skill-link",
+        "held_item": "pokemon:item/mystic-water",
+        "nature": "adamant",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/spike-cannon",
+          "pokemon:move/ice-beam",
+          "pokemon:move/surf",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/mamoswine",
+        "level": 66,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/icicle-crash",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/froslass",
+        "level": 66,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "held_item": "pokemon:item/never-melt-ice",
+        "nature": "timid",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/ice-beam",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/destiny-bond"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/weavile",
+        "level": 67,
+        "ability": "pokemon:ability/pressure",
+        "held_item": "pokemon:item/black-glasses",
+        "nature": "jolly",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "pokemon:species/lapras",
+        "level": 68,
+        "ability": "pokemon:ability/water-absorb",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/hydro-pump",
+          "pokemon:move/ice-beam",
+          "pokemon:move/thunderbolt",
+          "gen4-mechanics:move/dragon-pulse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-bruno-736",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/steelix",
+        "level": 66,
+        "ability": "pokemon:ability/sturdy",
+        "held_item": "pokemon:item/metal-coat",
+        "nature": "impish",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/iron-head",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/explosion"
+        ]
+      },
+      {
+        "species": "pokemon:species/hitmonchan",
+        "level": 67,
+        "ability": "gen4-mechanics:ability/iron-fist",
+        "held_item": "pokemon:item/black-belt",
+        "nature": "adamant",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/drain-punch",
+          "pokemon:move/ice-punch",
+          "pokemon:move/thunder-punch",
+          "pokemon:move/mach-punch"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/gliscor",
+        "level": 67,
+        "ability": "pokemon:ability/hyper-cutter",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "jolly",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/ice-fang",
+          "pokemon:move/swords-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/gallade",
+        "level": 68,
+        "ability": "gen4-mechanics:ability/steadfast",
+        "held_item": "pokemon:item/lum-berry",
+        "nature": "jolly",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/psycho-cut",
+          "gen4-mechanics:move/drain-punch",
+          "gen4-mechanics:move/night-slash",
+          "pokemon:move/swords-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/machamp",
+        "level": 70,
+        "ability": "gen4-mechanics:ability/no-guard",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "adamant",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/dynamic-punch",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-agatha-737",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/crobat",
+        "level": 67,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/poison-barb",
+        "nature": "jolly",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/aerial-ace",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/x-scissor"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/mismagius",
+        "level": 68,
+        "ability": "pokemon:ability/levitate",
+        "held_item": "pokemon:item/spell-tag",
+        "nature": "timid",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/power-gem",
+          "gen4-mechanics:move/dazzling-gleam",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/honchkrow",
+        "level": 68,
+        "ability": "gen4-mechanics:ability/super-luck",
+        "held_item": "pokemon:item/black-glasses",
+        "nature": "adamant",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/brave-bird",
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/sucker-punch",
+          "gen4-mechanics:move/dark-pulse"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/froslass",
+        "level": 69,
+        "ability": "gen4-mechanics:ability/snow-cloak",
+        "held_item": "pokemon:item/never-melt-ice",
+        "nature": "timid",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/ice-beam",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/destiny-bond"
+        ]
+      },
+      {
+        "species": "pokemon:species/gengar",
+        "level": 71,
+        "ability": "pokemon:ability/levitate",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/shadow-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/energy-ball"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/elite-four-lance-738",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 68,
+        "ability": "pokemon:ability/intimidate",
+        "held_item": "pokemon:item/mystic-water",
+        "nature": "adamant",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/dragon-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/yanmega",
+        "level": 69,
+        "ability": "pokemon:ability/speed-boost",
+        "held_item": "pokemon:item/silver-powder",
+        "nature": "modest",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/bug-buzz",
+          "gen4-mechanics:move/air-slash",
+          "pokemon:move/ancient-power",
+          "gen4-mechanics:move/u-turn"
+        ]
+      },
+      {
+        "species": "pokemon:species/kingdra",
+        "level": 69,
+        "ability": "pokemon:ability/swift-swim",
+        "held_item": "pokemon:item/dragon-fang",
+        "nature": "modest",
+        "ivs": 30,
+        "moves": [
+          "pokemon:move/hydro-pump",
+          "gen4-mechanics:move/dragon-pulse",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon"
+        ]
+      },
+      {
+        "species": "pokemon:species/aerodactyl",
+        "level": 71,
+        "ability": "pokemon:ability/rock-head",
+        "held_item": "pokemon:item/hard-stone",
+        "nature": "jolly",
+        "ivs": 30,
+        "moves": [
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/earthquake",
+          "pokemon:move/double-edge",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/dragonite",
+        "level": 73,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/lum-berry",
+        "nature": "adamant",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/outrage",
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/iron-head",
+          "pokemon:move/flamethrower"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-739",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 72,
+        "ability": "pokemon:ability/serene-grace",
+        "held_item": "pokemon:item/lum-berry",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/moonblast",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 73,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 73,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/porygon-z",
+        "level": 74,
+        "ability": "gen4-mechanics:ability/download",
+        "held_item": "pokemon:item/silk-scarf",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/tri-attack",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/electivire",
+        "level": 75,
+        "ability": "pokemon:ability/volt-absorb",
+        "held_item": "pokemon:item/magnet",
+        "nature": "jolly",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/wild-charge",
+          "pokemon:move/fire-punch",
+          "pokemon:move/brick-break",
+          "gen4-mechanics:move/volt-switch"
+        ]
+      },
+      {
+        "species": "pokemon:species/blastoise",
+        "level": 77,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon",
+          "gen4-mechanics:move/focus-blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-740",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 72,
+        "ability": "pokemon:ability/serene-grace",
+        "held_item": "pokemon:item/lum-berry",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/moonblast",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 73,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 73,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/porygon-z",
+        "level": 74,
+        "ability": "gen4-mechanics:ability/download",
+        "held_item": "pokemon:item/silk-scarf",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/tri-attack",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/magnezone",
+        "level": 75,
+        "ability": "pokemon:ability/sturdy",
+        "held_item": "pokemon:item/magnet",
+        "nature": "modest",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/flash-cannon",
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/mirror-coat"
+        ]
+      },
+      {
+        "species": "pokemon:species/venusaur",
+        "level": 77,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/synthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/champion-terry-741",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore",
+      "pokemon:item/full-restore"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 72,
+        "ability": "pokemon:ability/serene-grace",
+        "held_item": "pokemon:item/lum-berry",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/moonblast",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 73,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/twisted-spoon",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dazzling-gleam"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 73,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "adamant",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/porygon-z",
+        "level": 74,
+        "ability": "gen4-mechanics:ability/download",
+        "held_item": "pokemon:item/silk-scarf",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/tri-attack",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/weavile",
+        "level": 75,
+        "ability": "pokemon:ability/pressure",
+        "held_item": "pokemon:item/black-glasses",
+        "nature": "jolly",
+        "ivs": 31,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "pokemon:species/charizard",
+        "level": 77,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 31,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dragon-pulse",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/aerial-ace"
+        ]
+      }
+    ]
+  }
+]

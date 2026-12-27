@@ -1,0 +1,224 @@
+[
+  {
+    "id": "pokemon:script/celadon-city-department-store-4f-clerk-3",
+    "items": [
+      "pokemon:item/poke-doll",
+      "pokemon:item/retro-mail",
+      "pokemon:item/fire-stone",
+      "pokemon:item/thunder-stone",
+      "pokemon:item/water-stone",
+      "pokemon:item/leaf-stone",
+      "pokemon:item/sun-stone",
+      {
+        "item": "pokemon:item/moon-stone",
+        "price": 2100
+      },
+      "gen4-crossgen-evos:item/shiny-stone",
+      "gen4-crossgen-evos:item/dusk-stone",
+      "gen4-crossgen-evos:item/dawn-stone",
+      "gen4-crossgen-evos:item/ice-stone",
+      "gen4-crossgen-evos:item/link-cord",
+      {
+        "item": "pokemon:item/kings-rock",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/metal-coat",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/dragon-scale",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/up-grade",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/deep-sea-tooth",
+        "price": 2500
+      },
+      {
+        "item": "pokemon:item/deep-sea-scale",
+        "price": 2500
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-claw",
+        "price": 3500
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-fang",
+        "price": 3500
+      }
+    ]
+  },
+  {
+    "id": "pokemon:script/saffron-city-mart-clerk-1",
+    "items": [
+      "pokemon:item/great-ball",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/revive",
+      "pokemon:item/full-heal",
+      "pokemon:item/escape-rope",
+      "pokemon:item/max-repel",
+      "gen4-crossgen-evos:item/link-cord",
+      {
+        "item": "pokemon:item/up-grade",
+        "price": 3000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/dubious-disc",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/electirizer",
+        "price": 4000
+      }
+    ]
+  },
+  {
+    "id": "pokemon:script/cinnabar-island-mart-clerk-1",
+    "items": [
+      "pokemon:item/ultra-ball",
+      "pokemon:item/great-ball",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/revive",
+      "pokemon:item/full-heal",
+      "pokemon:item/escape-rope",
+      "pokemon:item/max-repel",
+      "gen4-crossgen-evos:item/link-cord",
+      {
+        "item": "gen4-crossgen-evos:item/electirizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/magmarizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/protector",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/dubious-disc",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-claw",
+        "price": 3500
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-fang",
+        "price": 3500
+      },
+      {
+        "item": "pokemon:item/dragon-scale",
+        "price": 3000
+      }
+    ]
+  },
+  {
+    "id": "pokemon:script/indigo-plateau-pokemon-center-1f-clerk-1",
+    "items": [
+      "pokemon:item/ultra-ball",
+      "pokemon:item/great-ball",
+      "pokemon:item/full-restore",
+      "pokemon:item/max-potion",
+      "pokemon:item/revive",
+      "pokemon:item/full-heal",
+      "pokemon:item/max-repel",
+      "gen4-crossgen-evos:item/link-cord",
+      "gen4-crossgen-evos:item/shiny-stone",
+      "gen4-crossgen-evos:item/dusk-stone",
+      "gen4-crossgen-evos:item/dawn-stone",
+      "gen4-crossgen-evos:item/ice-stone",
+      "pokemon:item/sun-stone",
+      {
+        "item": "pokemon:item/moon-stone",
+        "price": 2100
+      },
+      {
+        "item": "gen4-crossgen-evos:item/electirizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/magmarizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/protector",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/dubious-disc",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-claw",
+        "price": 3500
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-fang",
+        "price": 3500
+      },
+      {
+        "item": "pokemon:item/kings-rock",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/metal-coat",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/dragon-scale",
+        "price": 3000
+      },
+      {
+        "item": "pokemon:item/up-grade",
+        "price": 3000
+      }
+    ]
+  },
+  {
+    "id": "pokemon:script/four-island-mart-clerk-1",
+    "items": [
+      "pokemon:item/ultra-ball",
+      "pokemon:item/full-restore",
+      "pokemon:item/max-potion",
+      "pokemon:item/revive",
+      "pokemon:item/ice-heal",
+      "pokemon:item/full-heal",
+      "pokemon:item/escape-rope",
+      "pokemon:item/max-repel",
+      "gen4-crossgen-evos:item/link-cord",
+      "gen4-crossgen-evos:item/shiny-stone",
+      "gen4-crossgen-evos:item/dusk-stone",
+      "gen4-crossgen-evos:item/dawn-stone",
+      "gen4-crossgen-evos:item/ice-stone",
+      {
+        "item": "gen4-crossgen-evos:item/electirizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/magmarizer",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/protector",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/dubious-disc",
+        "price": 4000
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-claw",
+        "price": 3500
+      },
+      {
+        "item": "gen4-crossgen-evos:item/razor-fang",
+        "price": 3500
+      }
+    ]
+  }
+]

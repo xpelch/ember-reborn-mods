@@ -1,0 +1,105 @@
+[
+  {
+    "id": "gen4-mechanics:ability/mold-breaker",
+    "name": {
+      "en": "MOLD BREAKER",
+      "fr": "BRISE MOULE"
+    },
+    "hooks": [
+      {
+        "point": "ignore-target-ability",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Moves ignore target abilities.",
+      "fr": "Ignore les talents de la cible."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/no-guard",
+    "name": {
+      "en": "NO GUARD",
+      "fr": "ANNULE GARDE"
+    },
+    "hooks": [
+      {
+        "point": "bypass-accuracy",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "All moves used cannot miss.",
+      "fr": "Toutes les attaques touchent."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/scrappy",
+    "name": {
+      "en": "SCRAPPY",
+      "fr": "QUERELLEUR"
+    },
+    "hooks": [
+      {
+        "point": "bypass-type-immunity",
+        "conditions": [
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/normal",
+              "pokemon:type/fighting"
+            ]
+          },
+          {
+            "word": "battler-type-in",
+            "of": "other",
+            "types": [
+              "pokemon:type/ghost"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Hits GHOST with NORMAL/FIGHT.",
+      "fr": "Touche SPECTRE en NORMAL/COMBAT."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/skill-link",
+    "name": {
+      "en": "SKILL LINK",
+      "fr": "MULTI-COUPS"
+    },
+    "hooks": [
+      {
+        "point": "multi-hit-count",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "maximize-multi-hit"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Multi-hit moves hit max times.",
+      "fr": "Coups multiples au maximum."
+    }
+  }
+]

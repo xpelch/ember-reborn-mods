@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "pokemon:trainer/boss-giovanni-348",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/super-potion"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/onix",
+        "level": 26,
+        "ability": "pokemon:ability/rock-head",
+        "nature": "impish",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/rock-slide",
+          "pokemon:move/dig",
+          "gen4-mechanics:move/iron-head",
+          "pokemon:move/screech"
+        ]
+      },
+      {
+        "species": "pokemon:species/rhyhorn",
+        "level": 27,
+        "ability": "pokemon:ability/lightning-rod",
+        "nature": "adamant",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/rock-blast",
+          "pokemon:move/dig",
+          "pokemon:move/stomp",
+          "pokemon:move/scary-face"
+        ]
+      },
+      {
+        "species": "pokemon:species/murkrow",
+        "level": 28,
+        "ability": "gen4-mechanics:ability/super-luck",
+        "nature": "jolly",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/faint-attack",
+          "pokemon:move/wing-attack",
+          "gen4-mechanics:move/dark-pulse",
+          "pokemon:move/haze"
+        ]
+      },
+      {
+        "species": "pokemon:species/kangaskhan",
+        "level": 30,
+        "ability": "gen4-mechanics:ability/scrappy",
+        "held_item": "pokemon:item/silk-scarf",
+        "nature": "adamant",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/mega-punch",
+          "pokemon:move/bite",
+          "pokemon:move/brick-break",
+          "pokemon:move/fake-out"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/boss-giovanni-349",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/nidoqueen",
+        "level": 38,
+        "ability": "pokemon:ability/poison-point",
+        "nature": "modest",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/body-slam",
+          "pokemon:move/ice-beam"
+        ]
+      },
+      {
+        "species": "pokemon:species/kangaskhan",
+        "level": 39,
+        "ability": "gen4-mechanics:ability/scrappy",
+        "held_item": "pokemon:item/silk-scarf",
+        "nature": "adamant",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/return",
+          "pokemon:move/brick-break",
+          "gen4-mechanics:move/shadow-claw",
+          "pokemon:move/fake-out"
+        ]
+      },
+      {
+        "species": "pokemon:species/rhydon",
+        "level": 40,
+        "ability": "pokemon:ability/lightning-rod",
+        "nature": "adamant",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/earthquake",
+          "pokemon:move/rock-slide",
+          "gen4-mechanics:move/poison-jab",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/honchkrow",
+        "level": 42,
+        "ability": "gen4-mechanics:ability/super-luck",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "naughty",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/sucker-punch",
+          "pokemon:move/drill-peck",
+          "gen4-mechanics:move/dark-pulse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/team-rocket-admin-543",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/arbok",
+        "level": 53,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/poison-jab",
+          "pokemon:move/earthquake",
+          "pokemon:move/glare",
+          "pokemon:move/rock-slide"
+        ]
+      },
+      {
+        "species": "pokemon:species/muk",
+        "level": 54,
+        "ability": "pokemon:ability/sticky-hold",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/poison-jab",
+          "pokemon:move/brick-break",
+          "pokemon:move/flamethrower",
+          "pokemon:move/acid-armor"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/leafeon",
+        "level": 55,
+        "ability": "pokemon:ability/chlorophyll",
+        "held_item": "pokemon:item/miracle-seed",
+        "nature": "jolly",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/leaf-blade",
+          "gen4-mechanics:move/x-scissor",
+          "pokemon:move/synthesis",
+          "pokemon:move/swords-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/lickilicky",
+        "level": 56,
+        "ability": "pokemon:ability/own-tempo",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/body-slam",
+          "gen4-mechanics:move/power-whip",
+          "gen4-mechanics:move/zen-headbutt",
+          "gen4-mechanics:move/play-rough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/team-rocket-admin-544",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/crobat",
+        "level": 54,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/aerial-ace",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/x-scissor"
+        ]
+      },
+      {
+        "species": "pokemon:species/weezing",
+        "level": 55,
+        "ability": "pokemon:ability/levitate",
+        "nature": "bold",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/dark-pulse",
+          "pokemon:move/flamethrower",
+          "pokemon:move/thunderbolt"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/honchkrow",
+        "level": 56,
+        "ability": "gen4-mechanics:ability/super-luck",
+        "held_item": "pokemon:item/black-glasses",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/brave-bird",
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/sucker-punch",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "pokemon:species/houndoom",
+        "level": 57,
+        "ability": "pokemon:ability/flash-fire",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/nasty-plot",
+          "pokemon:move/sludge-bomb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/scientist-gideon",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/electrode",
+        "level": 52,
+        "ability": "pokemon:ability/static",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/thunderbolt",
+          "pokemon:move/light-screen",
+          "pokemon:move/sonic-boom"
+        ]
+      },
+      {
+        "species": "pokemon:species/jolteon",
+        "level": 53,
+        "ability": "pokemon:ability/volt-absorb",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/thunderbolt",
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/shadow-ball",
+          "pokemon:move/quick-attack"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/magnezone",
+        "level": 55,
+        "ability": "pokemon:ability/sturdy",
+        "held_item": "pokemon:item/magnet",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/flash-cannon",
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/thunder-wave"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/porygon-z",
+        "level": 56,
+        "ability": "gen4-mechanics:ability/download",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/tri-attack",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/discharge",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-332",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 17,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/gust",
+          "pokemon:move/quick-attack",
+          "pokemon:move/sand-attack",
+          "pokemon:move/whirlwind"
+        ]
+      },
+      {
+        "species": "pokemon:species/rattata",
+        "level": 16,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/quick-attack",
+          "pokemon:move/hyper-fang",
+          "pokemon:move/bite",
+          "pokemon:move/tail-whip"
+        ]
+      },
+      {
+        "species": "pokemon:species/abra",
+        "level": 17,
+        "ability": "pokemon:ability/synchronize",
+        "nature": "timid",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/light-screen",
+          "pokemon:move/reflect",
+          "pokemon:move/flash",
+          "pokemon:move/teleport"
+        ]
+      },
+      {
+        "species": "pokemon:species/squirtle",
+        "level": 19,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "modest",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/water-gun",
+          "pokemon:move/bite",
+          "pokemon:move/rapid-spin",
+          "pokemon:move/withdraw"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-333",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 17,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/gust",
+          "pokemon:move/quick-attack",
+          "pokemon:move/sand-attack",
+          "pokemon:move/whirlwind"
+        ]
+      },
+      {
+        "species": "pokemon:species/rattata",
+        "level": 16,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/quick-attack",
+          "pokemon:move/hyper-fang",
+          "pokemon:move/bite",
+          "pokemon:move/tail-whip"
+        ]
+      },
+      {
+        "species": "pokemon:species/abra",
+        "level": 17,
+        "ability": "pokemon:ability/synchronize",
+        "nature": "timid",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/light-screen",
+          "pokemon:move/reflect",
+          "pokemon:move/flash",
+          "pokemon:move/teleport"
+        ]
+      },
+      {
+        "species": "pokemon:species/bulbasaur",
+        "level": 19,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "modest",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/vine-whip",
+          "pokemon:move/leech-seed",
+          "pokemon:move/poison-powder",
+          "pokemon:move/tackle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-334",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 17,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/gust",
+          "pokemon:move/quick-attack",
+          "pokemon:move/sand-attack",
+          "pokemon:move/whirlwind"
+        ]
+      },
+      {
+        "species": "pokemon:species/rattata",
+        "level": 16,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/quick-attack",
+          "pokemon:move/hyper-fang",
+          "pokemon:move/bite",
+          "pokemon:move/tail-whip"
+        ]
+      },
+      {
+        "species": "pokemon:species/abra",
+        "level": 17,
+        "ability": "pokemon:ability/synchronize",
+        "nature": "timid",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/light-screen",
+          "pokemon:move/reflect",
+          "pokemon:move/flash",
+          "pokemon:move/teleport"
+        ]
+      },
+      {
+        "species": "pokemon:species/charmander",
+        "level": 19,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "hasty",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/ember",
+          "pokemon:move/metal-claw",
+          "pokemon:move/smokescreen",
+          "pokemon:move/scratch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-426",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 20,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/sand-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/raticate",
+        "level": 19,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/hyper-fang",
+          "pokemon:move/quick-attack",
+          "pokemon:move/pursuit",
+          "pokemon:move/scary-face"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 20,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/psybeam",
+          "pokemon:move/recover",
+          "pokemon:move/reflect",
+          "pokemon:move/disable"
+        ]
+      },
+      {
+        "species": "pokemon:species/wartortle",
+        "level": 22,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "modest",
+        "ivs": 16,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/bite",
+          "pokemon:move/rapid-spin",
+          "pokemon:move/protect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-427",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 20,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/sand-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/raticate",
+        "level": 19,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/hyper-fang",
+          "pokemon:move/quick-attack",
+          "pokemon:move/pursuit",
+          "pokemon:move/scary-face"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 20,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/psybeam",
+          "pokemon:move/recover",
+          "pokemon:move/reflect",
+          "pokemon:move/disable"
+        ]
+      },
+      {
+        "species": "pokemon:species/ivysaur",
+        "level": 22,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "modest",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/razor-leaf",
+          "pokemon:move/giga-drain",
+          "pokemon:move/leech-seed",
+          "pokemon:move/sleep-powder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-428",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 20,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/sand-attack"
+        ]
+      },
+      {
+        "species": "pokemon:species/raticate",
+        "level": 19,
+        "ability": "pokemon:ability/guts",
+        "nature": "jolly",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/hyper-fang",
+          "pokemon:move/quick-attack",
+          "pokemon:move/pursuit",
+          "pokemon:move/scary-face"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 20,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/psybeam",
+          "pokemon:move/recover",
+          "pokemon:move/reflect",
+          "pokemon:move/disable"
+        ]
+      },
+      {
+        "species": "pokemon:species/charmeleon",
+        "level": 22,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "hasty",
+        "ivs": 16,
+        "moves": [
+          "pokemon:move/ember",
+          "pokemon:move/metal-claw",
+          "gen4-mechanics:move/shadow-claw",
+          "pokemon:move/smokescreen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-429",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 26,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/growlithe",
+        "level": 26,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/flame-wheel",
+          "pokemon:move/bite",
+          "gen4-mechanics:move/play-rough",
+          "pokemon:move/take-down"
+        ]
+      },
+      {
+        "species": "pokemon:species/exeggcute",
+        "level": 25,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "modest",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/confusion",
+          "pokemon:move/leech-seed",
+          "pokemon:move/stun-spore"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 25,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/psybeam",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/recover",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/wartortle",
+        "level": 28,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/bite",
+          "pokemon:move/ice-beam",
+          "pokemon:move/rapid-spin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-430",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 26,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 26,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/bite",
+          "pokemon:move/dragon-rage",
+          "pokemon:move/leer"
+        ]
+      },
+      {
+        "species": "pokemon:species/growlithe",
+        "level": 25,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/flame-wheel",
+          "pokemon:move/bite",
+          "gen4-mechanics:move/play-rough",
+          "pokemon:move/take-down"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 25,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/psybeam",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/recover",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/ivysaur",
+        "level": 28,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/sleep-powder",
+          "pokemon:move/leech-seed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-431",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeotto",
+        "level": 26,
+        "ability": "pokemon:ability/keen-eye",
+        "nature": "jolly",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/wing-attack",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/exeggcute",
+        "level": 26,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "modest",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/confusion",
+          "pokemon:move/leech-seed",
+          "pokemon:move/stun-spore"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 25,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/bite",
+          "pokemon:move/dragon-rage",
+          "pokemon:move/leer"
+        ]
+      },
+      {
+        "species": "pokemon:species/kadabra",
+        "level": 25,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/psybeam",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/recover",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/charmeleon",
+        "level": 28,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "hasty",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/shadow-claw",
+          "pokemon:move/brick-break",
+          "pokemon:move/metal-claw"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-432",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 38,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/ambipom",
+        "level": 37,
+        "ability": "gen4-mechanics:ability/technician",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/double-hit",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/shadow-claw",
+          "gen4-mechanics:move/play-rough"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/leafeon",
+        "level": 38,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/seed-bomb",
+          "gen4-mechanics:move/x-scissor",
+          "pokemon:move/quick-attack",
+          "pokemon:move/synthesis"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 39,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/blastoise",
+        "level": 41,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon",
+          "pokemon:move/bite"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-433",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 38,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/ambipom",
+        "level": 37,
+        "ability": "gen4-mechanics:ability/technician",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/double-hit",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/shadow-claw",
+          "gen4-mechanics:move/play-rough"
+        ]
+      },
+      {
+        "species": "pokemon:species/arcanine",
+        "level": 38,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "pokemon:move/extreme-speed",
+          "gen4-mechanics:move/play-rough",
+          "pokemon:move/bite"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 39,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/venusaur",
+        "level": 41,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/sleep-powder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-434",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/pidgeot",
+        "level": 38,
+        "ability": "gen4-mechanics:ability/tangled-feet",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/aerial-ace",
+          "pokemon:move/quick-attack",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/feather-dance"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/ambipom",
+        "level": 37,
+        "ability": "gen4-mechanics:ability/technician",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/double-hit",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/shadow-claw",
+          "gen4-mechanics:move/play-rough"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 38,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/bite",
+          "pokemon:move/earthquake",
+          "pokemon:move/return"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 39,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/charizard",
+        "level": 41,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dragon-pulse",
+          "pokemon:move/aerial-ace",
+          "gen4-mechanics:move/focus-blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-435",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 48,
+        "ability": "pokemon:ability/serene-grace",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/encore"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/weavile",
+        "level": 49,
+        "ability": "pokemon:ability/pressure",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/electivire",
+        "level": 49,
+        "ability": "pokemon:ability/volt-absorb",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/thunder-punch",
+          "pokemon:move/fire-punch",
+          "pokemon:move/brick-break",
+          "gen4-mechanics:move/wild-charge"
+        ]
+      },
+      {
+        "species": "pokemon:species/arcanine",
+        "level": 50,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "pokemon:move/extreme-speed",
+          "gen4-mechanics:move/play-rough",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 51,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/blastoise",
+        "level": 54,
+        "ability": "pokemon:ability/torrent",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/ice-beam",
+          "gen4-mechanics:move/flash-cannon",
+          "gen4-mechanics:move/focus-blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-436",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 48,
+        "ability": "pokemon:ability/serene-grace",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/encore"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/weavile",
+        "level": 49,
+        "ability": "pokemon:ability/pressure",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/electivire",
+        "level": 49,
+        "ability": "pokemon:ability/volt-absorb",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/thunder-punch",
+          "pokemon:move/fire-punch",
+          "pokemon:move/brick-break",
+          "gen4-mechanics:move/wild-charge"
+        ]
+      },
+      {
+        "species": "pokemon:species/gyarados",
+        "level": 50,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/waterfall",
+          "pokemon:move/earthquake",
+          "pokemon:move/dragon-dance",
+          "pokemon:move/return"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 51,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/venusaur",
+        "level": 54,
+        "ability": "pokemon:ability/overgrow",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "modest",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/synthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/rival-terry-437",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "gen4-crossgen-evos:species/togekiss",
+        "level": 48,
+        "ability": "pokemon:ability/serene-grace",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/air-slash",
+          "gen4-mechanics:move/aura-sphere",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/encore"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/weavile",
+        "level": 49,
+        "ability": "pokemon:ability/pressure",
+        "nature": "jolly",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/night-slash",
+          "gen4-mechanics:move/ice-shard",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/poison-jab"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/electivire",
+        "level": 49,
+        "ability": "pokemon:ability/volt-absorb",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/thunder-punch",
+          "pokemon:move/fire-punch",
+          "pokemon:move/brick-break",
+          "gen4-mechanics:move/wild-charge"
+        ]
+      },
+      {
+        "species": "pokemon:species/exeggutor",
+        "level": 50,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "modest",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/psychic",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/sunny-day"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 51,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "pokemon:species/charizard",
+        "level": 54,
+        "ability": "pokemon:ability/blaze",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 26,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dragon-pulse",
+          "gen4-mechanics:move/focus-blast",
+          "pokemon:move/aerial-ace"
+        ]
+      }
+    ]
+  }
+]

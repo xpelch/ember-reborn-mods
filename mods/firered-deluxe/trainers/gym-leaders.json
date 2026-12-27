@@ -1,0 +1,487 @@
+[
+  {
+    "id": "pokemon:trainer/leader-brock",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [],
+    "party": [
+      {
+        "species": "pokemon:species/geodude",
+        "level": 12,
+        "ability": "pokemon:ability/sturdy",
+        "nature": "impish",
+        "ivs": 12,
+        "moves": [
+          "pokemon:move/rock-throw",
+          "pokemon:move/tackle",
+          "pokemon:move/defense-curl",
+          "pokemon:move/mud-sport"
+        ]
+      },
+      {
+        "species": "pokemon:species/onix",
+        "level": 14,
+        "ability": "pokemon:ability/rock-head",
+        "nature": "adamant",
+        "ivs": 14,
+        "moves": [
+          "pokemon:move/rock-throw",
+          "pokemon:move/bind",
+          "pokemon:move/screech",
+          "pokemon:move/rage"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-misty",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/super-potion"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/staryu",
+        "level": 19,
+        "ability": "pokemon:ability/natural-cure",
+        "nature": "timid",
+        "ivs": 14,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/swift",
+          "pokemon:move/recover",
+          "pokemon:move/rapid-spin"
+        ]
+      },
+      {
+        "species": "pokemon:species/psyduck",
+        "level": 20,
+        "ability": "pokemon:ability/cloud-nine",
+        "nature": "modest",
+        "ivs": 14,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/confusion",
+          "pokemon:move/disable",
+          "pokemon:move/scratch"
+        ]
+      },
+      {
+        "species": "pokemon:species/starmie",
+        "level": 22,
+        "ability": "pokemon:ability/natural-cure",
+        "held_item": "pokemon:item/oran-berry",
+        "nature": "timid",
+        "ivs": 16,
+        "moves": [
+          "gen4-mechanics:move/scald",
+          "pokemon:move/swift",
+          "pokemon:move/recover",
+          "pokemon:move/confuse-ray"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-lt-surge",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/super-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/voltorb",
+        "level": 22,
+        "ability": "pokemon:ability/static",
+        "nature": "timid",
+        "ivs": 16,
+        "moves": [
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/sonic-boom",
+          "pokemon:move/light-screen",
+          "pokemon:move/spark"
+        ]
+      },
+      {
+        "species": "pokemon:species/magneton",
+        "level": 23,
+        "ability": "pokemon:ability/sturdy",
+        "nature": "modest",
+        "ivs": 16,
+        "moves": [
+          "gen4-mechanics:move/volt-switch",
+          "gen4-mechanics:move/flash-cannon",
+          "pokemon:move/thunder-wave",
+          "pokemon:move/sonic-boom"
+        ]
+      },
+      {
+        "species": "pokemon:species/raichu",
+        "level": 25,
+        "ability": "pokemon:ability/static",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "hasty",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/volt-switch",
+          "pokemon:move/thunderbolt",
+          "pokemon:move/brick-break",
+          "pokemon:move/quick-attack"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-erika",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/victreebel",
+        "level": 29,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "naughty",
+        "ivs": 18,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/sleep-powder",
+          "pokemon:move/razor-leaf"
+        ]
+      },
+      {
+        "species": "pokemon:species/vileplume",
+        "level": 30,
+        "ability": "pokemon:ability/chlorophyll",
+        "nature": "modest",
+        "ivs": 18,
+        "moves": [
+          "pokemon:move/giga-drain",
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/stun-spore"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/tangrowth",
+        "level": 32,
+        "ability": "pokemon:ability/chlorophyll",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "relaxed",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/giga-drain",
+          "gen4-mechanics:move/power-whip",
+          "pokemon:move/ancient-power"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-koga",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/crobat",
+        "level": 39,
+        "ability": "pokemon:ability/inner-focus",
+        "nature": "jolly",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/aerial-ace",
+          "gen4-mechanics:move/u-turn",
+          "pokemon:move/confuse-ray"
+        ]
+      },
+      {
+        "species": "pokemon:species/arbok",
+        "level": 40,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 20,
+        "moves": [
+          "gen4-mechanics:move/poison-jab",
+          "pokemon:move/earthquake",
+          "pokemon:move/glare",
+          "pokemon:move/rock-slide"
+        ]
+      },
+      {
+        "species": "pokemon:species/muk",
+        "level": 41,
+        "ability": "pokemon:ability/sticky-hold",
+        "nature": "adamant",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/poison-jab",
+          "pokemon:move/brick-break",
+          "pokemon:move/body-slam",
+          "pokemon:move/acid-armor"
+        ]
+      },
+      {
+        "species": "pokemon:species/weezing",
+        "level": 44,
+        "ability": "pokemon:ability/levitate",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "bold",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/sludge-bomb",
+          "gen4-mechanics:move/dark-pulse",
+          "pokemon:move/flamethrower",
+          "pokemon:move/toxic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-sabrina",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/mr-mime",
+        "level": 40,
+        "ability": "gen4-mechanics:ability/filter",
+        "nature": "timid",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/psychic",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/light-screen",
+          "pokemon:move/reflect"
+        ]
+      },
+      {
+        "species": "pokemon:species/espeon",
+        "level": 41,
+        "ability": "pokemon:ability/synchronize",
+        "nature": "timid",
+        "ivs": 20,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/dazzling-gleam",
+          "pokemon:move/calm-mind"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/gallade",
+        "level": 42,
+        "ability": "gen4-mechanics:ability/steadfast",
+        "held_item": "pokemon:item/black-belt",
+        "nature": "jolly",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/psycho-cut",
+          "gen4-mechanics:move/drain-punch",
+          "gen4-mechanics:move/night-slash",
+          "pokemon:move/swords-dance"
+        ]
+      },
+      {
+        "species": "pokemon:species/alakazam",
+        "level": 44,
+        "ability": "pokemon:ability/inner-focus",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "timid",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/psychic",
+          "pokemon:move/shadow-ball",
+          "gen4-mechanics:move/energy-ball",
+          "pokemon:move/calm-mind"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-blaine",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/ninetales",
+        "level": 44,
+        "ability": "pokemon:ability/flash-fire",
+        "nature": "timid",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "gen4-mechanics:move/dark-pulse",
+          "gen4-mechanics:move/dazzling-gleam",
+          "gen4-mechanics:move/nasty-plot"
+        ]
+      },
+      {
+        "species": "pokemon:species/rapidash",
+        "level": 45,
+        "ability": "pokemon:ability/flash-fire",
+        "nature": "jolly",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/fire-blast",
+          "gen4-mechanics:move/play-rough",
+          "gen4-mechanics:move/poison-jab",
+          "pokemon:move/double-edge"
+        ]
+      },
+      {
+        "species": "pokemon:species/arcanine",
+        "level": 46,
+        "ability": "pokemon:ability/intimidate",
+        "nature": "adamant",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/flamethrower",
+          "pokemon:move/extreme-speed",
+          "gen4-mechanics:move/play-rough",
+          "gen4-mechanics:move/iron-head"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/magmortar",
+        "level": 49,
+        "ability": "pokemon:ability/flame-body",
+        "held_item": "pokemon:item/charcoal",
+        "nature": "modest",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/lava-plume",
+          "gen4-mechanics:move/focus-blast",
+          "gen4-mechanics:move/dark-pulse",
+          "pokemon:move/thunder-punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pokemon:trainer/leader-giovanni",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "items": [
+      "pokemon:item/hyper-potion",
+      "pokemon:item/hyper-potion",
+      "pokemon:item/full-heal"
+    ],
+    "party": [
+      {
+        "species": "pokemon:species/dugtrio",
+        "level": 47,
+        "ability": "pokemon:ability/arena-trap",
+        "nature": "jolly",
+        "ivs": 22,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/stone-edge",
+          "gen4-mechanics:move/shadow-claw",
+          "pokemon:move/aerial-ace"
+        ]
+      },
+      {
+        "species": "pokemon:species/nidoqueen",
+        "level": 48,
+        "ability": "pokemon:ability/poison-point",
+        "nature": "modest",
+        "ivs": 22,
+        "moves": [
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/sludge-bomb",
+          "pokemon:move/ice-beam",
+          "pokemon:move/flamethrower"
+        ]
+      },
+      {
+        "species": "pokemon:species/nidoking",
+        "level": 49,
+        "ability": "pokemon:ability/poison-point",
+        "nature": "naive",
+        "ivs": 24,
+        "moves": [
+          "gen4-mechanics:move/poison-jab",
+          "gen4-mechanics:move/earth-power",
+          "pokemon:move/ice-beam",
+          "pokemon:move/thunderbolt"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/gliscor",
+        "level": 50,
+        "ability": "pokemon:ability/hyper-cutter",
+        "held_item": "pokemon:item/soft-sand",
+        "nature": "impish",
+        "ivs": 24,
+        "moves": [
+          "pokemon:move/earthquake",
+          "gen4-mechanics:move/x-scissor",
+          "gen4-mechanics:move/u-turn",
+          "gen4-mechanics:move/ice-fang"
+        ]
+      },
+      {
+        "species": "gen4-crossgen-evos:species/rhyperior",
+        "level": 52,
+        "ability": "gen4-mechanics:ability/solid-rock",
+        "held_item": "pokemon:item/sitrus-berry",
+        "nature": "adamant",
+        "ivs": 26,
+        "moves": [
+          "gen4-mechanics:move/stone-edge",
+          "pokemon:move/earthquake",
+          "pokemon:move/megahorn",
+          "gen4-mechanics:move/iron-head"
+        ]
+      }
+    ]
+  }
+]

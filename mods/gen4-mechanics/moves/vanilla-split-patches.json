@@ -1,0 +1,471 @@
+[
+  {
+    "id": "pokemon:move/absorb",
+    "pp": 25
+  },
+  {
+    "id": "pokemon:move/acid",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/aeroblast",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/air-cutter",
+    "damage_class": "special",
+    "power": 60
+  },
+  {
+    "id": "pokemon:move/ancient-power",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/beat-up",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/bite",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/blaze-kick",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/bubble",
+    "power": 40
+  },
+  {
+    "id": "pokemon:move/bullet-seed",
+    "damage_class": "physical",
+    "power": 25
+  },
+  {
+    "id": "pokemon:move/charm",
+    "type": "gen4-mechanics:type/fairy"
+  },
+  {
+    "id": "pokemon:move/clamp",
+    "damage_class": "physical",
+    "accuracy": 85,
+    "pp": 15
+  },
+  {
+    "id": "pokemon:move/comet-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/covet",
+    "power": 60,
+    "pp": 25
+  },
+  {
+    "id": "pokemon:move/crabhammer",
+    "damage_class": "physical",
+    "power": 100,
+    "accuracy": 90
+  },
+  {
+    "id": "pokemon:move/crunch",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/dig",
+    "power": 80
+  },
+  {
+    "id": "pokemon:move/disable",
+    "accuracy": 100
+  },
+  {
+    "id": "pokemon:move/dive",
+    "damage_class": "physical",
+    "power": 80
+  },
+  {
+    "id": "pokemon:move/dizzy-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/doom-desire",
+    "damage_class": "special",
+    "power": 140,
+    "accuracy": 100
+  },
+  {
+    "id": "pokemon:move/dragon-claw",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/dynamic-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/faint-attack",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/fire-punch",
+    "damage_class": "physical",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/flame-wheel",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/flash",
+    "accuracy": 100
+  },
+  {
+    "id": "pokemon:move/fly",
+    "power": 90
+  },
+  {
+    "id": "pokemon:move/focus-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/fury-cutter",
+    "power": 40
+  },
+  {
+    "id": "pokemon:move/future-sight",
+    "power": 120,
+    "accuracy": 100,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/giga-drain",
+    "power": 75,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/glare",
+    "accuracy": 100
+  },
+  {
+    "id": "pokemon:move/gust",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/hi-jump-kick",
+    "power": 130,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/hidden-power",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/hyper-beam",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/hyper-voice",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/ice-ball",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/ice-punch",
+    "damage_class": "physical",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/icicle-spear",
+    "damage_class": "physical",
+    "power": 25
+  },
+  {
+    "id": "pokemon:move/jump-kick",
+    "power": 100,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/knock-off",
+    "damage_class": "physical",
+    "power": 65
+  },
+  {
+    "id": "pokemon:move/leaf-blade",
+    "damage_class": "physical",
+    "power": 90
+  },
+  {
+    "id": "pokemon:move/leech-life",
+    "power": 80,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/mach-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/mega-drain",
+    "pp": 15
+  },
+  {
+    "id": "pokemon:move/mega-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/meteor-mash",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/moonlight",
+    "type": "gen4-mechanics:type/fairy"
+  },
+  {
+    "id": "pokemon:move/mud-shot",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/mud-slap",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/needle-arm",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/night-shade",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/outrage",
+    "damage_class": "physical",
+    "power": 120,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/petal-dance",
+    "power": 120,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/pin-missile",
+    "power": 25,
+    "accuracy": 95
+  },
+  {
+    "id": "pokemon:move/pursuit",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/razor-leaf",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/razor-wind",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/recover",
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/rock-blast",
+    "accuracy": 90
+  },
+  {
+    "id": "pokemon:move/rock-smash",
+    "power": 40
+  },
+  {
+    "id": "pokemon:move/rock-tomb",
+    "power": 60,
+    "accuracy": 95,
+    "pp": 15
+  },
+  {
+    "id": "pokemon:move/sacred-fire",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/shadow-ball",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/shadow-punch",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/signal-beam",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/silver-wind",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/sky-uppercut",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/sludge",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/sludge-bomb",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/smog",
+    "damage_class": "special",
+    "power": 30
+  },
+  {
+    "id": "pokemon:move/snore",
+    "damage_class": "special",
+    "power": 50
+  },
+  {
+    "id": "pokemon:move/sonic-boom",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/spark",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/spit-up",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/sweet-kiss",
+    "type": "gen4-mechanics:type/fairy"
+  },
+  {
+    "id": "pokemon:move/swift",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/tackle",
+    "power": 40,
+    "accuracy": 100
+  },
+  {
+    "id": "pokemon:move/thief",
+    "damage_class": "physical",
+    "power": 60,
+    "pp": 25
+  },
+  {
+    "id": "pokemon:move/thrash",
+    "power": 120,
+    "pp": 10
+  },
+  {
+    "id": "pokemon:move/thunder-punch",
+    "damage_class": "physical",
+    "flags": [
+      "contact",
+      "protectable",
+      "mirrorable",
+      "punch"
+    ]
+  },
+  {
+    "id": "pokemon:move/toxic",
+    "accuracy": 90
+  },
+  {
+    "id": "pokemon:move/tri-attack",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/uproar",
+    "power": 90
+  },
+  {
+    "id": "pokemon:move/vine-whip",
+    "damage_class": "physical",
+    "power": 45,
+    "pp": 25
+  },
+  {
+    "id": "pokemon:move/volt-tackle",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/waterfall",
+    "damage_class": "physical"
+  },
+  {
+    "id": "pokemon:move/weather-ball",
+    "damage_class": "special"
+  },
+  {
+    "id": "pokemon:move/will-o-wisp",
+    "accuracy": 85
+  },
+  {
+    "id": "pokemon:move/zap-cannon",
+    "power": 120
+  }
+]

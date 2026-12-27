@@ -1,0 +1,1457 @@
+[
+  {
+    "id": "gen4-mechanics:animation/aura-sphere",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-charge"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 0,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker",
+        "start_scale": 50,
+        "end_scale": 145,
+        "tint": "#3399FF",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 14,
+        "sound": "pokemon:sound/se-m-psybeam2"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 14,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 135,
+        "end_scale": 150,
+        "tint": "#3399FF",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 30,
+        "duration_frames": 8,
+        "color": "#88CCFF",
+        "intensity": 9
+      },
+      {
+        "kind": "shake",
+        "start_frame": 30,
+        "duration_frames": 12,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/baby-doll-eyes",
+    "duration_frames": 36,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-charm"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "target",
+        "start_offset_x": -12,
+        "start_offset_y": -10,
+        "end_offset_x": -12,
+        "end_offset_y": -14,
+        "start_scale": 60,
+        "end_scale": 130,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 8,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "target",
+        "start_offset_x": 12,
+        "start_offset_y": -6,
+        "end_offset_x": 12,
+        "end_offset_y": -12,
+        "start_scale": 60,
+        "end_scale": 130,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 12,
+        "duration_frames": 8,
+        "color": "#FFD6EC",
+        "intensity": 6
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 20,
+        "sound": "pokemon:sound/se-m-stat-decrease"
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/close-combat",
+    "duration_frames": 46,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-comet-punch"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 10,
+        "file": {
+          "file": "assets/animations/slash-arc.png",
+          "sha256": "a488493349e618ea5d5b77b48544314f0ca2e34958060cc8bb92228f956dda34"
+        },
+        "trajectory": "target",
+        "start_offset_x": -14,
+        "start_offset_y": -8,
+        "end_offset_x": 8,
+        "end_offset_y": 8,
+        "tint": "#FF5533",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "shake",
+        "start_frame": 4,
+        "duration_frames": 8,
+        "target": "target",
+        "amplitude_x": 6,
+        "amplitude_y": 3,
+        "period_frames": 2
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 14,
+        "sound": "pokemon:sound/se-m-brick-break"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 14,
+        "duration_frames": 10,
+        "file": {
+          "file": "assets/animations/slash-arc.png",
+          "sha256": "a488493349e618ea5d5b77b48544314f0ca2e34958060cc8bb92228f956dda34"
+        },
+        "trajectory": "target",
+        "start_offset_x": 14,
+        "start_offset_y": -10,
+        "end_offset_x": -8,
+        "end_offset_y": 10,
+        "tint": "#FF8833",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "shake",
+        "start_frame": 16,
+        "duration_frames": 8,
+        "target": "target",
+        "amplitude_x": 6,
+        "amplitude_y": 3,
+        "period_frames": 2
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 26,
+        "sound": "pokemon:sound/se-m-mega-kick"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 26,
+        "duration_frames": 8,
+        "color": "#FF4422",
+        "intensity": 10
+      },
+      {
+        "kind": "shake",
+        "start_frame": 26,
+        "duration_frames": 16,
+        "target": "target",
+        "amplitude_x": 8,
+        "amplitude_y": 4,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/dark-pulse",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-nightmare"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/dark-ring.png",
+          "sha256": "7e5ac33fd00cf36dc69b97860fe9820b68da384b3b3c5cf72783cbd336dc9929"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 60,
+        "end_scale": 175,
+        "start_alpha": 14,
+        "end_alpha": 4,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/dark-ring.png",
+          "sha256": "7e5ac33fd00cf36dc69b97860fe9820b68da384b3b3c5cf72783cbd336dc9929"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 60,
+        "end_scale": 185,
+        "start_alpha": 14,
+        "end_alpha": 4,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 22,
+        "sound": "pokemon:sound/se-m-faint-attack"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 22,
+        "duration_frames": 10,
+        "color": "#441166",
+        "intensity": 10
+      },
+      {
+        "kind": "shake",
+        "start_frame": 24,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/dazzling-gleam",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-shiny"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 4,
+        "duration_frames": 14,
+        "color": "#FFE4F2",
+        "intensity": 12
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 6,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "target",
+        "start_offset_x": -18,
+        "start_offset_y": -14,
+        "end_offset_x": -6,
+        "end_offset_y": 6,
+        "start_scale": 60,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "target",
+        "start_offset_x": 18,
+        "start_offset_y": -10,
+        "end_offset_x": 4,
+        "end_offset_y": 10,
+        "start_scale": 60,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 16,
+        "sound": "pokemon:sound/se-m-morning-sun"
+      },
+      {
+        "kind": "shake",
+        "start_frame": 18,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 4,
+        "amplitude_y": 3,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/defog",
+    "duration_frames": 42,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-haze"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 4,
+        "duration_frames": 12,
+        "color": "#DDEEFF",
+        "intensity": 7
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 14,
+        "sound": "pokemon:sound/se-m-gust"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 12,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/wind-slash.png",
+          "sha256": "6256e3f4184b14d17ea4c095e937e8a2b248e438d4e27e7ce57dc88923d571d2"
+        },
+        "trajectory": "attacker_to_target",
+        "start_offset_y": -12,
+        "end_offset_y": 8,
+        "start_scale": 100,
+        "end_scale": 170,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 18,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/wind-slash.png",
+          "sha256": "6256e3f4184b14d17ea4c095e937e8a2b248e438d4e27e7ce57dc88923d571d2"
+        },
+        "trajectory": "attacker_to_target",
+        "start_offset_y": 10,
+        "end_offset_y": -10,
+        "start_scale": 100,
+        "end_scale": 170,
+        "priority": 1
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/disarming-voice",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-charm"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/sound-ring.png",
+          "sha256": "cc0afe03ae6337da67ea13a145633b70065fb49d81ab04a54c62cfc3c99393d8"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 55,
+        "end_scale": 165,
+        "tint": "#FF88C2",
+        "tint_amount": 8,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/fairy-heart.png",
+          "sha256": "8da9502ff3cb2ee78a971d733c204a42b3e97090a6449fd2510ebfdc116384e4"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -28,
+        "priority": 1
+      },
+      {
+        "kind": "shake",
+        "start_frame": 24,
+        "duration_frames": 10,
+        "target": "target",
+        "amplitude_x": 3,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/draco-meteor",
+    "duration_frames": 56,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-dragon-rage"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 2,
+        "duration_frames": 10,
+        "color": "#552288",
+        "intensity": 8
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 8,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/meteor.png",
+          "sha256": "59ca34b8e7b82db0cfab8c824caa27f3654a7135facb8947639f690e133ed84c"
+        },
+        "trajectory": "target",
+        "start_offset_x": -48,
+        "start_offset_y": -56,
+        "end_offset_x": -4,
+        "end_offset_y": 6,
+        "start_scale": 80,
+        "end_scale": 140,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 18,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/meteor.png",
+          "sha256": "59ca34b8e7b82db0cfab8c824caa27f3654a7135facb8947639f690e133ed84c"
+        },
+        "trajectory": "target",
+        "start_offset_x": -32,
+        "start_offset_y": -60,
+        "end_offset_x": 10,
+        "end_offset_y": 4,
+        "start_scale": 90,
+        "end_scale": 150,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 24,
+        "sound": "pokemon:sound/se-m-explosion"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 26,
+        "duration_frames": 12,
+        "color": "#FF6622",
+        "intensity": 12
+      },
+      {
+        "kind": "shake",
+        "start_frame": 26,
+        "duration_frames": 22,
+        "target": "screen",
+        "amplitude_x": 6,
+        "amplitude_y": 4,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/draining-kiss",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-charm"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 16,
+        "file": {
+          "file": "assets/animations/fairy-heart.png",
+          "sha256": "8da9502ff3cb2ee78a971d733c204a42b3e97090a6449fd2510ebfdc116384e4"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -20,
+        "start_scale": 90,
+        "end_scale": 135,
+        "priority": 1
+      },
+      {
+        "kind": "shake",
+        "start_frame": 16,
+        "duration_frames": 8,
+        "target": "target",
+        "amplitude_x": 3,
+        "amplitude_y": 2,
+        "period_frames": 2
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 20,
+        "sound": "pokemon:sound/se-m-absorb-2"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 20,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "bezier_target_to_attacker",
+        "control_offset_y": -24,
+        "tint": "#88FFBB",
+        "tint_amount": 8,
+        "priority": 1
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/energy-ball",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-giga-drain"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 0,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker",
+        "start_scale": 55,
+        "end_scale": 145,
+        "tint": "#44DD55",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 14,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -18,
+        "start_scale": 140,
+        "end_scale": 150,
+        "tint": "#44DD55",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 30,
+        "sound": "pokemon:sound/se-bang"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 30,
+        "duration_frames": 8,
+        "color": "#99FF99",
+        "intensity": 8
+      },
+      {
+        "kind": "shake",
+        "start_frame": 30,
+        "duration_frames": 12,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/fairy-wind",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-gust"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/wind-slash.png",
+          "sha256": "6256e3f4184b14d17ea4c095e937e8a2b248e438d4e27e7ce57dc88923d571d2"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -20,
+        "tint": "#FF99CC",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 8,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": 16,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 20,
+        "sound": "pokemon:sound/se-shiny"
+      },
+      {
+        "kind": "shake",
+        "start_frame": 22,
+        "duration_frames": 10,
+        "target": "target",
+        "amplitude_x": 3,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/flash-cannon",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-harden"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 0,
+        "duration_frames": 12,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker",
+        "start_scale": 60,
+        "end_scale": 155,
+        "tint": "#DDEEFF",
+        "tint_amount": 8,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 12,
+        "sound": "pokemon:sound/se-m-hyper-beam"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 12,
+        "duration_frames": 16,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 150,
+        "end_scale": 170,
+        "tint": "#DDEEFF",
+        "tint_amount": 8,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 26,
+        "duration_frames": 10,
+        "color": "#FFFFFF",
+        "intensity": 12
+      },
+      {
+        "kind": "shake",
+        "start_frame": 26,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 6,
+        "amplitude_y": 3,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/moonblast",
+    "duration_frames": 52,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-moonlight"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 0,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/moon-orb.png",
+          "sha256": "470d91364ac01dd2a3b269953cc35ced3fa4313eb19fd0050af69567bece0722"
+        },
+        "trajectory": "attacker",
+        "start_offset_y": -28,
+        "end_offset_y": -22,
+        "start_scale": 55,
+        "end_scale": 145,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 18,
+        "sound": "pokemon:sound/se-shiny"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 18,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/moon-orb.png",
+          "sha256": "470d91364ac01dd2a3b269953cc35ced3fa4313eb19fd0050af69567bece0722"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "start_offset_y": -20,
+        "control_offset_y": -32,
+        "start_scale": 135,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 34,
+        "sound": "pokemon:sound/se-m-hyper-beam2"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 34,
+        "duration_frames": 10,
+        "color": "#FFB6D9",
+        "intensity": 12
+      },
+      {
+        "kind": "shake",
+        "start_frame": 34,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 6,
+        "amplitude_y": 3,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/nasty-plot",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-swagger"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/dark-ring.png",
+          "sha256": "7e5ac33fd00cf36dc69b97860fe9820b68da384b3b3c5cf72783cbd336dc9929"
+        },
+        "trajectory": "attacker",
+        "start_scale": 55,
+        "end_scale": 170,
+        "start_alpha": 14,
+        "end_alpha": 4,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 10,
+        "duration_frames": 10,
+        "color": "#662299",
+        "intensity": 8
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 22,
+        "sound": "pokemon:sound/se-m-stat-increase"
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/play-rough",
+    "duration_frames": 46,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-charm"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/fairy-heart.png",
+          "sha256": "8da9502ff3cb2ee78a971d733c204a42b3e97090a6449fd2510ebfdc116384e4"
+        },
+        "trajectory": "target",
+        "start_offset_x": -16,
+        "start_offset_y": -10,
+        "end_offset_x": 12,
+        "end_offset_y": 6,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 12,
+        "sound": "pokemon:sound/se-m-comet-punch"
+      },
+      {
+        "kind": "shake",
+        "start_frame": 12,
+        "duration_frames": 10,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 3,
+        "period_frames": 2
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 16,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "target",
+        "start_offset_x": 14,
+        "start_offset_y": -12,
+        "end_offset_x": -10,
+        "end_offset_y": 10,
+        "start_scale": 80,
+        "end_scale": 150,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 26,
+        "sound": "pokemon:sound/se-m-mega-kick"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 26,
+        "duration_frames": 8,
+        "color": "#FFC2E2",
+        "intensity": 9
+      },
+      {
+        "kind": "shake",
+        "start_frame": 26,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 6,
+        "amplitude_y": 4,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/roost",
+    "duration_frames": 42,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-wing-attack"
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 10,
+        "sound": "pokemon:sound/se-m-morning-sun"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 6,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "attacker",
+        "start_offset_x": -12,
+        "start_offset_y": -24,
+        "end_offset_x": -6,
+        "end_offset_y": 8,
+        "tint": "#FFEE88",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 12,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/fairy-star.png",
+          "sha256": "4075e4b6248449718c05bd9394cdf039439b05779f18b8b894381de0573caaf4"
+        },
+        "trajectory": "attacker",
+        "start_offset_x": 12,
+        "start_offset_y": -26,
+        "end_offset_x": 6,
+        "end_offset_y": 8,
+        "tint": "#FFEE88",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 18,
+        "duration_frames": 10,
+        "color": "#FFF5CC",
+        "intensity": 7
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/scald",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-hydro-pump"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 20,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -16,
+        "start_scale": 100,
+        "end_scale": 150,
+        "tint": "#44BBFF",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 22,
+        "sound": "pokemon:sound/se-m-ember"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 22,
+        "duration_frames": 10,
+        "color": "#FF8855",
+        "intensity": 9
+      },
+      {
+        "kind": "shake",
+        "start_frame": 22,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/stealth-rock",
+    "duration_frames": 46,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-rock-throw"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/rock-shard.png",
+          "sha256": "2b44c7f4af958c31b32428a48be26aa83925edff70bca34e75c5964c86f429aa"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -36,
+        "end_offset_x": -18,
+        "end_offset_y": -10,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 8,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/rock-shard.png",
+          "sha256": "2b44c7f4af958c31b32428a48be26aa83925edff70bca34e75c5964c86f429aa"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -44,
+        "end_offset_x": 18,
+        "end_offset_y": -12,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 14,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/rock-shard.png",
+          "sha256": "2b44c7f4af958c31b32428a48be26aa83925edff70bca34e75c5964c86f429aa"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -28,
+        "end_offset_x": 0,
+        "end_offset_y": 14,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 24,
+        "sound": "pokemon:sound/se-m-rock-throw"
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/stone-edge",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-rock-throw"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 4,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/rock-shard.png",
+          "sha256": "2b44c7f4af958c31b32428a48be26aa83925edff70bca34e75c5964c86f429aa"
+        },
+        "trajectory": "target",
+        "start_offset_x": -16,
+        "start_offset_y": 20,
+        "end_offset_x": -10,
+        "end_offset_y": -12,
+        "start_scale": 90,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 18,
+        "file": {
+          "file": "assets/animations/rock-shard.png",
+          "sha256": "2b44c7f4af958c31b32428a48be26aa83925edff70bca34e75c5964c86f429aa"
+        },
+        "trajectory": "target",
+        "start_offset_x": 16,
+        "start_offset_y": 20,
+        "end_offset_x": 10,
+        "end_offset_y": -14,
+        "start_scale": 90,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 16,
+        "sound": "pokemon:sound/se-m-earthquake"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 18,
+        "duration_frames": 8,
+        "color": "#DDAA66",
+        "intensity": 9
+      },
+      {
+        "kind": "shake",
+        "start_frame": 18,
+        "duration_frames": 18,
+        "target": "target",
+        "amplitude_x": 7,
+        "amplitude_y": 4,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/sucker-punch",
+    "duration_frames": 32,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-faint-attack"
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 2,
+        "duration_frames": 8,
+        "color": "#331144",
+        "intensity": 10
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 4,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/slash-arc.png",
+          "sha256": "a488493349e618ea5d5b77b48544314f0ca2e34958060cc8bb92228f956dda34"
+        },
+        "trajectory": "target",
+        "start_scale": 80,
+        "end_scale": 150,
+        "tint": "#552277",
+        "tint_amount": 11,
+        "priority": 1
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 8,
+        "sound": "pokemon:sound/se-m-brick-break"
+      },
+      {
+        "kind": "shake",
+        "start_frame": 8,
+        "duration_frames": 14,
+        "target": "target",
+        "amplitude_x": 7,
+        "amplitude_y": 3,
+        "period_frames": 2
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/tailwind",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-gust2"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/wind-slash.png",
+          "sha256": "6256e3f4184b14d17ea4c095e937e8a2b248e438d4e27e7ce57dc88923d571d2"
+        },
+        "trajectory": "attacker",
+        "start_offset_x": -36,
+        "start_offset_y": -10,
+        "end_offset_x": 36,
+        "end_offset_y": -16,
+        "start_scale": 110,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 24,
+        "file": {
+          "file": "assets/animations/wind-slash.png",
+          "sha256": "6256e3f4184b14d17ea4c095e937e8a2b248e438d4e27e7ce57dc88923d571d2"
+        },
+        "trajectory": "attacker",
+        "start_offset_x": -32,
+        "start_offset_y": 10,
+        "end_offset_x": 36,
+        "end_offset_y": 4,
+        "start_scale": 110,
+        "end_scale": 160,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 12,
+        "duration_frames": 10,
+        "color": "#CCFFFF",
+        "intensity": 6
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/toxic-spikes",
+    "duration_frames": 44,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-toxic"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/toxic-spike.png",
+          "sha256": "3695adc7b526d9d1e82dcc5b66256d1a44e9612c8c018c72b41c30a12f5eb151"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -34,
+        "end_offset_x": -14,
+        "end_offset_y": 14,
+        "priority": 1
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 10,
+        "duration_frames": 22,
+        "file": {
+          "file": "assets/animations/toxic-spike.png",
+          "sha256": "3695adc7b526d9d1e82dcc5b66256d1a44e9612c8c018c72b41c30a12f5eb151"
+        },
+        "trajectory": "bezier_attacker_to_target",
+        "control_offset_y": -40,
+        "end_offset_x": 14,
+        "end_offset_y": 14,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 22,
+        "duration_frames": 8,
+        "color": "#9944CC",
+        "intensity": 7
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/trick-room",
+    "duration_frames": 48,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-cosmic-power"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 36,
+        "file": {
+          "file": "assets/animations/trick-grid.png",
+          "sha256": "617595319b617c36dbdc37239c7d40eecae5abf4bb542b107ab8f7855f9dd5ad"
+        },
+        "trajectory": "target",
+        "start_scale": 50,
+        "end_scale": 200,
+        "start_alpha": 14,
+        "end_alpha": 6,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 10,
+        "duration_frames": 16,
+        "color": "#CC66FF",
+        "intensity": 9
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 22,
+        "sound": "pokemon:sound/se-m-teleport"
+      },
+      {
+        "kind": "shake",
+        "start_frame": 16,
+        "duration_frames": 18,
+        "target": "screen",
+        "amplitude_x": 3,
+        "amplitude_y": 3,
+        "period_frames": 3
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/u-turn",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-cut"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/slash-arc.png",
+          "sha256": "a488493349e618ea5d5b77b48544314f0ca2e34958060cc8bb92228f956dda34"
+        },
+        "trajectory": "attacker_to_target",
+        "tint": "#88DD44",
+        "tint_amount": 10,
+        "priority": 1
+      },
+      {
+        "kind": "shake",
+        "start_frame": 14,
+        "duration_frames": 8,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 18,
+        "sound": "pokemon:sound/se-m-baton-pass"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 18,
+        "duration_frames": 16,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "bezier_target_to_attacker",
+        "control_offset_y": -24,
+        "tint": "#88DD44",
+        "tint_amount": 10,
+        "priority": 1
+      }
+    ]
+  },
+  {
+    "id": "gen4-mechanics:animation/volt-switch",
+    "duration_frames": 40,
+    "steps": [
+      {
+        "kind": "sfx",
+        "start_frame": 0,
+        "sound": "pokemon:sound/se-m-thunderbolt"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 2,
+        "duration_frames": 14,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "attacker_to_target",
+        "start_scale": 100,
+        "end_scale": 145,
+        "tint": "#FFEE33",
+        "tint_amount": 12,
+        "priority": 1
+      },
+      {
+        "kind": "screen_flash",
+        "start_frame": 14,
+        "duration_frames": 6,
+        "color": "#FFEE55",
+        "intensity": 9
+      },
+      {
+        "kind": "shake",
+        "start_frame": 14,
+        "duration_frames": 8,
+        "target": "target",
+        "amplitude_x": 5,
+        "amplitude_y": 2,
+        "period_frames": 2
+      },
+      {
+        "kind": "sfx",
+        "start_frame": 18,
+        "sound": "pokemon:sound/se-m-baton-pass"
+      },
+      {
+        "kind": "sprite",
+        "start_frame": 18,
+        "duration_frames": 16,
+        "file": {
+          "file": "assets/animations/energy-orb.png",
+          "sha256": "4d4ff5cb64d2b00f1a2ac140f647ef79cd12711e3cba08d270f900d35f9662d6"
+        },
+        "trajectory": "bezier_target_to_attacker",
+        "control_offset_y": -22,
+        "tint": "#FFEE33",
+        "tint_amount": 12,
+        "priority": 1
+      }
+    ]
+  }
+]

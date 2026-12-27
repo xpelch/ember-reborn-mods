@@ -1,0 +1,611 @@
+[
+  {
+    "id": "pokemon:species/absol",
+    "abilities": [
+      "pokemon:ability/pressure",
+      "gen4-mechanics:ability/super-luck"
+    ]
+  },
+  {
+    "id": "pokemon:species/articuno",
+    "abilities": [
+      "pokemon:ability/pressure",
+      "gen4-mechanics:ability/snow-cloak"
+    ]
+  },
+  {
+    "id": "pokemon:species/banette",
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/frisk"
+    ]
+  },
+  {
+    "id": "pokemon:species/bayleef",
+    "abilities": [
+      "pokemon:ability/overgrow",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/beautifly",
+    "abilities": [
+      "pokemon:ability/swarm",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/breloom",
+    "abilities": [
+      "pokemon:ability/effect-spore",
+      "gen4-mechanics:ability/poison-heal"
+    ]
+  },
+  {
+    "id": "pokemon:species/butterfree",
+    "abilities": [
+      "pokemon:ability/compound-eyes",
+      "gen4-mechanics:ability/tinted-lens"
+    ]
+  },
+  {
+    "id": "pokemon:species/camerupt",
+    "abilities": [
+      "pokemon:ability/magma-armor",
+      "gen4-mechanics:ability/solid-rock"
+    ]
+  },
+  {
+    "id": "pokemon:species/charizard",
+    "abilities": [
+      "pokemon:ability/blaze",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/charmander",
+    "abilities": [
+      "pokemon:ability/blaze",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/charmeleon",
+    "abilities": [
+      "pokemon:ability/blaze",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/chikorita",
+    "abilities": [
+      "pokemon:ability/overgrow",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/cloyster",
+    "abilities": [
+      "pokemon:ability/shell-armor",
+      "gen4-mechanics:ability/skill-link"
+    ]
+  },
+  {
+    "id": "pokemon:species/delcatty",
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/normalize"
+    ]
+  },
+  {
+    "id": "pokemon:species/dewgong",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/hydration"
+    ]
+  },
+  {
+    "id": "pokemon:species/drowzee",
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/forewarn"
+    ]
+  },
+  {
+    "id": "pokemon:species/dusclops",
+    "abilities": [
+      "pokemon:ability/pressure",
+      "gen4-mechanics:ability/frisk"
+    ]
+  },
+  {
+    "id": "pokemon:species/duskull",
+    "abilities": [
+      "pokemon:ability/levitate",
+      "gen4-mechanics:ability/frisk"
+    ]
+  },
+  {
+    "id": "pokemon:species/forretress",
+    "abilities": [
+      "pokemon:ability/sturdy",
+      "gen4-mechanics:ability/overcoat"
+    ]
+  },
+  {
+    "id": "pokemon:species/glalie",
+    "abilities": [
+      "pokemon:ability/inner-focus",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/gorebyss",
+    "abilities": [
+      "pokemon:ability/swift-swim",
+      "gen4-mechanics:ability/hydration"
+    ]
+  },
+  {
+    "id": "pokemon:species/hitmonchan",
+    "abilities": [
+      "pokemon:ability/keen-eye",
+      "gen4-mechanics:ability/iron-fist"
+    ]
+  },
+  {
+    "id": "pokemon:species/hitmontop",
+    "abilities": [
+      "pokemon:ability/intimidate",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/hoppip",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/hypno",
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/forewarn"
+    ]
+  },
+  {
+    "id": "pokemon:species/illumise",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/tinted-lens"
+    ]
+  },
+  {
+    "id": "pokemon:species/jolteon",
+    "abilities": [
+      "pokemon:ability/volt-absorb",
+      "gen4-mechanics:ability/quick-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/jumpluff",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/jynx",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/forewarn"
+    ]
+  },
+  {
+    "id": "pokemon:species/luvdisc",
+    "abilities": [
+      "pokemon:ability/swift-swim",
+      "gen4-mechanics:ability/hydration"
+    ]
+  },
+  {
+    "id": "pokemon:species/meganium",
+    "abilities": [
+      "pokemon:ability/overgrow",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/meowth",
+    "abilities": [
+      "pokemon:ability/pickup",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/mightyena",
+    "abilities": [
+      "pokemon:ability/intimidate",
+      "gen4-mechanics:ability/quick-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/murkrow",
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/super-luck"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidoking",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidoqueen",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidoran-f",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidoran-m",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidorina",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/nidorino",
+    "abilities": [
+      "pokemon:ability/poison-point",
+      "gen4-mechanics:ability/rivalry"
+    ]
+  },
+  {
+    "id": "pokemon:species/numel",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/simple"
+    ]
+  },
+  {
+    "id": "pokemon:species/paras",
+    "abilities": [
+      "pokemon:ability/effect-spore",
+      "gen4-mechanics:ability/dry-skin"
+    ]
+  },
+  {
+    "id": "pokemon:species/parasect",
+    "abilities": [
+      "pokemon:ability/effect-spore",
+      "gen4-mechanics:ability/dry-skin"
+    ]
+  },
+  {
+    "id": "pokemon:species/persian",
+    "abilities": [
+      "pokemon:ability/limber",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/pidgeot",
+    "abilities": [
+      "pokemon:ability/keen-eye",
+      "gen4-mechanics:ability/tangled-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/pidgeotto",
+    "abilities": [
+      "pokemon:ability/keen-eye",
+      "gen4-mechanics:ability/tangled-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/pidgey",
+    "abilities": [
+      "pokemon:ability/keen-eye",
+      "gen4-mechanics:ability/tangled-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/piloswine",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/snow-cloak"
+    ]
+  },
+  {
+    "id": "pokemon:species/pineco",
+    "abilities": [
+      "pokemon:ability/sturdy",
+      "gen4-mechanics:ability/overcoat"
+    ]
+  },
+  {
+    "id": "pokemon:species/poochyena",
+    "abilities": [
+      "pokemon:ability/run-away",
+      "gen4-mechanics:ability/quick-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/porygon",
+    "abilities": [
+      "pokemon:ability/trace",
+      "gen4-mechanics:ability/download"
+    ]
+  },
+  {
+    "id": "pokemon:species/porygon2",
+    "abilities": [
+      "pokemon:ability/trace",
+      "gen4-mechanics:ability/download"
+    ]
+  },
+  {
+    "id": "pokemon:species/quagsire",
+    "abilities": [
+      "pokemon:ability/water-absorb",
+      "gen4-mechanics:ability/unaware"
+    ]
+  },
+  {
+    "id": "pokemon:species/regice",
+    "abilities": [
+      "pokemon:ability/clear-body",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/sableye",
+    "abilities": [
+      "pokemon:ability/keen-eye",
+      "gen4-mechanics:ability/stall"
+    ]
+  },
+  {
+    "id": "pokemon:species/sandshrew",
+    "abilities": [
+      "pokemon:ability/sand-veil",
+      "gen4-mechanics:ability/sand-rush"
+    ]
+  },
+  {
+    "id": "pokemon:species/sandslash",
+    "abilities": [
+      "pokemon:ability/sand-veil",
+      "gen4-mechanics:ability/sand-rush"
+    ]
+  },
+  {
+    "id": "pokemon:species/scizor",
+    "abilities": [
+      "pokemon:ability/swarm",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/scyther",
+    "abilities": [
+      "pokemon:ability/swarm",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/sealeo",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/seel",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/hydration"
+    ]
+  },
+  {
+    "id": "pokemon:species/shelgon",
+    "abilities": [
+      "pokemon:ability/rock-head",
+      "gen4-mechanics:ability/overcoat"
+    ]
+  },
+  {
+    "id": "pokemon:species/shellder",
+    "abilities": [
+      "pokemon:ability/shell-armor",
+      "gen4-mechanics:ability/skill-link"
+    ]
+  },
+  {
+    "id": "pokemon:species/shroomish",
+    "abilities": [
+      "pokemon:ability/effect-spore",
+      "gen4-mechanics:ability/poison-heal"
+    ]
+  },
+  {
+    "id": "pokemon:species/shuppet",
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/frisk"
+    ]
+  },
+  {
+    "id": "pokemon:species/skiploom",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/skitty",
+    "abilities": [
+      "pokemon:ability/cute-charm",
+      "gen4-mechanics:ability/normalize"
+    ]
+  },
+  {
+    "id": "pokemon:species/smeargle",
+    "abilities": [
+      "pokemon:ability/own-tempo",
+      "gen4-mechanics:ability/technician"
+    ]
+  },
+  {
+    "id": "pokemon:species/smoochum",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/forewarn"
+    ]
+  },
+  {
+    "id": "pokemon:species/snorunt",
+    "abilities": [
+      "pokemon:ability/inner-focus",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/spheal",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/spinda",
+    "abilities": [
+      "pokemon:ability/own-tempo",
+      "gen4-mechanics:ability/tangled-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/stantler",
+    "abilities": [
+      "pokemon:ability/intimidate",
+      "gen4-mechanics:ability/frisk"
+    ]
+  },
+  {
+    "id": "pokemon:species/sunflora",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/sunkern",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/swinub",
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/snow-cloak"
+    ]
+  },
+  {
+    "id": "pokemon:species/tangela",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/leaf-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/teddiursa",
+    "abilities": [
+      "pokemon:ability/pickup",
+      "gen4-mechanics:ability/quick-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/tropius",
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/solar-power"
+    ]
+  },
+  {
+    "id": "pokemon:species/tyrogue",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/steadfast"
+    ]
+  },
+  {
+    "id": "pokemon:species/ursaring",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/quick-feet"
+    ]
+  },
+  {
+    "id": "pokemon:species/vaporeon",
+    "abilities": [
+      "pokemon:ability/water-absorb",
+      "gen4-mechanics:ability/hydration"
+    ]
+  },
+  {
+    "id": "pokemon:species/venomoth",
+    "abilities": [
+      "pokemon:ability/shield-dust",
+      "gen4-mechanics:ability/tinted-lens"
+    ]
+  },
+  {
+    "id": "pokemon:species/venonat",
+    "abilities": [
+      "pokemon:ability/compound-eyes",
+      "gen4-mechanics:ability/tinted-lens"
+    ]
+  },
+  {
+    "id": "pokemon:species/walrein",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/ice-body"
+    ]
+  },
+  {
+    "id": "pokemon:species/wooper",
+    "abilities": [
+      "pokemon:ability/water-absorb",
+      "gen4-mechanics:ability/unaware"
+    ]
+  },
+  {
+    "id": "pokemon:species/zangoose",
+    "abilities": [
+      "pokemon:ability/immunity",
+      "gen4-mechanics:ability/toxic-boost"
+    ]
+  }
+]

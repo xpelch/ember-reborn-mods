@@ -1,0 +1,26 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "firered-deluxe",
+    "version": "1.0.0",
+    "name": {
+      "en": "FireRed Deluxe",
+      "fr": "FireRed Deluxe"
+    },
+    "description": {
+      "en": "FireRed Deluxe campaign rebalance: TMs, shops, encounters, trainers, and ground items.",
+      "fr": "Reequilibrage de campagne FireRed Deluxe : CT, boutiques, rencontres, dresseurs et objets au sol."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-mechanics",
+      "gen4-crossgen-evos"
+    ]
+  },
+  "trainers": []
+}

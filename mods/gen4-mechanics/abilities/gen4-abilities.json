@@ -1,0 +1,1755 @@
+[
+  {
+    "id": "gen4-mechanics:ability/big-pecks",
+    "name": {
+      "en": "BIG PECKS",
+      "fr": "COEUR DE COQ"
+    },
+    "hooks": [
+      {
+        "point": "guard-stat-lowering",
+        "conditions": [
+          {
+            "word": "incoming-stat-in",
+            "stats": [
+              "defense"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Protects DEFENSE from lowering.",
+      "fr": "Empêche la DEFENSE de baisser."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/defeatist",
+    "name": {
+      "en": "DEFEATIST",
+      "fr": "DEFAITISTE"
+    },
+    "hooks": [
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "hp-at-most",
+            "of": "holder",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "offensive-stat",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves offenses below half HP.",
+      "fr": "Divise les attaques sous 50% PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/download",
+    "name": {
+      "en": "DOWNLOAD",
+      "fr": "TELECHARGE"
+    },
+    "hooks": [
+      {
+        "point": "on-entry",
+        "conditions": [
+          {
+            "word": "foe-stat-compare",
+            "left": "defense",
+            "right": "special-defense",
+            "op": "less"
+          }
+        ],
+        "effects": [
+          {
+            "word": "change-stat-stage",
+            "of": "holder",
+            "stat": "attack",
+            "stages": 1
+          }
+        ]
+      },
+      {
+        "point": "on-entry",
+        "conditions": [
+          {
+            "word": "foe-stat-compare",
+            "left": "defense",
+            "right": "special-defense",
+            "op": "greater-or-equal"
+          }
+        ],
+        "effects": [
+          {
+            "word": "change-stat-stage",
+            "of": "holder",
+            "stat": "special-attack",
+            "stages": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Raises ATK or SP. ATK on entry.",
+      "fr": "Monte ATQ ou ATQ. SPE à l'entrée."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/dry-skin",
+    "name": {
+      "en": "DRY SKIN",
+      "fr": "PEAU SECHE"
+    },
+    "hooks": [
+      {
+        "point": "absorb",
+        "conditions": [
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/water"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "heal",
+            "numerator": 1,
+            "denominator": 4
+          }
+        ]
+      },
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/fire"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 5,
+            "denominator": 4
+          }
+        ]
+      },
+      {
+        "point": "end-turn-ability",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "rain"
+            ]
+          },
+          {
+            "word": "hp-below-maximum"
+          }
+        ],
+        "effects": [
+          {
+            "word": "heal",
+            "numerator": 1,
+            "denominator": 8
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Heals in rain; weak to FIRE.",
+      "fr": "Soigne sous pluie, craint le FEU."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/filter",
+    "name": {
+      "en": "FILTER",
+      "fr": "FILTRE"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "effectiveness",
+            "is": "super-effective"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 3,
+            "denominator": 4
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Weakens super-effective hits.",
+      "fr": "Réduit les coups super efficaces."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/flare-boost",
+    "name": {
+      "en": "FLARE BOOST",
+      "fr": "RAGE BRULURE"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-class",
+            "class": "special"
+          },
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "burn"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Powers up SP. ATK when burned.",
+      "fr": "Monte l'ATQ. SPE quand brûlé."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/flower-gift",
+    "name": {
+      "en": "FLOWER GIFT",
+      "fr": "DON FLORAL"
+    },
+    "hooks": [
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "move-class",
+            "class": "physical"
+          },
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sun"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "offensive-stat",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      },
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-class",
+            "class": "special"
+          },
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sun"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "defensive-stat",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts team in harsh sunlight.",
+      "fr": "Renforce l'équipe au soleil."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/fluffy",
+    "name": {
+      "en": "FLUFFY",
+      "fr": "POIL DOUX"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "contact"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      },
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/fire"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves contact; weak to FIRE.",
+      "fr": "Contact divisé, craint le FEU."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/forewarn",
+    "name": {
+      "en": "FOREWARN",
+      "fr": "PREDICTION"
+    },
+    "hooks": [
+      {
+        "point": "on-entry",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "reveal-foe",
+            "kind": "strongest-move"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Reveals the foe's strongest move.",
+      "fr": "Révèle la plus forte attaque."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/frisk",
+    "name": {
+      "en": "FRISK",
+      "fr": "FOUILLE"
+    },
+    "hooks": [
+      {
+        "point": "on-entry",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "reveal-foe",
+            "kind": "item"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Checks the foe's held item.",
+      "fr": "Révèle l'objet tenu par l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/fur-coat",
+    "name": {
+      "en": "FUR COAT",
+      "fr": "TOISON DURE"
+    },
+    "hooks": [
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-class",
+            "class": "physical"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "defensive-stat",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves physical move damage.",
+      "fr": "Divise par 2 les dégâts physiques."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/heatproof",
+    "name": {
+      "en": "HEATPROOF",
+      "fr": "IGNIFUGE"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/fire"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves damage from FIRE moves.",
+      "fr": "Réduit les dégâts de type FEU."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/hydration",
+    "name": {
+      "en": "HYDRATION",
+      "fr": "HYDRATATION"
+    },
+    "hooks": [
+      {
+        "point": "end-turn-ability",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "rain"
+            ]
+          },
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "any"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "cure-status",
+            "statuses": [
+              "any"
+            ]
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Cures status problems in rain.",
+      "fr": "Soigne les statuts sous la pluie."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/ice-body",
+    "name": {
+      "en": "ICE BODY",
+      "fr": "CORPS GEL"
+    },
+    "hooks": [
+      {
+        "point": "guard-weather-damage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      },
+      {
+        "point": "end-turn-ability",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          },
+          {
+            "word": "hp-below-maximum"
+          }
+        ],
+        "effects": [
+          {
+            "word": "heal",
+            "numerator": 1,
+            "denominator": 16
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Gradually regains HP in hail.",
+      "fr": "Récupère des PV sous la grêle."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/ice-scales",
+    "name": {
+      "en": "ICE SCALES",
+      "fr": "ECAILLE GLAC"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-class",
+            "class": "special"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves special move damage.",
+      "fr": "Divise par 2 les dégâts spéciaux."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/iron-barbs",
+    "name": {
+      "en": "IRON BARBS",
+      "fr": "EPINE DE FER"
+    },
+    "hooks": [
+      {
+        "point": "on-hit-ability",
+        "conditions": [
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "contact"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "damage-fraction",
+            "of": "other",
+            "numerator": 1,
+            "denominator": 8
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Damages attackers on contact.",
+      "fr": "Blesse l'attaquant au contact."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/iron-fist",
+    "name": {
+      "en": "IRON FIST",
+      "fr": "POING DE FER"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "punch"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 6,
+            "denominator": 5
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts power of punching moves.",
+      "fr": "Renforce les attaques de poing."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/leaf-guard",
+    "name": {
+      "en": "LEAF GUARD",
+      "fr": "FEUILLEGARDE"
+    },
+    "hooks": [
+      {
+        "point": "guard-status",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sun"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Prevents status in sunlight.",
+      "fr": "Protège des statuts au soleil."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/liquid-voice",
+    "name": {
+      "en": "LIQUID VOICE",
+      "fr": "HYDRATAVOIX"
+    },
+    "hooks": [
+      {
+        "point": "move-type",
+        "conditions": [
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "sound"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "set-move-type",
+            "type": "pokemon:type/water"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Sound moves become WATER type.",
+      "fr": "Les sons deviennent de type EAU."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/magic-guard",
+    "name": {
+      "en": "MAGIC GUARD",
+      "fr": "GARDE MAGIK"
+    },
+    "hooks": [
+      {
+        "point": "guard-indirect-damage",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Only takes damage from attacks.",
+      "fr": "Ne subit que les dégâts directs."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/normalize",
+    "name": {
+      "en": "NORMALIZE",
+      "fr": "NORMALISE"
+    },
+    "hooks": [
+      {
+        "point": "move-type",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "set-move-type",
+            "type": "pokemon:type/normal"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "All moves become NORMAL type.",
+      "fr": "Les attaques deviennent NORMAL."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/overcoat",
+    "name": {
+      "en": "OVERCOAT",
+      "fr": "ENVELOCAPE"
+    },
+    "hooks": [
+      {
+        "point": "guard-weather-damage",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Blocks weather and powder moves.",
+      "fr": "Bloque météo et poudres."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/poison-heal",
+    "name": {
+      "en": "POISON HEAL",
+      "fr": "SOIN POISON"
+    },
+    "hooks": [
+      {
+        "point": "guard-indirect-damage",
+        "conditions": [
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "poison",
+              "toxic"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      },
+      {
+        "point": "end-turn-ability",
+        "conditions": [
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "poison",
+              "toxic"
+            ]
+          },
+          {
+            "word": "hp-below-maximum"
+          }
+        ],
+        "effects": [
+          {
+            "word": "heal",
+            "numerator": 1,
+            "denominator": 8
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Restores HP when poisoned.",
+      "fr": "Récupère des PV si empoisonné."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/punk-rock",
+    "name": {
+      "en": "PUNK ROCK",
+      "fr": "PUNK ROCK"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "sound"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 13,
+            "denominator": 10
+          }
+        ]
+      },
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "sound"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts and resists sound moves.",
+      "fr": "Renforce et résiste aux sons."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/quick-feet",
+    "name": {
+      "en": "QUICK FEET",
+      "fr": "PIED VELOCE"
+    },
+    "hooks": [
+      {
+        "point": "speed-before-stage",
+        "conditions": [
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "sleep",
+              "poison",
+              "burn",
+              "freeze",
+              "toxic"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "speed",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      },
+      {
+        "point": "speed-before-stage",
+        "conditions": [
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "paralysis"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "speed",
+            "numerator": 6,
+            "denominator": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts SPEED with a status.",
+      "fr": "Monte la VITESSE sous statut."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/rivalry",
+    "name": {
+      "en": "RIVALRY",
+      "fr": "RIVALITE"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "gender-relation",
+            "is": "same"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 5,
+            "denominator": 4
+          }
+        ]
+      },
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "gender-relation",
+            "is": "opposite"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 3,
+            "denominator": 4
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Stronger vs same-gender foes.",
+      "fr": "Plus fort contre même genre."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/sand-force",
+    "name": {
+      "en": "SAND FORCE",
+      "fr": "FORCE SABLE"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sandstorm"
+            ]
+          },
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/rock",
+              "pokemon:type/ground",
+              "pokemon:type/steel"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 13,
+            "denominator": 10
+          }
+        ]
+      },
+      {
+        "point": "guard-weather-damage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sandstorm"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts ROCK/GROUND/STEEL in sand.",
+      "fr": "Renforce ROCHE/SOL/ACIER en sable."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/sand-rush",
+    "name": {
+      "en": "SAND RUSH",
+      "fr": "BAIGNE SABLE"
+    },
+    "hooks": [
+      {
+        "point": "speed-before-stage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sandstorm"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "speed",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      },
+      {
+        "point": "guard-weather-damage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sandstorm"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Doubles SPEED in a sandstorm.",
+      "fr": "Double la VITESSE sous sable."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/simple",
+    "name": {
+      "en": "SIMPLE",
+      "fr": "SIMPLE"
+    },
+    "hooks": [
+      {
+        "point": "stage-change",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "stage-delta",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Doubles all stat stage changes.",
+      "fr": "Double les variations de stats."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/slow-start",
+    "name": {
+      "en": "SLOW START",
+      "fr": "DEBUT CALME"
+    },
+    "hooks": [
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "move-class",
+            "class": "physical"
+          },
+          {
+            "word": "turns-since-entry-below",
+            "turns": 5
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "offensive-stat",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      },
+      {
+        "point": "speed-after-stage",
+        "conditions": [
+          {
+            "word": "turns-since-entry-below",
+            "turns": 5
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "speed",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves ATK and SPEED for 5 turns.",
+      "fr": "ATQ et VITESSE réduites 5 tours."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/slush-rush",
+    "name": {
+      "en": "SLUSH RUSH",
+      "fr": "CHASSE-NEIGE"
+    },
+    "hooks": [
+      {
+        "point": "speed-before-stage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "speed",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      },
+      {
+        "point": "guard-weather-damage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Doubles SPEED in a hailstorm.",
+      "fr": "Double la VITESSE sous grêle."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/snow-cloak",
+    "name": {
+      "en": "SNOW CLOAK",
+      "fr": "RIDEAU NEIGE"
+    },
+    "hooks": [
+      {
+        "point": "accuracy",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "accuracy",
+            "numerator": 80,
+            "denominator": 100
+          }
+        ]
+      },
+      {
+        "point": "guard-weather-damage",
+        "conditions": [
+          {
+            "word": "weather-is",
+            "weathers": [
+              "hail"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Raises evasion in a hailstorm.",
+      "fr": "Monte l'esquive sous la grêle."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/snow-warning",
+    "name": {
+      "en": "SNOW WARNING",
+      "fr": "ALERTE NEIGE"
+    },
+    "hooks": [
+      {
+        "point": "on-entry",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "set-weather",
+            "weather": "hail"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Summons a hailstorm on entry.",
+      "fr": "Déclenche la grêle à l'entrée."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/solar-power",
+    "name": {
+      "en": "SOLAR POWER",
+      "fr": "FORCE SOLEIL"
+    },
+    "hooks": [
+      {
+        "point": "stat-abilities",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "move-class",
+            "class": "special"
+          },
+          {
+            "word": "weather-is",
+            "weathers": [
+              "sun"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "offensive-stat",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Boosts SP. ATK in sun for HP.",
+      "fr": "Monte ATQ. SPE au soleil contre PV."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/solid-rock",
+    "name": {
+      "en": "SOLID ROCK",
+      "fr": "SOLIDE ROC"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "effectiveness",
+            "is": "super-effective"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 3,
+            "denominator": 4
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Weakens super-effective hits.",
+      "fr": "Réduit les coups super efficaces."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/stall",
+    "name": {
+      "en": "STALL",
+      "fr": "FREIN"
+    },
+    "hooks": [
+      {
+        "point": "turn-order-bracket",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "strike-last-in-bracket"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Moves after all other Pokémon.",
+      "fr": "Agit toujours après les autres."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/steadfast",
+    "name": {
+      "en": "STEADFAST",
+      "fr": "IMPASSIBLE"
+    },
+    "hooks": [
+      {
+        "point": "after-flinch",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "change-stat-stage",
+            "of": "holder",
+            "stat": "speed",
+            "stages": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Raises SPEED each time it flinches.",
+      "fr": "Monte la VITESSE si apeuré."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/super-luck",
+    "name": {
+      "en": "SUPER LUCK",
+      "fr": "CHANCEUX"
+    },
+    "hooks": [
+      {
+        "point": "critical-stage",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "add-critical-stage",
+            "stages": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Heightens critical-hit ratios.",
+      "fr": "Augmente le taux de critiques."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/tangled-feet",
+    "name": {
+      "en": "TANGLED FEET",
+      "fr": "PIEDS CONFUS"
+    },
+    "hooks": [
+      {
+        "point": "accuracy",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "confusion"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "accuracy",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Raises evasion when confused.",
+      "fr": "Monte l'esquive si confus."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/technician",
+    "name": {
+      "en": "TECHNICIAN",
+      "fr": "TECHNICIEN"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-power-at-most",
+            "power": 60
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Powers up weaker moves.",
+      "fr": "Renforce les attaques faibles."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/tinted-lens",
+    "name": {
+      "en": "TINTED LENS",
+      "fr": "LENTITEINTEE"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "attacker"
+          },
+          {
+            "word": "effectiveness",
+            "is": "not-very-effective"
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Powers up not-very-effective hits.",
+      "fr": "Renforce les coups peu efficaces."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/tough-claws",
+    "name": {
+      "en": "TOUGH CLAWS",
+      "fr": "GRIFFE DURE"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-flag-in",
+            "flags": [
+              "contact"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 13,
+            "denominator": 10
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Powers up contact moves.",
+      "fr": "Renforce les attaques de contact."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/toxic-boost",
+    "name": {
+      "en": "TOXIC BOOST",
+      "fr": "RAGE POISON"
+    },
+    "hooks": [
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-class",
+            "class": "physical"
+          },
+          {
+            "word": "has-status",
+            "of": "holder",
+            "statuses": [
+              "poison",
+              "toxic"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 3,
+            "denominator": 2
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Powers up ATTACK when poisoned.",
+      "fr": "Monte l'ATTAQUE si empoisonné."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/unaware",
+    "name": {
+      "en": "UNAWARE",
+      "fr": "INCONSCIENT"
+    },
+    "hooks": [
+      {
+        "point": "ignore-stages",
+        "conditions": [],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Ignores foe's stat changes.",
+      "fr": "Ignore les stats de l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-mechanics:ability/water-bubble",
+    "name": {
+      "en": "WATER BUBBLE",
+      "fr": "AQUABULLE"
+    },
+    "hooks": [
+      {
+        "point": "damage-after-type-chart",
+        "conditions": [
+          {
+            "word": "holder-is",
+            "role": "target"
+          },
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/fire"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "damage",
+            "numerator": 1,
+            "denominator": 2
+          }
+        ]
+      },
+      {
+        "point": "power",
+        "conditions": [
+          {
+            "word": "move-type-in",
+            "types": [
+              "pokemon:type/water"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "multiply",
+            "quantity": "power",
+            "numerator": 2,
+            "denominator": 1
+          }
+        ]
+      },
+      {
+        "point": "guard-status",
+        "conditions": [
+          {
+            "word": "incoming-status-in",
+            "statuses": [
+              "burn"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "word": "prevent"
+          }
+        ]
+      }
+    ],
+    "description": {
+      "en": "Halves FIRE; boosts WATER moves.",
+      "fr": "Réduit FEU et renforce EAU."
+    }
+  }
+]

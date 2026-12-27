@@ -1,0 +1,101 @@
+[
+  {
+    "id": "firered-deluxe:object/mt-moon-shiny-stone",
+    "map": "pokemon:map/mt-moon-b2f",
+    "x": 10,
+    "y": 24,
+    "item": "gen4-crossgen-evos:item/shiny-stone",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/rock-tunnel-razor-fang",
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "x": 25,
+    "y": 29,
+    "item": "gen4-crossgen-evos:item/razor-fang",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/pokemon-tower-dusk-stone",
+    "map": "pokemon:map/pokemon-tower-5f",
+    "x": 8,
+    "y": 12,
+    "item": "gen4-crossgen-evos:item/dusk-stone",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/route-7-link-cord",
+    "map": "pokemon:map/route-7",
+    "x": 8,
+    "y": 3,
+    "item": "gen4-crossgen-evos:item/link-cord",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/safari-zone-dawn-stone",
+    "map": "pokemon:map/safari-zone-center",
+    "x": 19,
+    "y": 7,
+    "item": "gen4-crossgen-evos:item/dawn-stone",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/silph-co-dubious-disc",
+    "map": "pokemon:map/silph-co-7f",
+    "x": 12,
+    "y": 14,
+    "item": "gen4-crossgen-evos:item/dubious-disc",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/power-plant-electirizer",
+    "map": "pokemon:map/power-plant",
+    "x": 45,
+    "y": 7,
+    "item": "gen4-crossgen-evos:item/electirizer",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/seafoam-ice-stone",
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "x": 8,
+    "y": 2,
+    "item": "gen4-crossgen-evos:item/ice-stone",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/seafoam-razor-claw",
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "x": 19,
+    "y": 19,
+    "item": "gen4-crossgen-evos:item/razor-claw",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/pokemon-mansion-magmarizer",
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "x": 24,
+    "y": 27,
+    "item": "gen4-crossgen-evos:item/magmarizer",
+    "quantity": 1,
+    "hidden": false
+  },
+  {
+    "id": "firered-deluxe:object/victory-road-protector",
+    "map": "pokemon:map/victory-road-2f",
+    "x": 20,
+    "y": 10,
+    "item": "gen4-crossgen-evos:item/protector",
+    "quantity": 1,
+    "hidden": false
+  }
+]

@@ -1,0 +1,244 @@
+[
+  {
+    "id": "gen4-crossgen-evos:item/link-cord",
+    "name": {
+      "en": "TRADE BOX",
+      "fr": "ECHANGEUR"
+    },
+    "description": {
+      "en": "Simulates a trade to evolve Kadabra and others.",
+      "fr": "Simule un échange. Fait évoluer Kadabra et d'autres."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-link-cord.png",
+      "sha256": "546932fd5dedb8eccc9e880a68060dcd8a52681bd3d8c5af3dfbd22e2657191d"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/shiny-stone",
+    "name": {
+      "en": "SHINY STONE",
+      "fr": "PIERRE ECLAT"
+    },
+    "description": {
+      "en": "A sunlit gem. Use it on Togetic to evolve it.",
+      "fr": "Un éclat de soleil qui fait évoluer Togetic."
+    },
+    "pocket": "items",
+    "price": 2100,
+    "icon": {
+      "file": "assets/item-shiny-stone.png",
+      "sha256": "0a9fc78cd0c14bb1196cfc215f83e7837aee28fab3b11c1a5d9bc4cb88a0a8cc"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/dusk-stone",
+    "name": {
+      "en": "DUSK STONE",
+      "fr": "PIERRE NUIT"
+    },
+    "description": {
+      "en": "A deep violet gem for Murkrow or Misdreavus.",
+      "fr": "Sa lueur violette fait évoluer Cornèbre ou Feuforêve."
+    },
+    "pocket": "items",
+    "price": 2100,
+    "icon": {
+      "file": "assets/item-dusk-stone.png",
+      "sha256": "ec30c374bf7d9d3653cca33b55fbdb6884b4ce47d0b7f466bb95dd45fa2ce0bf"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/dawn-stone",
+    "name": {
+      "en": "DAWN STONE",
+      "fr": "PIERRE AUBE"
+    },
+    "description": {
+      "en": "Evolves a male Kirlia or a female Snorunt.",
+      "fr": "Fait évoluer un Kirlia mâle ou un Stalgamin femelle."
+    },
+    "pocket": "items",
+    "price": 2100,
+    "icon": {
+      "file": "assets/item-dawn-stone.png",
+      "sha256": "a7ade456ec97ad081070f958baf7fbf5c45cc557d9f3210b57e37b841225a465"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/ice-stone",
+    "name": {
+      "en": "ICE STONE",
+      "fr": "PIERRE GLACE"
+    },
+    "description": {
+      "en": "Use this frosty gem on Eevee to get Glaceon.",
+      "fr": "Ce cristal givré change Évoli en Givrali."
+    },
+    "pocket": "items",
+    "price": 2100,
+    "icon": {
+      "file": "assets/item-ice-stone.png",
+      "sha256": "b509be9e161f9351484273e8d57d57e44f365e42486b66f95e05d2f251b82adf"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/electirizer",
+    "name": {
+      "en": "ELECTIRIZER",
+      "fr": "ELECTIRISEUR"
+    },
+    "description": {
+      "en": "A charged coil that evolves Electabuzz.",
+      "fr": "Une bobine chargée pour faire évoluer Élektek."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-electirizer.png",
+      "sha256": "4e3c4e88ad63ca62aeeb168889d7386bf4b59c1cbcde5f39bc8a5e9688b7f721"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/magmarizer",
+    "name": {
+      "en": "MAGMARIZER",
+      "fr": "MAGMARISEUR"
+    },
+    "description": {
+      "en": "A glowing heat cell that evolves Magmar.",
+      "fr": "Un cœur brûlant qui fait évoluer Magmar."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-magmarizer.png",
+      "sha256": "fe1c77e400ea4c25603293f1da1d48de2199766460431c1f642a20e7691eaa8a"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/protector",
+    "name": {
+      "en": "PROTECTOR",
+      "fr": "PROTECTEUR"
+    },
+    "description": {
+      "en": "A heavy plate. Use it on Rhydon to evolve it.",
+      "fr": "Une plaque épaisse pour faire évoluer Rhinoféros."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-protector.png",
+      "sha256": "d537941c3af8688403ccf96c5348095d5a8a7baaa97eab05dc4c96fc85d5b837"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/dubious-disc",
+    "name": {
+      "en": "DUBIOUS DISC",
+      "fr": "CD DOUTEUX"
+    },
+    "description": {
+      "en": "Install this odd patch to evolve Porygon2.",
+      "fr": "Ce curieux correctif fait évoluer Porygon2."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-dubious-disc.png",
+      "sha256": "1b5075c0cbb1f9b0488ea444229354eef066593eb4e828185075726ad7e8e179"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/razor-claw",
+    "name": {
+      "en": "RAZOR CLAW",
+      "fr": "GRIFFE RASOIR"
+    },
+    "description": {
+      "en": "Use this hooked claw on Sneasel to evolve it.",
+      "fr": "Cette griffe courbe fait évoluer Farfuret."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-razor-claw.png",
+      "sha256": "1cb72fd59ad3801ad283714d0894b106a252ca2956e15fb753089eeb0d45fb4e"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:item/razor-fang",
+    "name": {
+      "en": "RAZOR FANG",
+      "fr": "CROC RASOIR"
+    },
+    "description": {
+      "en": "A keen fang. Use it on Gligar to evolve it.",
+      "fr": "Ce croc effilé fait évoluer Scorplane."
+    },
+    "pocket": "items",
+    "price": 3000,
+    "icon": {
+      "file": "assets/item-razor-fang.png",
+      "sha256": "ae3788c54f0edba28bd591cff3dd9efaaabd80669800257628e0dce2022a59f1"
+    },
+    "usable_in_battle": false,
+    "usable_in_overworld": true,
+    "consumable": {
+      "evolution_stone": true
+    }
+  }
+]

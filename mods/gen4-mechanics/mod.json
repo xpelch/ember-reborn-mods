@@ -1,0 +1,38 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "gen4-mechanics",
+    "version": "1.1.0",
+    "name": {
+      "en": "Gen 4 Mechanics",
+      "fr": "Mecaniques Gen 4"
+    },
+    "description": {
+      "en": "Reusable Gen 4+ battle mechanics foundation with the Physical/Special split.",
+      "fr": "Socle reutilisable de mecaniques Gen 4+ incluant la separation Physique/Special."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "battle_rules": {
+    "physical_special_split": true
+  },
+  "gameplay_rules": {
+    "reusable_tms": true,
+    "forgettable_hms": true,
+    "bag_hm_use": true,
+    "indoor_running": true,
+    "modern_repel_prompt": true,
+    "party_exp_share": true,
+    "capture_exp": true,
+    "party_move_relearner": true,
+    "nature_stat_colors": true,
+    "show_iv_ev_summary": true,
+    "show_type_effectiveness": true
+  },
+  "trainers": []
+}

@@ -1,0 +1,3320 @@
+[
+  {
+    "id": "gen4-crossgen-evos:species/electivire",
+    "like": "pokemon:species/electabuzz",
+    "name": {
+      "en": "ELECTIVIRE",
+      "fr": "ELEKABLE"
+    },
+    "base_stats": {
+      "hp": 75,
+      "attack": 123,
+      "defense": 67,
+      "speed": 95,
+      "special_attack": 95,
+      "special_defense": 85
+    },
+    "types": [
+      "pokemon:type/electric"
+    ],
+    "abilities": [
+      "pokemon:ability/volt-absorb",
+      "pokemon:ability/vital-spirit"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/fire-punch"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/leer"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/low-kick"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/thunder-shock"
+      },
+      {
+        "level": 7,
+        "move": "pokemon:move/thunder-shock"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/low-kick"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/swift"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/shock-wave"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/light-screen"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/thunder-punch"
+      },
+      {
+        "level": 34,
+        "move": "gen4-mechanics:move/thunder-fang"
+      },
+      {
+        "level": 37,
+        "move": "gen4-mechanics:move/discharge"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/thunderbolt"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/wild-charge"
+      },
+      {
+        "level": 52,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 55,
+        "move": "gen4-mechanics:move/close-combat"
+      },
+      {
+        "level": 58,
+        "move": "pokemon:move/thunder"
+      },
+      {
+        "level": 67,
+        "move": "gen4-mechanics:move/giga-impact"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 199,
+    "catch_rate": 30,
+    "gender_ratio": 63,
+    "pictures": {
+      "front": {
+        "file": "assets/electivire-front.png",
+        "sha256": "85620a59d23626b774afb3782cdd2b4ed3a3ee329ccb34ab56dc2d053035a3fc"
+      },
+      "back": {
+        "file": "assets/electivire-back.png",
+        "sha256": "907a9b1dfb611b79647afb8b746794f376dd4dd450fb75c4c29f82ae928e0bf1"
+      },
+      "shiny_palette": {
+        "file": "assets/electivire-shiny.pal",
+        "sha256": "10200dcbff23cab98cb47b82c4d5e007f2a71d5928c2ebd8aa0683bed78b4847"
+      },
+      "front_y_offset": 0,
+      "back_y_offset": 9,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/electivire-icon.png",
+      "sha256": "cfd21cf21bc23ee0b86a95b76f56598afbb0c97bd25ae802bbecbd713dc8fd8e"
+    },
+    "cry": {
+      "file": "assets/electivire-cry.wav",
+      "sha256": "c659fc35089d9f1474de1723dafc39aa746b60794b8462cd1307bf4132e308b2"
+    },
+    "tm_learnset": [
+      1,
+      6,
+      10,
+      12,
+      15,
+      16,
+      17,
+      18,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      34,
+      35,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "hm_learnset": [
+      4,
+      5,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Live Wire",
+        "fr": "Arc vif"
+      },
+      "height_dm": 18,
+      "weight_hg": 1386,
+      "description": {
+        "en": "It drums its tails on the rails. A blue spark jumps the gaps a moment before a train arrives.",
+        "fr": "Il bat les rails de ses queues. Une étincelle bleue saute entre les rails juste avant le train."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/magmortar",
+    "like": "pokemon:species/magmar",
+    "name": {
+      "en": "MAGMORTAR",
+      "fr": "MAGANON"
+    },
+    "base_stats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 67,
+      "speed": 83,
+      "special_attack": 125,
+      "special_defense": 95
+    },
+    "types": [
+      "pokemon:type/fire"
+    ],
+    "abilities": [
+      "pokemon:ability/flame-body",
+      "pokemon:ability/vital-spirit"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/ember"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/leer"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/smog"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/smokescreen"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/thunder-punch"
+      },
+      {
+        "level": 7,
+        "move": "pokemon:move/ember"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/smokescreen"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/faint-attack"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/fire-spin"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/confuse-ray"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/fire-punch"
+      },
+      {
+        "level": 37,
+        "move": "gen4-mechanics:move/lava-plume"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/flamethrower"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/dark-pulse"
+      },
+      {
+        "level": 52,
+        "move": "pokemon:move/sunny-day"
+      },
+      {
+        "level": 55,
+        "move": "gen4-mechanics:move/focus-blast"
+      },
+      {
+        "level": 58,
+        "move": "pokemon:move/fire-blast"
+      },
+      {
+        "level": 67,
+        "move": "gen4-mechanics:move/giga-impact"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 199,
+    "catch_rate": 30,
+    "gender_ratio": 63,
+    "pictures": {
+      "front": {
+        "file": "assets/magmortar-front.png",
+        "sha256": "cae059b0e1288995fbadb62bdcae52a8e86a3c625ca2f75d0b15e9a688ec2746"
+      },
+      "back": {
+        "file": "assets/magmortar-back.png",
+        "sha256": "8009dbd13ad66c93a6390a2952f1e5af1066c61d6905697906a9a363eaf78537"
+      },
+      "shiny_palette": {
+        "file": "assets/magmortar-shiny.pal",
+        "sha256": "6f3acc32e2bc65eae0595763dff3ecfe5dd7557e5413d20db630045c23a15114"
+      },
+      "front_y_offset": 0,
+      "back_y_offset": 6,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/magmortar-icon.png",
+      "sha256": "876dfd45f025613e6db08ccf0a6fd4350678868f74ce639135c7e756586c0cb3"
+    },
+    "cry": {
+      "file": "assets/magmortar-cry.wav",
+      "sha256": "b135cafcd9c1bc16782ecf5dd3678106934d550618c3c86fa3ccafec35caf045"
+    },
+    "tm_learnset": [
+      1,
+      6,
+      10,
+      11,
+      12,
+      15,
+      17,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      29,
+      31,
+      32,
+      35,
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      50
+    ],
+    "hm_learnset": [
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Kiln",
+        "fr": "Fournaise"
+      },
+      "height_dm": 16,
+      "weight_hg": 680,
+      "description": {
+        "en": "It seals a cracked nest with warm clay. The patch hardens before the eggs have time to cool.",
+        "fr": "Il colmate les nids fissurés avec de l'argile chaude. Elle durcit avant que les œufs ne refroidissent."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/rhyperior",
+    "like": "pokemon:species/rhydon",
+    "name": {
+      "en": "RHYPERIOR",
+      "fr": "RHINASTOC"
+    },
+    "base_stats": {
+      "hp": 115,
+      "attack": 140,
+      "defense": 130,
+      "speed": 40,
+      "special_attack": 55,
+      "special_defense": 55
+    },
+    "types": [
+      "pokemon:type/ground",
+      "pokemon:type/rock"
+    ],
+    "abilities": [
+      "pokemon:ability/lightning-rod",
+      "gen4-mechanics:ability/solid-rock"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/poison-jab"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/fury-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/horn-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/stomp"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/stomp"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/fury-attack"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/scary-face"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/rock-blast"
+      },
+      {
+        "level": 29,
+        "move": "gen4-mechanics:move/bulldoze"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/take-down"
+      },
+      {
+        "level": 37,
+        "move": "pokemon:move/horn-drill"
+      },
+      {
+        "level": 42,
+        "move": "gen4-mechanics:move/hammer-arm"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/rock-slide"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/drill-run"
+      },
+      {
+        "level": 49,
+        "move": "pokemon:move/earthquake"
+      },
+      {
+        "level": 53,
+        "move": "gen4-mechanics:move/stone-edge"
+      },
+      {
+        "level": 57,
+        "move": "pokemon:move/megahorn"
+      },
+      {
+        "level": 61,
+        "move": "gen4-mechanics:move/rock-wrecker"
+      }
+    ],
+    "growth_rate": "slow",
+    "base_experience": 217,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/rhyperior-front.png",
+        "sha256": "12d8c7efe0675185b70737d1b2eafba2cf09e1f2def625513e20f025ecc46134"
+      },
+      "back": {
+        "file": "assets/rhyperior-back.png",
+        "sha256": "a6150dfe436aa4501bf93175c8903317f65b5f622e089c14bae8f53d6178cdc1"
+      },
+      "shiny_palette": {
+        "file": "assets/rhyperior-shiny.pal",
+        "sha256": "fbab6df51d490e828122a08e1e2f391fe8d49154134dc6ab077c3e1637677feb"
+      },
+      "front_y_offset": 2,
+      "back_y_offset": 0,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/rhyperior-icon.png",
+      "sha256": "c4cb01cefa7430dc8bb20159d99dc6ead2c3691341900fa1cc19a49de6f73797"
+    },
+    "cry": {
+      "file": "assets/rhyperior-cry.wav",
+      "sha256": "9c57ef2e803795cb16f68fed6fd64848550ecf77e39699a623b114796b36f29b"
+    },
+    "tm_learnset": [
+      1,
+      5,
+      6,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31,
+      32,
+      34,
+      35,
+      37,
+      38,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "hm_learnset": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Stonework",
+        "fr": "Carrier"
+      },
+      "height_dm": 24,
+      "weight_hg": 2828,
+      "description": {
+        "en": "It taps a cliff with its horn, then strikes once. A slab breaks free along a hidden seam.",
+        "fr": "Il sonde la falaise de sa corne. Un seul coup suffit pour détacher une dalle le long d'une faille."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/magnezone",
+    "like": "pokemon:species/magneton",
+    "name": {
+      "en": "MAGNEZONE",
+      "fr": "MAGNEZONE"
+    },
+    "base_stats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 115,
+      "speed": 60,
+      "special_attack": 130,
+      "special_defense": 90
+    },
+    "types": [
+      "pokemon:type/electric",
+      "pokemon:type/steel"
+    ],
+    "abilities": [
+      "pokemon:ability/magnet-pull",
+      "pokemon:ability/sturdy"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/barrier"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/metal-sound"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/mirror-coat"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/thunder-shock"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/thunder-shock"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 14,
+        "move": "pokemon:move/sonic-boom"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/thunder-wave"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/spark"
+      },
+      {
+        "level": 25,
+        "move": "gen4-mechanics:move/charge-beam"
+      },
+      {
+        "level": 27,
+        "move": "pokemon:move/lock-on"
+      },
+      {
+        "level": 30,
+        "move": "pokemon:move/metal-sound"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 38,
+        "move": "gen4-mechanics:move/mirror-shot"
+      },
+      {
+        "level": 40,
+        "move": "gen4-mechanics:move/discharge"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/flash-cannon"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/thunder-wave"
+      },
+      {
+        "level": 52,
+        "move": "gen4-mechanics:move/volt-switch"
+      },
+      {
+        "level": 54,
+        "move": "gen4-mechanics:move/magnet-bomb"
+      },
+      {
+        "level": 60,
+        "move": "pokemon:move/zap-cannon"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 211,
+    "catch_rate": 30,
+    "gender_ratio": 255,
+    "pictures": {
+      "front": {
+        "file": "assets/magnezone-front.png",
+        "sha256": "de13e867305ecaf73cb23640ed9a6c1bbedd65c3a426a626b301bd18e1500530"
+      },
+      "back": {
+        "file": "assets/magnezone-back.png",
+        "sha256": "253d8f40a9aed5f0d500acc2e4c6b759b9b88e4fd992a523779b83e378d7b711"
+      },
+      "shiny_palette": {
+        "file": "assets/magnezone-shiny.pal",
+        "sha256": "c6511e858322c086a46e8104e3a3078540dba7e2bcb0ee501bcae59557f06339"
+      },
+      "front_y_offset": 4,
+      "back_y_offset": 12,
+      "enemy_elevation": 4
+    },
+    "icon": {
+      "file": "assets/magnezone-icon.png",
+      "sha256": "f5193b5ffad45bcdc066d18b450fd7b69f7dccdee04cb5b834764c931c79871d"
+    },
+    "cry": {
+      "file": "assets/magnezone-cry.wav",
+      "sha256": "0d4957f29528ddd684cc6491568aa65b96a2151c6af11c5ba6e33f8f96600fae"
+    },
+    "tm_learnset": [
+      6,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44
+    ],
+    "hm_learnset": [
+      5
+    ],
+    "tutor_moves": [
+      "explosion",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Sky Compass",
+        "fr": "Boussole"
+      },
+      "height_dm": 12,
+      "weight_hg": 1800,
+      "description": {
+        "en": "Lost hikers watch its three eyes. All three turn at once when it crosses a vein of iron.",
+        "fr": "Les randonneurs perdus guettent ses trois yeux. Ils pivotent ensemble au passage d'un filon de fer."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/tangrowth",
+    "like": "pokemon:species/tangela",
+    "name": {
+      "en": "TANGROWTH",
+      "fr": "BOULDENEU"
+    },
+    "base_stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 125,
+      "speed": 50,
+      "special_attack": 110,
+      "special_defense": 50
+    },
+    "types": [
+      "pokemon:type/grass"
+    ],
+    "abilities": [
+      "pokemon:ability/chlorophyll",
+      "gen4-mechanics:ability/leaf-guard"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/constrict"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/ingrain"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/sleep-powder"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/absorb"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/growth"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/poison-powder"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/vine-whip"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/bind"
+      },
+      {
+        "level": 26,
+        "move": "pokemon:move/mega-drain"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/stun-spore"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 38,
+        "move": "gen4-mechanics:move/seed-bomb"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/giga-drain"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/slam"
+      },
+      {
+        "level": 45,
+        "move": "gen4-mechanics:move/energy-ball"
+      },
+      {
+        "level": 47,
+        "move": "pokemon:move/tickle"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/body-slam"
+      },
+      {
+        "level": 54,
+        "move": "gen4-mechanics:move/power-whip"
+      },
+      {
+        "level": 57,
+        "move": "gen4-mechanics:move/wring-out"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 211,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/tangrowth-front.png",
+        "sha256": "734b6c13c182609c3ba54e94f3efdd0fff52f066d566e993b5bd34f92cd4bbd0"
+      },
+      "back": {
+        "file": "assets/tangrowth-back.png",
+        "sha256": "072009eba691f4d5ea11692469785d6fd129d9e9cd715e29f7ff66eab22fe448"
+      },
+      "shiny_palette": {
+        "file": "assets/tangrowth-shiny.pal",
+        "sha256": "64cfcf6e042d3c3a6ee61c78daecc81f4276c1079d72f4fa56e82ea84c72dbdc"
+      },
+      "front_y_offset": 2,
+      "back_y_offset": 6,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/tangrowth-icon.png",
+      "sha256": "5c6f384eadf63ba4fac889cc5d51fa6826bb36fbb3cff175619ac1be1ccea26b"
+    },
+    "cry": {
+      "file": "assets/tangrowth-cry.wav",
+      "sha256": "b9ca221d01c191eca846f821e6be11fa8a91d3217f4dfdb4a95a28408ca40be2"
+    },
+    "tm_learnset": [
+      6,
+      9,
+      10,
+      11,
+      15,
+      17,
+      19,
+      21,
+      22,
+      26,
+      27,
+      31,
+      32,
+      33,
+      34,
+      36,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "hm_learnset": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Knot Maker",
+        "fr": "Nœud vert"
+      },
+      "height_dm": 20,
+      "weight_hg": 1286,
+      "description": {
+        "en": "It ties a loose knot around each ripe fruit. At dawn it tugs the vines to gather breakfast.",
+        "fr": "Il noue une liane autour de chaque fruit mûr. À l'aube, il tire sur ses lianes pour faire sa récolte."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/lickilicky",
+    "like": "pokemon:species/lickitung",
+    "name": {
+      "en": "LICKILICKY",
+      "fr": "COUDLANGUE"
+    },
+    "base_stats": {
+      "hp": 110,
+      "attack": 85,
+      "defense": 95,
+      "speed": 50,
+      "special_attack": 80,
+      "special_defense": 95
+    },
+    "types": [
+      "pokemon:type/normal"
+    ],
+    "abilities": [
+      "pokemon:ability/own-tempo",
+      "pokemon:ability/oblivious"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/lick"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/defense-curl"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/wrap"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/stomp"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/disable"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/slam"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/rollout"
+      },
+      {
+        "level": 37,
+        "move": "pokemon:move/mimic"
+      },
+      {
+        "level": 39,
+        "move": "gen4-mechanics:move/zen-headbutt"
+      },
+      {
+        "level": 41,
+        "move": "pokemon:move/refresh"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 49,
+        "move": "gen4-mechanics:move/power-whip"
+      },
+      {
+        "level": 53,
+        "move": "pokemon:move/body-slam"
+      },
+      {
+        "level": 57,
+        "move": "gen4-mechanics:move/wring-out"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 193,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/lickilicky-front.png",
+        "sha256": "6faa3bd22841a557cee0a751747b8e10866925567af1c24ee9df681956a0baf7"
+      },
+      "back": {
+        "file": "assets/lickilicky-back.png",
+        "sha256": "ce12e8ef96d33e34efc708fd77e261cbd8e0c3c79834cde7fa8652737af21389"
+      },
+      "shiny_palette": {
+        "file": "assets/lickilicky-shiny.pal",
+        "sha256": "5e0a9f0697c51a99566223ad491e10d5f3c4e26a4d531521b656266b3baadf8a"
+      },
+      "front_y_offset": 2,
+      "back_y_offset": 2,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/lickilicky-icon.png",
+      "sha256": "db9f556dc5d678ca3b8abc2f44d07ada318df2de16daf26ecfd4f214324e82de"
+    },
+    "cry": {
+      "file": "assets/lickilicky-cry.wav",
+      "sha256": "97c956866931944c531c32c4824d150bf857b279ca282d80d55e45aad6f48872"
+    },
+    "tm_learnset": [
+      1,
+      3,
+      6,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      37,
+      38,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "hm_learnset": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "explosion",
+      "rock-slide",
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Taste Trail",
+        "fr": "Gourmet"
+      },
+      "height_dm": 17,
+      "weight_hg": 1400,
+      "description": {
+        "en": "One lick of a fallen leaf tells it which tree the sweet drops of sap came from.",
+        "fr": "Il lèche une feuille tombée et retrouve aussitôt l'arbre dont la sève sucrée a coulé dessus."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/porygon-z",
+    "like": "pokemon:species/porygon2",
+    "name": {
+      "en": "PORYGON-Z",
+      "fr": "PORYGON-Z"
+    },
+    "base_stats": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 70,
+      "speed": 90,
+      "special_attack": 135,
+      "special_defense": 75
+    },
+    "types": [
+      "pokemon:type/normal"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/download",
+      "pokemon:ability/trace"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/nasty-plot"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/conversion"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/conversion-2"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/psychic"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 7,
+        "move": "pokemon:move/psybeam"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/agility"
+      },
+      {
+        "level": 18,
+        "move": "pokemon:move/recover"
+      },
+      {
+        "level": 23,
+        "move": "pokemon:move/thunder-wave"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/signal-beam"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/taunt"
+      },
+      {
+        "level": 37,
+        "move": "gen4-mechanics:move/charge-beam"
+      },
+      {
+        "level": 40,
+        "move": "gen4-mechanics:move/discharge"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/lock-on"
+      },
+      {
+        "level": 48,
+        "move": "gen4-mechanics:move/dark-pulse"
+      },
+      {
+        "level": 51,
+        "move": "pokemon:move/tri-attack"
+      },
+      {
+        "level": 56,
+        "move": "pokemon:move/magic-coat"
+      },
+      {
+        "level": 62,
+        "move": "pokemon:move/zap-cannon"
+      },
+      {
+        "level": 67,
+        "move": "gen4-mechanics:move/giga-impact"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 185,
+    "catch_rate": 30,
+    "gender_ratio": 255,
+    "pictures": {
+      "front": {
+        "file": "assets/porygon-z-front.png",
+        "sha256": "42e0a08b0d5e82ca59c8ab30a5e9b41c8108781a9af91a7819cb57ae6ba00558"
+      },
+      "back": {
+        "file": "assets/porygon-z-back.png",
+        "sha256": "c034b347b53c5111942b5ec72a3daf8b2d9181ed9f1ca12584afa6d4cddc9037"
+      },
+      "shiny_palette": {
+        "file": "assets/porygon-z-shiny.pal",
+        "sha256": "58df73ccd3b8f62c14900528e612e5517f7bc445ce4cc45a63ea59cdd7a15ea1"
+      },
+      "front_y_offset": 6,
+      "back_y_offset": 6,
+      "enemy_elevation": 12
+    },
+    "icon": {
+      "file": "assets/porygon-z-icon.png",
+      "sha256": "4e9ae19a6b54c7cbe8ffc31ea31be772739da06f9ef359174ddd1ed72eb74c6e"
+    },
+    "cry": {
+      "file": "assets/porygon-z-cry.wav",
+      "sha256": "24d2a4693a39ae3a550eb7c7d180c7b324b8423cefdf7002b79177b38750bc3d"
+    },
+    "tm_learnset": [
+      6,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      29,
+      30,
+      32,
+      34,
+      40,
+      42,
+      43,
+      44,
+      46
+    ],
+    "hm_learnset": [
+      5
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Afterimage",
+        "fr": "Rémanence"
+      },
+      "height_dm": 9,
+      "weight_hg": 340,
+      "description": {
+        "en": "Its shadow sometimes takes a turn too late. On a sharp bend, the two may briefly part ways.",
+        "fr": "Son ombre tourne parfois en retard. Dans un virage serré, les deux se séparent un court instant."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/leafeon",
+    "like": "pokemon:species/eevee",
+    "name": {
+      "en": "LEAFEON",
+      "fr": "PHYLLALI"
+    },
+    "base_stats": {
+      "hp": 65,
+      "attack": 110,
+      "defense": 130,
+      "speed": 95,
+      "special_attack": 60,
+      "special_defense": 65
+    },
+    "types": [
+      "pokemon:type/grass"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/leaf-guard",
+      "pokemon:ability/chlorophyll"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/helping-hand"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/razor-leaf"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/synthesis"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/magical-leaf"
+      },
+      {
+        "level": 39,
+        "move": "gen4-mechanics:move/seed-bomb"
+      },
+      {
+        "level": 43,
+        "move": "gen4-mechanics:move/energy-ball"
+      },
+      {
+        "level": 50,
+        "move": "gen4-mechanics:move/x-scissor"
+      },
+      {
+        "level": 57,
+        "move": "pokemon:move/grass-whistle"
+      },
+      {
+        "level": 64,
+        "move": "pokemon:move/sunny-day"
+      },
+      {
+        "level": 71,
+        "move": "pokemon:move/leaf-blade"
+      },
+      {
+        "level": 75,
+        "move": "gen4-mechanics:move/leaf-storm"
+      },
+      {
+        "level": 78,
+        "move": "pokemon:move/swords-dance"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 196,
+    "catch_rate": 45,
+    "gender_ratio": 31,
+    "pictures": {
+      "front": {
+        "file": "assets/leafeon-front.png",
+        "sha256": "4d66864f5f74dea9014ca61230ef836ac73315cf0434ad89a30747507dddab3f"
+      },
+      "back": {
+        "file": "assets/leafeon-back.png",
+        "sha256": "c0ade1d6f76ea63eb25ae677df33e8e7652e5438325d87abaf007dac321f23ed"
+      },
+      "shiny_palette": {
+        "file": "assets/leafeon-shiny.pal",
+        "sha256": "2aaf0dc9d48b38c771d6e9ea324c2cbe9e1938ebbbbd5632d7ce18645602c86e"
+      },
+      "front_y_offset": 9,
+      "back_y_offset": 0,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/leafeon-icon.png",
+      "sha256": "e5873dc326a53fe25402c511925dd3ab54a56e7d1b7d4c8022aa458ad90bb916"
+    },
+    "cry": {
+      "file": "assets/leafeon-cry.wav",
+      "sha256": "4ec1eb226183e158008146b8b05daf2aebfe563ac730c1c109831b45ec8f4a31"
+    },
+    "tm_learnset": [
+      5,
+      6,
+      9,
+      10,
+      11,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      27,
+      28,
+      30,
+      32,
+      40,
+      42,
+      43,
+      44,
+      45
+    ],
+    "hm_learnset": [
+      4,
+      5,
+      6
+    ],
+    "tutor_moves": [
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Sun Dial",
+        "fr": "Cadran"
+      },
+      "height_dm": 10,
+      "weight_hg": 255,
+      "description": {
+        "en": "Its ears follow the sun while it naps. By noon the tips point straight up like clock hands.",
+        "fr": "Même endormi, il suit le soleil des oreilles. À midi, elles se dressent comme deux aiguilles."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/glaceon",
+    "like": "pokemon:species/eevee",
+    "name": {
+      "en": "GLACEON",
+      "fr": "GIVRALI"
+    },
+    "base_stats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 110,
+      "speed": 65,
+      "special_attack": 130,
+      "special_defense": 95
+    },
+    "types": [
+      "pokemon:type/ice"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/snow-cloak",
+      "gen4-mechanics:ability/ice-body"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/helping-hand"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/icy-wind"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 25,
+        "move": "gen4-mechanics:move/ice-shard"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/bite"
+      },
+      {
+        "level": 36,
+        "move": "gen4-mechanics:move/ice-fang"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/aurora-beam"
+      },
+      {
+        "level": 50,
+        "move": "gen4-mechanics:move/mirror-shot"
+      },
+      {
+        "level": 57,
+        "move": "pokemon:move/mirror-coat"
+      },
+      {
+        "level": 60,
+        "move": "gen4-mechanics:move/avalanche"
+      },
+      {
+        "level": 64,
+        "move": "pokemon:move/hail"
+      },
+      {
+        "level": 71,
+        "move": "pokemon:move/blizzard"
+      },
+      {
+        "level": 78,
+        "move": "pokemon:move/barrier"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 196,
+    "catch_rate": 45,
+    "gender_ratio": 31,
+    "pictures": {
+      "front": {
+        "file": "assets/glaceon-front.png",
+        "sha256": "be41911cdfafcd5fc9c1b4ee6fb7588b9fa17065a1ca1b979cd414d69a7c4675"
+      },
+      "back": {
+        "file": "assets/glaceon-back.png",
+        "sha256": "694865176a9c5bc3dfaa490defe663666019eedae13e17ce0780f3c22f09fa1b"
+      },
+      "shiny_palette": {
+        "file": "assets/glaceon-shiny.pal",
+        "sha256": "b72801f63e35bf4af9727c9f00f02da13fa937762a5313a27acff9dcb94e6566"
+      },
+      "front_y_offset": 10,
+      "back_y_offset": 6,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/glaceon-icon.png",
+      "sha256": "961436e69930bdb68cf523fcf4f47684f61ad66f95970ef8eb431d9a7c41f266"
+    },
+    "cry": {
+      "file": "assets/glaceon-cry.wav",
+      "sha256": "1952fde96fb5c39d3250ee6e24f32d6f3a1e046b33af55a6a76383f41e18fddd"
+    },
+    "tm_learnset": [
+      3,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      23,
+      27,
+      28,
+      30,
+      32,
+      42,
+      43,
+      44,
+      45
+    ],
+    "hm_learnset": [
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "substitute"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Rime Bell",
+        "fr": "Givre fin"
+      },
+      "height_dm": 8,
+      "weight_hg": 259,
+      "description": {
+        "en": "Frost gathers on its tail as it walks. A quick flick sends tiny bells of ice across the snow.",
+        "fr": "Le givre s'accroche à sa queue. D'un geste, il sème sur la neige de petits grelots de glace."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/weavile",
+    "like": "pokemon:species/sneasel",
+    "name": {
+      "en": "WEAVILE",
+      "fr": "DIMORET"
+    },
+    "base_stats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 65,
+      "speed": 125,
+      "special_attack": 45,
+      "special_defense": 85
+    },
+    "types": [
+      "pokemon:type/dark",
+      "pokemon:type/ice"
+    ],
+    "abilities": [
+      "pokemon:ability/pressure"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/leer"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/pursuit"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/revenge"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/scratch"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/taunt"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 14,
+        "move": "pokemon:move/faint-attack"
+      },
+      {
+        "level": 21,
+        "move": "pokemon:move/fury-swipes"
+      },
+      {
+        "level": 24,
+        "move": "gen4-mechanics:move/nasty-plot"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/icy-wind"
+      },
+      {
+        "level": 32,
+        "move": "gen4-mechanics:move/ice-shard"
+      },
+      {
+        "level": 35,
+        "move": "gen4-mechanics:move/night-slash"
+      },
+      {
+        "level": 38,
+        "move": "pokemon:move/thief"
+      },
+      {
+        "level": 42,
+        "move": "pokemon:move/metal-claw"
+      },
+      {
+        "level": 45,
+        "move": "gen4-mechanics:move/dark-pulse"
+      },
+      {
+        "level": 49,
+        "move": "gen4-mechanics:move/avalanche"
+      }
+    ],
+    "growth_rate": "medium_slow",
+    "base_experience": 199,
+    "catch_rate": 45,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/weavile-front.png",
+        "sha256": "bd238605640d9c6e01c342cdb0a5864be0eb1202681a8b82d4724d93c7da5967"
+      },
+      "back": {
+        "file": "assets/weavile-back.png",
+        "sha256": "294102fee2772b572e740d51e73c4d41244abb75be40a5ffe9b9b6ffee6e03e4"
+      },
+      "shiny_palette": {
+        "file": "assets/weavile-shiny.pal",
+        "sha256": "4cf0966d85f25603c51f8c0c789a21181d44c611f8a49afb26f4d489dbac0354"
+      },
+      "front_y_offset": 4,
+      "back_y_offset": 6,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/weavile-icon.png",
+      "sha256": "23641112d12eec6cad046bc06bd9535b01c5e04d45e016459da78707779a46ed"
+    },
+    "cry": {
+      "file": "assets/weavile-cry.wav",
+      "sha256": "c10db04029a4f2639ef69300bb885a33dc4fd94821d702d8938d7034e6620598"
+    },
+    "tm_learnset": [
+      1,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      21,
+      23,
+      27,
+      28,
+      30,
+      31,
+      32,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49
+    ],
+    "hm_learnset": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Trail Mark",
+        "fr": "Balise"
+      },
+      "height_dm": 11,
+      "weight_hg": 340,
+      "description": {
+        "en": "It scratches low marks into tree bark. Even under deep snow, its pack can feel them with a paw.",
+        "fr": "Il grave des repères au pied des arbres. Même sous la neige, sa meute les lit du bout des griffes."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/honchkrow",
+    "like": "pokemon:species/murkrow",
+    "name": {
+      "en": "HONCHKROW",
+      "fr": "CORBOSS"
+    },
+    "base_stats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 52,
+      "speed": 71,
+      "special_attack": 105,
+      "special_defense": 52
+    },
+    "types": [
+      "pokemon:type/dark",
+      "pokemon:type/flying"
+    ],
+    "abilities": [
+      "pokemon:ability/insomnia",
+      "gen4-mechanics:ability/super-luck"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/haze"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/peck"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/pursuit"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/wing-attack"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/wing-attack"
+      },
+      {
+        "level": 18,
+        "move": "pokemon:move/faint-attack"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/swagger"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/taunt"
+      },
+      {
+        "level": 35,
+        "move": "gen4-mechanics:move/nasty-plot"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/drill-peck"
+      },
+      {
+        "level": 42,
+        "move": "gen4-mechanics:move/sucker-punch"
+      },
+      {
+        "level": 45,
+        "move": "gen4-mechanics:move/night-slash"
+      },
+      {
+        "level": 50,
+        "move": "gen4-mechanics:move/dark-pulse"
+      },
+      {
+        "level": 55,
+        "move": "gen4-mechanics:move/brave-bird"
+      }
+    ],
+    "growth_rate": "medium_slow",
+    "base_experience": 187,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/honchkrow-front.png",
+        "sha256": "5e5f0eefeabdc0d3df927da898095b649992ba54247ed265860bfac156324388"
+      },
+      "back": {
+        "file": "assets/honchkrow-back.png",
+        "sha256": "c02670a2d68cc66a9d7cf35a067630f8b5be035357e75dd4a9c664f4f6befb58"
+      },
+      "shiny_palette": {
+        "file": "assets/honchkrow-shiny.pal",
+        "sha256": "5e92de0b9c8535424db86817354cf592e54d930b59bcdff41d34e1565a7d9fba"
+      },
+      "front_y_offset": 6,
+      "back_y_offset": 8,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/honchkrow-icon.png",
+      "sha256": "366d281b0813a9462833890aa014b746bd8132b248c864d4c1fd58a4d77ea232"
+    },
+    "cry": {
+      "file": "assets/honchkrow-cry.wav",
+      "sha256": "1e9f3855e261cfda72e65263441ed4061129ebe7c4979725391bce1e9463c297"
+    },
+    "tm_learnset": [
+      4,
+      6,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      21,
+      27,
+      29,
+      30,
+      32,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49
+    ],
+    "hm_learnset": [
+      2
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Night Watch",
+        "fr": "Guetteur"
+      },
+      "height_dm": 9,
+      "weight_hg": 273,
+      "description": {
+        "en": "It counts the flock from a chimney. If one bird is missing, it leaves a feather on the roof.",
+        "fr": "Du haut d'une cheminée, il compte sa bande. Si un oiseau manque, il laisse une plume sur le toit."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/mismagius",
+    "like": "pokemon:species/misdreavus",
+    "name": {
+      "en": "MISMAGIUS",
+      "fr": "MAGIREVE"
+    },
+    "base_stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "speed": 105,
+      "special_attack": 105,
+      "special_defense": 105
+    },
+    "types": [
+      "pokemon:type/ghost"
+    ],
+    "abilities": [
+      "pokemon:ability/levitate"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/confuse-ray"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/growl"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/magical-leaf"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/psywave"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/safeguard"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/spite"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/psybeam"
+      },
+      {
+        "level": 20,
+        "move": "gen4-mechanics:move/ominous-wind"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/pain-split"
+      },
+      {
+        "level": 30,
+        "move": "gen4-mechanics:move/power-gem"
+      },
+      {
+        "level": 35,
+        "move": "pokemon:move/shadow-ball"
+      },
+      {
+        "level": 40,
+        "move": "gen4-mechanics:move/nasty-plot"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/perish-song"
+      },
+      {
+        "level": 50,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      }
+    ],
+    "growth_rate": "fast",
+    "base_experience": 187,
+    "catch_rate": 45,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/mismagius-front.png",
+        "sha256": "90b53b991ee14f81eaf68d100f3a4d96697b166d998618e4f7e5c8620c79eeda"
+      },
+      "back": {
+        "file": "assets/mismagius-back.png",
+        "sha256": "8ef8f08b743605a46208b5a8429658c4f626698c5447b95c6198f70c629ad79c"
+      },
+      "shiny_palette": {
+        "file": "assets/mismagius-shiny.pal",
+        "sha256": "f93ce8728b488c4f5820f002b4130fabf581f26837d9aa6d7e0684ebec6b5614"
+      },
+      "front_y_offset": 3,
+      "back_y_offset": 3,
+      "enemy_elevation": 3
+    },
+    "icon": {
+      "file": "assets/mismagius-icon.png",
+      "sha256": "75c25d7f2f8e287fb96067bdfc6053adf8dd0c3b6022e87ae8cd6188661b594a"
+    },
+    "cry": {
+      "file": "assets/mismagius-cry.wav",
+      "sha256": "850ba12b80d6484c9a7fea886312022553e536cc63f53d4605aba9b2f78a7a65"
+    },
+    "tm_learnset": [
+      4,
+      6,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      29,
+      30,
+      32,
+      34,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49
+    ],
+    "hm_learnset": [
+      5
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Echo Weaver",
+        "fr": "Écho"
+      },
+      "height_dm": 9,
+      "weight_hg": 44,
+      "description": {
+        "en": "It slips a whisper into the echo of a well. The last word comes back in the listener's own voice.",
+        "fr": "Il glisse un murmure dans l'écho d'un puits. Le dernier mot revient avec la voix de qui écoute."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/togekiss",
+    "like": "pokemon:species/togetic",
+    "name": {
+      "en": "TOGEKISS",
+      "fr": "TOGEKISS"
+    },
+    "base_stats": {
+      "hp": 85,
+      "attack": 50,
+      "defense": 95,
+      "speed": 80,
+      "special_attack": 120,
+      "special_defense": 115
+    },
+    "types": [
+      "gen4-mechanics:type/fairy",
+      "pokemon:type/flying"
+    ],
+    "abilities": [
+      "pokemon:ability/hustle",
+      "pokemon:ability/serene-grace"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/air-slash"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/aura-sphere"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/charm"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/extreme-speed"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/magical-leaf"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/sky-attack"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/metronome"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/encore"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/wish"
+      },
+      {
+        "level": 32,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 40,
+        "move": "gen4-mechanics:move/roost"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/baton-pass"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/double-edge"
+      },
+      {
+        "level": 54,
+        "move": "gen4-mechanics:move/moonblast"
+      }
+    ],
+    "growth_rate": "fast",
+    "base_experience": 220,
+    "catch_rate": 30,
+    "gender_ratio": 31,
+    "pictures": {
+      "front": {
+        "file": "assets/togekiss-front.png",
+        "sha256": "fb5f96e979f0c164aab345b42b74ccdae4e5de6e620d80c16593c6771fb4aac4"
+      },
+      "back": {
+        "file": "assets/togekiss-back.png",
+        "sha256": "9813269add83f33659beb3f1ad5ad5a9a913ad5007f3fbd81b7d0ca8f183c4e1"
+      },
+      "shiny_palette": {
+        "file": "assets/togekiss-shiny.pal",
+        "sha256": "c1c12ffab44155cda39001e902919948bb0d1ed073ae207a8783ea319fdb43c4"
+      },
+      "front_y_offset": 10,
+      "back_y_offset": 10,
+      "enemy_elevation": 14
+    },
+    "icon": {
+      "file": "assets/togekiss-icon.png",
+      "sha256": "38067b2e0a3a089008768e132f808a05051c7928f4ca9b689943c7dec999a4c6"
+    },
+    "cry": {
+      "file": "assets/togekiss-cry.wav",
+      "sha256": "ea31fa6c8816b46f2ab50cc88781177ccfd0d7fca9a4ab3d709fe4d7b9d62bca"
+    },
+    "tm_learnset": [
+      1,
+      3,
+      6,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      38,
+      40,
+      42,
+      43,
+      44,
+      45,
+      47
+    ],
+    "hm_learnset": [
+      2,
+      5,
+      6
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Soft Wing",
+        "fr": "Aile douce"
+      },
+      "height_dm": 15,
+      "weight_hg": 380,
+      "description": {
+        "en": "It circles above a restless nest. The breeze from its wings rocks the branch until the chicks sleep.",
+        "fr": "Il décrit des cercles au-dessus du nid. Le vent de ses ailes berce la branche et endort les petits."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/gliscor",
+    "like": "pokemon:species/gligar",
+    "name": {
+      "en": "GLISCOR",
+      "fr": "SCORVOL"
+    },
+    "base_stats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 125,
+      "speed": 95,
+      "special_attack": 45,
+      "special_defense": 75
+    },
+    "types": [
+      "pokemon:type/ground",
+      "pokemon:type/flying"
+    ],
+    "abilities": [
+      "pokemon:ability/hyper-cutter",
+      "gen4-mechanics:ability/poison-heal"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/fire-fang"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/ice-fang"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/poison-jab"
+      },
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/thunder-fang"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/harden"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 5,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 9,
+        "move": "pokemon:move/harden"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/knock-off"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 20,
+        "move": "pokemon:move/fury-cutter"
+      },
+      {
+        "level": 23,
+        "move": "pokemon:move/faint-attack"
+      },
+      {
+        "level": 27,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 31,
+        "move": "gen4-mechanics:move/night-slash"
+      },
+      {
+        "level": 34,
+        "move": "pokemon:move/swords-dance"
+      },
+      {
+        "level": 36,
+        "move": "gen4-mechanics:move/u-turn"
+      },
+      {
+        "level": 38,
+        "move": "gen4-mechanics:move/roost"
+      },
+      {
+        "level": 42,
+        "move": "gen4-mechanics:move/x-scissor"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/guillotine"
+      }
+    ],
+    "growth_rate": "medium_slow",
+    "base_experience": 192,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/gliscor-front.png",
+        "sha256": "9b51788c0f443397058a796ccec1985b5bb6bafb9e8fb406598bc0119ded9a23"
+      },
+      "back": {
+        "file": "assets/gliscor-back.png",
+        "sha256": "a7e3291b317fde9d56ee82f1c5c8d5ada43dc24bf8c1f8eddaddbc8df515d34e"
+      },
+      "shiny_palette": {
+        "file": "assets/gliscor-shiny.pal",
+        "sha256": "f0801060b20296aeeef500eaa114705d5bf66603f2f3f8d4cd3de214b9647333"
+      },
+      "front_y_offset": 7,
+      "back_y_offset": 11,
+      "enemy_elevation": 9
+    },
+    "icon": {
+      "file": "assets/gliscor-icon.png",
+      "sha256": "10be2464ee762f4c08f3f3ee5f73a68475786b330c86267054e4999f25ce20cc"
+    },
+    "cry": {
+      "file": "assets/gliscor-cry.wav",
+      "sha256": "5b5ced2a7300e089f162829f60752409d2ed78c111fb13e1374e1931348cd991"
+    },
+    "tm_learnset": [
+      6,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      21,
+      23,
+      26,
+      27,
+      28,
+      31,
+      32,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "hm_learnset": [
+      1,
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute",
+      "swords-dance"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Wind Hook",
+        "fr": "Crochet"
+      },
+      "height_dm": 20,
+      "weight_hg": 425,
+      "description": {
+        "en": "It hangs by its tail over a ravine. One twitch of its wings tells it when the updraft is strongest.",
+        "fr": "Suspendu par la queue au bord du ravin, il sent sous ses ailes le moment où le vent va le porter."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/mamoswine",
+    "like": "pokemon:species/piloswine",
+    "name": {
+      "en": "MAMOSWINE",
+      "fr": "MAMMOCHON"
+    },
+    "base_stats": {
+      "hp": 110,
+      "attack": 130,
+      "defense": 80,
+      "speed": 80,
+      "special_attack": 70,
+      "special_defense": 60
+    },
+    "types": [
+      "pokemon:type/ice",
+      "pokemon:type/ground"
+    ],
+    "abilities": [
+      "pokemon:ability/oblivious",
+      "gen4-mechanics:ability/snow-cloak"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/ice-shard"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/mud-sport"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/odor-sleuth"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/peck"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/powder-snow"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/mud-sport"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/powder-snow"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/mud-slap"
+      },
+      {
+        "level": 16,
+        "move": "pokemon:move/endure"
+      },
+      {
+        "level": 20,
+        "move": "pokemon:move/mud-shot"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/hail"
+      },
+      {
+        "level": 28,
+        "move": "gen4-mechanics:move/ice-fang"
+      },
+      {
+        "level": 28,
+        "move": "pokemon:move/aurora-beam"
+      },
+      {
+        "level": 32,
+        "move": "pokemon:move/take-down"
+      },
+      {
+        "level": 33,
+        "move": "gen4-mechanics:move/double-hit"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/earthquake"
+      },
+      {
+        "level": 44,
+        "move": "gen4-mechanics:move/avalanche"
+      },
+      {
+        "level": 48,
+        "move": "pokemon:move/mist"
+      },
+      {
+        "level": 52,
+        "move": "gen4-mechanics:move/icicle-crash"
+      },
+      {
+        "level": 56,
+        "move": "pokemon:move/blizzard"
+      },
+      {
+        "level": 65,
+        "move": "gen4-mechanics:move/stone-edge"
+      }
+    ],
+    "growth_rate": "slow",
+    "base_experience": 207,
+    "catch_rate": 50,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/mamoswine-front.png",
+        "sha256": "99af370028de6ce8987158512813cfa561d94fdd1ca46a448e3969cf2c44f049"
+      },
+      "back": {
+        "file": "assets/mamoswine-back.png",
+        "sha256": "d55ad75888cea1cc93809a62a49a597bec8dfbcc5aa5368ffb55bf5ea34384b2"
+      },
+      "shiny_palette": {
+        "file": "assets/mamoswine-shiny.pal",
+        "sha256": "1248732e56884a1f69f669d448c236bdbdb55630331b0bc6e35523c887b7e642"
+      },
+      "front_y_offset": 4,
+      "back_y_offset": 6,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/mamoswine-icon.png",
+      "sha256": "2f9db5381b7c502648559c56c1e0c54f4769cc3155f764160df01d6724aa60ba"
+    },
+    "cry": {
+      "file": "assets/mamoswine-cry.wav",
+      "sha256": "e528f7b594af66b9ca841b71af1414f752382ead7c712a2ddde1ae31330f8067"
+    },
+    "tm_learnset": [
+      5,
+      6,
+      7,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      21,
+      26,
+      27,
+      28,
+      32,
+      33,
+      37,
+      39,
+      42,
+      43,
+      44,
+      45
+    ],
+    "hm_learnset": [
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "rock-slide",
+      "substitute"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Snow Plow",
+        "fr": "Déneigeur"
+      },
+      "height_dm": 25,
+      "weight_hg": 2910,
+      "description": {
+        "en": "It clears a path with its tusks. Smaller travelers wait for the second pass to follow in its tracks.",
+        "fr": "Il fraie un chemin avec ses défenses. Les plus petits attendent son second passage pour le suivre."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/yanmega",
+    "like": "pokemon:species/yanma",
+    "name": {
+      "en": "YANMEGA",
+      "fr": "YANMEGA"
+    },
+    "base_stats": {
+      "hp": 86,
+      "attack": 76,
+      "defense": 86,
+      "speed": 95,
+      "special_attack": 116,
+      "special_defense": 56
+    },
+    "types": [
+      "pokemon:type/bug",
+      "pokemon:type/flying"
+    ],
+    "abilities": [
+      "pokemon:ability/speed-boost",
+      "gen4-mechanics:ability/tinted-lens"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/night-slash"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/foresight"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/silver-wind"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tackle"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/quick-attack"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 14,
+        "move": "pokemon:move/sonic-boom"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/detect"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/supersonic"
+      },
+      {
+        "level": 27,
+        "move": "pokemon:move/uproar"
+      },
+      {
+        "level": 30,
+        "move": "pokemon:move/pursuit"
+      },
+      {
+        "level": 33,
+        "move": "pokemon:move/ancient-power"
+      },
+      {
+        "level": 38,
+        "move": "gen4-mechanics:move/u-turn"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/slash"
+      },
+      {
+        "level": 46,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 49,
+        "move": "gen4-mechanics:move/air-slash"
+      },
+      {
+        "level": 54,
+        "move": "pokemon:move/aerial-ace"
+      },
+      {
+        "level": 57,
+        "move": "gen4-mechanics:move/bug-buzz"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 198,
+    "catch_rate": 30,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/yanmega-front.png",
+        "sha256": "5e4c97b49159cf5595c936bb76171b139c0a05fcf93203cac9546e4a99975090"
+      },
+      "back": {
+        "file": "assets/yanmega-back.png",
+        "sha256": "c615450565fff85601068aec51deb81ef83aa7e5c70c2038a7d528f1c0a26c25"
+      },
+      "shiny_palette": {
+        "file": "assets/yanmega-shiny.pal",
+        "sha256": "ee6bb2743878d3123595dfbd7d5002bdbba798c3a85b02e3b673b8aa0ca66d6e"
+      },
+      "front_y_offset": 5,
+      "back_y_offset": 6,
+      "enemy_elevation": 6
+    },
+    "icon": {
+      "file": "assets/yanmega-icon.png",
+      "sha256": "992879d5431fc236e2e8b7b84f2009767e0e5b7df1196b75fe7b997d91edd38f"
+    },
+    "cry": {
+      "file": "assets/yanmega-cry.wav",
+      "sha256": "bf89b675a0fde059a0facf3cedddeee76e9aee88f108d4c9a341e437d165ab77"
+    },
+    "tm_learnset": [
+      6,
+      10,
+      11,
+      15,
+      17,
+      19,
+      21,
+      22,
+      27,
+      29,
+      30,
+      32,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "hm_learnset": [
+      5
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Reed Scout",
+        "fr": "Vigie"
+      },
+      "height_dm": 19,
+      "weight_hg": 515,
+      "description": {
+        "en": "It hovers so low that its wings bend the reeds. A single stem out of step gives away hidden prey.",
+        "fr": "Il rase les roseaux et les courbe au vent de ses ailes. Une tige à contretemps trahit sa proie."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/ambipom",
+    "like": "pokemon:species/aipom",
+    "name": {
+      "en": "AMBIPOM",
+      "fr": "CAPIDEXTRE"
+    },
+    "base_stats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 66,
+      "speed": 115,
+      "special_attack": 60,
+      "special_defense": 66
+    },
+    "types": [
+      "pokemon:type/normal"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/technician",
+      "pokemon:ability/pickup"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/scratch"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/tail-whip"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/sand-attack"
+      },
+      {
+        "level": 8,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 11,
+        "move": "pokemon:move/baton-pass"
+      },
+      {
+        "level": 15,
+        "move": "pokemon:move/tickle"
+      },
+      {
+        "level": 18,
+        "move": "pokemon:move/fury-swipes"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/swift"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/screech"
+      },
+      {
+        "level": 29,
+        "move": "pokemon:move/agility"
+      },
+      {
+        "level": 32,
+        "move": "gen4-mechanics:move/double-hit"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/thief"
+      },
+      {
+        "level": 39,
+        "move": "gen4-mechanics:move/nasty-plot"
+      },
+      {
+        "level": 43,
+        "move": "pokemon:move/double-edge"
+      },
+      {
+        "level": 46,
+        "move": "gen4-mechanics:move/u-turn"
+      }
+    ],
+    "growth_rate": "fast",
+    "base_experience": 186,
+    "catch_rate": 45,
+    "gender_ratio": 127,
+    "pictures": {
+      "front": {
+        "file": "assets/ambipom-front.png",
+        "sha256": "ff04e8ba02a38ee240083154171f41bbdd71a78810c766630a6496db58785d34"
+      },
+      "back": {
+        "file": "assets/ambipom-back.png",
+        "sha256": "fdd938795681fef95601796665bdcd2d634ab886db1664a629e899b383c65ea8"
+      },
+      "shiny_palette": {
+        "file": "assets/ambipom-shiny.pal",
+        "sha256": "2ec63dac6098d8010aeaaebb07ac5b55f8ac37e22cc971f66dc0185bfdc99317"
+      },
+      "front_y_offset": 1,
+      "back_y_offset": 3,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/ambipom-icon.png",
+      "sha256": "1511190fb4deaf11ce9f687c6bad86477b19e75aa97de765b4a6571b9b97cbdb"
+    },
+    "cry": {
+      "file": "assets/ambipom-cry.wav",
+      "sha256": "1fc5de0fbeacbc363b55e065e55706300838e44ed64913de2b0d79f95e48e2c6"
+    },
+    "tm_learnset": [
+      1,
+      3,
+      6,
+      10,
+      11,
+      12,
+      15,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31,
+      32,
+      34,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      49
+    ],
+    "hm_learnset": [
+      1,
+      4,
+      6
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Double Grip",
+        "fr": "Prise double"
+      },
+      "height_dm": 12,
+      "weight_hg": 203,
+      "description": {
+        "en": "One tail holds the branch while the other shakes it. It catches the berries before they hit the ground.",
+        "fr": "Une queue tient la branche, l'autre la secoue. Il rattrape les baies avant qu'elles ne touchent le sol."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/gallade",
+    "like": "pokemon:species/kirlia",
+    "name": {
+      "en": "GALLADE",
+      "fr": "GALLAME"
+    },
+    "base_stats": {
+      "hp": 68,
+      "attack": 125,
+      "defense": 65,
+      "speed": 80,
+      "special_attack": 65,
+      "special_defense": 115
+    },
+    "types": [
+      "pokemon:type/psychic",
+      "pokemon:type/fighting"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/steadfast"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "gen4-mechanics:move/night-slash"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/confusion"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/leaf-blade"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/leer"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/teleport"
+      },
+      {
+        "level": 6,
+        "move": "pokemon:move/confusion"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 12,
+        "move": "pokemon:move/teleport"
+      },
+      {
+        "level": 17,
+        "move": "pokemon:move/fury-cutter"
+      },
+      {
+        "level": 22,
+        "move": "pokemon:move/slash"
+      },
+      {
+        "level": 25,
+        "move": "pokemon:move/swords-dance"
+      },
+      {
+        "level": 31,
+        "move": "gen4-mechanics:move/psycho-cut"
+      },
+      {
+        "level": 36,
+        "move": "pokemon:move/helping-hand"
+      },
+      {
+        "level": 39,
+        "move": "gen4-mechanics:move/shadow-sneak"
+      },
+      {
+        "level": 45,
+        "move": "pokemon:move/false-swipe"
+      },
+      {
+        "level": 47,
+        "move": "gen4-mechanics:move/drain-punch"
+      },
+      {
+        "level": 50,
+        "move": "pokemon:move/protect"
+      },
+      {
+        "level": 53,
+        "move": "gen4-mechanics:move/close-combat"
+      }
+    ],
+    "growth_rate": "slow",
+    "base_experience": 208,
+    "catch_rate": 45,
+    "gender_ratio": 0,
+    "pictures": {
+      "front": {
+        "file": "assets/gallade-front.png",
+        "sha256": "78605888090ada054c0d931761cf75f80870d2c33c235d3d8d8023c19f05b9a9"
+      },
+      "back": {
+        "file": "assets/gallade-back.png",
+        "sha256": "76e1f370a6a3a30275061d390dd0b70d4d8f0587fa0dcc93d452a9a8de65fc47"
+      },
+      "shiny_palette": {
+        "file": "assets/gallade-shiny.pal",
+        "sha256": "0f1c96c17d05da9d59ea1043f9a6cb7187106ddad3158c0b1d1bd8ec02900f5f"
+      },
+      "front_y_offset": 1,
+      "back_y_offset": 5,
+      "enemy_elevation": 0
+    },
+    "icon": {
+      "file": "assets/gallade-icon.png",
+      "sha256": "de2dd3db36414bd02172ff296c903bae084f12703d7e1246220223564b6eeda7"
+    },
+    "cry": {
+      "file": "assets/gallade-cry.wav",
+      "sha256": "f6c81cb009800a33b9d46dae3e82cdc7a3b32ccfbac62ffcdf788fc7247a466d"
+    },
+    "tm_learnset": [
+      1,
+      4,
+      6,
+      8,
+      10,
+      11,
+      12,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      24,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49
+    ],
+    "hm_learnset": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "rock-slide",
+      "substitute",
+      "swords-dance",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Blade Guard",
+        "fr": "Parade"
+      },
+      "height_dm": 16,
+      "weight_hg": 520,
+      "description": {
+        "en": "It practices in the rain. Each sweep of its arms leaves a narrow strip of dry ground behind it.",
+        "fr": "Il s'exerce sous la pluie. Chaque geste de ses bras laisse derrière lui une bande de terre sèche."
+      }
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/froslass",
+    "like": "pokemon:species/snorunt",
+    "name": {
+      "en": "FROSLASS",
+      "fr": "MOMARTIK"
+    },
+    "base_stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 70,
+      "speed": 110,
+      "special_attack": 80,
+      "special_defense": 70
+    },
+    "types": [
+      "pokemon:type/ice",
+      "pokemon:type/ghost"
+    ],
+    "abilities": [
+      "gen4-mechanics:ability/snow-cloak"
+    ],
+    "learnset": [
+      {
+        "level": 1,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/leer"
+      },
+      {
+        "level": 1,
+        "move": "pokemon:move/powder-snow"
+      },
+      {
+        "level": 4,
+        "move": "pokemon:move/double-team"
+      },
+      {
+        "level": 10,
+        "move": "pokemon:move/astonish"
+      },
+      {
+        "level": 13,
+        "move": "pokemon:move/icy-wind"
+      },
+      {
+        "level": 16,
+        "move": "gen4-mechanics:move/ice-shard"
+      },
+      {
+        "level": 19,
+        "move": "pokemon:move/confuse-ray"
+      },
+      {
+        "level": 22,
+        "move": "gen4-mechanics:move/ominous-wind"
+      },
+      {
+        "level": 28,
+        "move": "gen4-mechanics:move/draining-kiss"
+      },
+      {
+        "level": 31,
+        "move": "pokemon:move/attract"
+      },
+      {
+        "level": 37,
+        "move": "gen4-mechanics:move/avalanche"
+      },
+      {
+        "level": 40,
+        "move": "pokemon:move/hail"
+      },
+      {
+        "level": 45,
+        "move": "gen4-mechanics:move/dazzling-gleam"
+      },
+      {
+        "level": 51,
+        "move": "pokemon:move/blizzard"
+      },
+      {
+        "level": 59,
+        "move": "pokemon:move/destiny-bond"
+      }
+    ],
+    "growth_rate": "medium_fast",
+    "base_experience": 187,
+    "catch_rate": 75,
+    "gender_ratio": 254,
+    "pictures": {
+      "front": {
+        "file": "assets/froslass-front.png",
+        "sha256": "c922cfcf0b8613e31604e36cc06a1b4ac80fc5bc645f2573ef5c094614b4eaf7"
+      },
+      "back": {
+        "file": "assets/froslass-back.png",
+        "sha256": "ca2e22cf0613b50150e5f1b3ada11d783d78bbac76f2136262e8a479dc87af43"
+      },
+      "shiny_palette": {
+        "file": "assets/froslass-shiny.pal",
+        "sha256": "23a0891ab78aa5659534d95a9524560aa90a6ca51707455903e97fa8e9675c17"
+      },
+      "front_y_offset": 8,
+      "back_y_offset": 3,
+      "enemy_elevation": 7
+    },
+    "icon": {
+      "file": "assets/froslass-icon.png",
+      "sha256": "79a52bd3f62ebe7116559430e7365e7848fb1c35a23d680818a068d199a9cbbf"
+    },
+    "cry": {
+      "file": "assets/froslass-cry.wav",
+      "sha256": "ff4a4d99364955c58409c1f87e96da56659275d8d63ba60bf8057f657fb72ef0"
+    },
+    "tm_learnset": [
+      3,
+      6,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      24,
+      25,
+      27,
+      29,
+      30,
+      32,
+      34,
+      41,
+      42,
+      43,
+      44,
+      45,
+      49
+    ],
+    "hm_learnset": [
+      5
+    ],
+    "tutor_moves": [
+      "dream-eater",
+      "substitute",
+      "thunder-wave"
+    ],
+    "pokedex": {
+      "category": {
+        "en": "Mist Veil",
+        "fr": "Voile blanc"
+      },
+      "height_dm": 13,
+      "weight_hg": 266,
+      "description": {
+        "en": "On foggy nights it spins a veil of frost. At sunrise only a ring of tiny crystals remains.",
+        "fr": "Les nuits de brume, il tisse un voile de givre. Au matin, il n'en reste qu'un cercle de cristaux."
+      }
+    }
+  }
+]

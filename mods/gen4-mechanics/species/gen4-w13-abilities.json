@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pokemon:species/kangaskhan",
+    "abilities": [
+      "pokemon:ability/early-bird",
+      "gen4-mechanics:ability/scrappy"
+    ]
+  },
+  {
+    "id": "pokemon:species/machamp",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/no-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/machoke",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/no-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/machop",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/no-guard"
+    ]
+  },
+  {
+    "id": "pokemon:species/miltank",
+    "abilities": [
+      "pokemon:ability/thick-fat",
+      "gen4-mechanics:ability/scrappy"
+    ]
+  },
+  {
+    "id": "pokemon:species/pinsir",
+    "abilities": [
+      "pokemon:ability/hyper-cutter",
+      "gen4-mechanics:ability/mold-breaker"
+    ]
+  },
+  {
+    "id": "pokemon:species/swellow",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/scrappy"
+    ]
+  },
+  {
+    "id": "pokemon:species/taillow",
+    "abilities": [
+      "pokemon:ability/guts",
+      "gen4-mechanics:ability/scrappy"
+    ]
+  }
+]

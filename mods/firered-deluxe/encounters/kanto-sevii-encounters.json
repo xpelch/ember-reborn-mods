@@ -1,0 +1,1458 @@
+[
+  {
+    "map": "pokemon:map/route-1",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/snubbull",
+    "min_level": 3,
+    "max_level": 4
+  },
+  {
+    "map": "pokemon:map/route-1",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/ralts",
+    "min_level": 3,
+    "max_level": 4
+  },
+  {
+    "map": "pokemon:map/route-2",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/ralts",
+    "min_level": 4,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/route-2",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/snubbull",
+    "min_level": 4,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/viridian-forest",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/ralts",
+    "min_level": 4,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/viridian-forest",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/togepi",
+    "min_level": 5,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/marill",
+    "min_level": 4,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/togepi",
+    "min_level": 5,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/marill",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/marill",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-3",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/snubbull",
+    "min_level": 6,
+    "max_level": 7
+  },
+  {
+    "map": "pokemon:map/route-3",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/togepi",
+    "min_level": 6,
+    "max_level": 7
+  },
+  {
+    "map": "pokemon:map/mt-moon-1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/mawile",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "pokemon:map/mt-moon-1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/clefairy",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "pokemon:map/mt-moon-1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/togepi",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "pokemon:map/mt-moon-b2f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/mawile",
+    "min_level": 10,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/mt-moon-b2f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/clefairy",
+    "min_level": 10,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/marill",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/ralts",
+    "min_level": 9,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-24",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/marill",
+    "min_level": 10,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-24",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/togepi",
+    "min_level": 10,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/ralts",
+    "min_level": 11,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/marill",
+    "min_level": 11,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/marill",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/azumarill",
+    "min_level": 25,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/aipom",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/snubbull",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/eevee",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/marill",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/yanma",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/aipom",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/marill",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/magnemite",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/aipom",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/gligar",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/digletts-cave-b1f",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/gligar",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/digletts-cave-b1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/rhyhorn",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/digletts-cave-b1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/onix",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/gligar",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/aipom",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/murkrow",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/magnemite",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/gligar",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/electabuzz",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-1f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/gligar",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/rhyhorn",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/mawile",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/gligar",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/rhyhorn",
+    "min_level": 16,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/sneasel",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-8",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/murkrow",
+    "min_level": 17,
+    "max_level": 19
+  },
+  {
+    "map": "pokemon:map/route-8",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 17,
+    "max_level": 19
+  },
+  {
+    "map": "pokemon:map/route-8",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/kirlia",
+    "min_level": 20,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-3f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 17,
+    "max_level": 18
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-3f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 17,
+    "max_level": 18
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-4f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 17,
+    "max_level": 19
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-4f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 17,
+    "max_level": 19
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-5f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-5f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-6f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 19,
+    "max_level": 21
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-6f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 19,
+    "max_level": 21
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-7f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 20,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-7f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 20,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/eevee",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/aipom",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/porygon",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/eevee",
+    "min_level": 20,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/yanma",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/tangela",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/lickitung",
+    "min_level": 25,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/yanma",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/tangela",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/lickitung",
+    "min_level": 26,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-14",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/yanma",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-14",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/scyther",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-14",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/lickitung",
+    "min_level": 26,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/route-15",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/lickitung",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-15",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/tangela",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-15",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/scyther",
+    "min_level": 27,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/route-16",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/aipom",
+    "min_level": 20,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-16",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/murkrow",
+    "min_level": 20,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-16",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/eevee",
+    "min_level": 20,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-17",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/gligar",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-17",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/murkrow",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-18",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/lickitung",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-18",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/yanma",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/eevee",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/lickitung",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/safari-zone-east",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/scyther",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/safari-zone-east",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/yanma",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/tangela",
+    "min_level": 26,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/aipom",
+    "min_level": 26,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/safari-zone-west",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/lickitung",
+    "min_level": 25,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/safari-zone-west",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/chansey",
+    "min_level": 26,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/power-plant",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/electabuzz",
+    "min_level": 30,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/power-plant",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/porygon",
+    "min_level": 28,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/power-plant",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/porygon",
+    "min_level": 32,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/route-19",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/clamperl",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-20",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/clamperl",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/swinub",
+    "min_level": 26,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/snorunt",
+    "min_level": 27,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/sneasel",
+    "min_level": 27,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/swinub",
+    "min_level": 28,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/snorunt",
+    "min_level": 28,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/sneasel",
+    "min_level": 29,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/snorunt",
+    "min_level": 29,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/sneasel",
+    "min_level": 30,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/swinub",
+    "min_level": 30,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/sneasel",
+    "min_level": 31,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/snorunt",
+    "min_level": 31,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/swinub",
+    "min_level": 31,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/sneasel",
+    "min_level": 32,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/snorunt",
+    "min_level": 32,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/swinub",
+    "min_level": 32,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/piloswine",
+    "min_level": 35,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/clamperl",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-1f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/magmar",
+    "min_level": 30,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/porygon",
+    "min_level": 29,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-1f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/magmar",
+    "min_level": 33,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/magmar",
+    "min_level": 31,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 30,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/porygon",
+    "min_level": 32,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-3f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/magmar",
+    "min_level": 32,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-3f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/porygon",
+    "min_level": 31,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-3f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/magmar",
+    "min_level": 34,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/magmar",
+    "min_level": 33,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/porygon",
+    "min_level": 32,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/magmar",
+    "min_level": 35,
+    "max_level": 37
+  },
+  {
+    "map": "pokemon:map/route-21-north",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/lickitung",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-21-north",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/yanma",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-21-north",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-21-south",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/aipom",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-21-south",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/snubbull",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-21-south",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/gligar",
+    "min_level": 35,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/togetic",
+    "min_level": 36,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/kirlia",
+    "min_level": 36,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/victory-road-1f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/rhyhorn",
+    "min_level": 38,
+    "max_level": 41
+  },
+  {
+    "map": "pokemon:map/victory-road-1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/gligar",
+    "min_level": 40,
+    "max_level": 43
+  },
+  {
+    "map": "pokemon:map/victory-road-1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/rhydon",
+    "min_level": 44,
+    "max_level": 46
+  },
+  {
+    "map": "pokemon:map/victory-road-2f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/piloswine",
+    "min_level": 40,
+    "max_level": 43
+  },
+  {
+    "map": "pokemon:map/victory-road-2f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/sneasel",
+    "min_level": 42,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/victory-road-2f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/rhydon",
+    "min_level": 45,
+    "max_level": 47
+  },
+  {
+    "map": "pokemon:map/victory-road-3f",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/rhyhorn",
+    "min_level": 40,
+    "max_level": 43
+  },
+  {
+    "map": "pokemon:map/victory-road-3f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/mawile",
+    "min_level": 42,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/victory-road-3f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/chansey",
+    "min_level": 43,
+    "max_level": 45
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/chansey",
+    "min_level": 52,
+    "max_level": 56
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/sneasel",
+    "min_level": 52,
+    "max_level": 55
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/porygon",
+    "min_level": 54,
+    "max_level": 56
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-2f",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/lickitung",
+    "min_level": 54,
+    "max_level": 56
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-2f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/rhydon",
+    "min_level": 56,
+    "max_level": 58
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-2f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/togetic",
+    "min_level": 58,
+    "max_level": 60
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/rhydon",
+    "min_level": 56,
+    "max_level": 60
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/chansey",
+    "min_level": 58,
+    "max_level": 62
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/piloswine",
+    "min_level": 58,
+    "max_level": 60
+  },
+  {
+    "map": "pokemon:map/mt-ember-exterior",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/magmar",
+    "min_level": 35,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/mt-ember-exterior",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/gligar",
+    "min_level": 35,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/mt-ember-exterior",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/magmar",
+    "min_level": 38,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/marill",
+    "min_level": 32,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/azumarill",
+    "min_level": 34,
+    "max_level": 37
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/eevee",
+    "min_level": 35,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/aipom",
+    "min_level": 34,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/kirlia",
+    "min_level": 34,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/togetic",
+    "min_level": 36,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-1-f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/sneasel",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-1-f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/snorunt",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-1-f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/piloswine",
+    "min_level": 44,
+    "max_level": 46
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-b1-f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/sneasel",
+    "min_level": 40,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-b1-f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/snorunt",
+    "min_level": 40,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-b1-f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/snorunt",
+    "min_level": 42,
+    "max_level": 45
+  },
+  {
+    "map": "pokemon:map/five-island-lost-cave-room1",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/five-island-lost-cave-room1",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/murkrow",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/five-island-lost-cave-room2",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/misdreavus",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/five-island-lost-cave-room2",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/murkrow",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/six-island-pattern-bush",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/yanma",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/six-island-ruin-valley",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/aipom",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/six-island-ruin-valley",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/gligar",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/seven-island-sevault-canyon",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/gligar",
+    "min_level": 42,
+    "max_level": 46
+  },
+  {
+    "map": "pokemon:map/seven-island-sevault-canyon",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/rhydon",
+    "min_level": 48,
+    "max_level": 52
+  }
+]
