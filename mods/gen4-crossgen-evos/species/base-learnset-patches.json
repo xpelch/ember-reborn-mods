@@ -4,11 +4,11 @@
     "learnset": [
       {
         "level": 1,
-        "move": "pokemon:move/constrict"
+        "move": "pokemon:move/ingrain"
       },
       {
         "level": 1,
-        "move": "pokemon:move/ingrain"
+        "move": "pokemon:move/constrict"
       },
       {
         "level": 5,
@@ -51,10 +51,6 @@
         "move": "pokemon:move/knock-off"
       },
       {
-        "level": 40,
-        "move": "pokemon:move/giga-drain"
-      },
-      {
         "level": 43,
         "move": "pokemon:move/slam"
       },
@@ -64,11 +60,11 @@
       },
       {
         "level": 50,
-        "move": "pokemon:move/body-slam"
+        "move": "gen4-mechanics:move/wring-out"
       },
       {
         "level": 54,
-        "move": "pokemon:move/solar-beam"
+        "move": "gen4-mechanics:move/power-whip"
       }
     ]
   },
@@ -112,10 +108,6 @@
         "move": "pokemon:move/rollout"
       },
       {
-        "level": 37,
-        "move": "pokemon:move/mimic"
-      },
-      {
         "level": 41,
         "move": "pokemon:move/refresh"
       },
@@ -125,11 +117,11 @@
       },
       {
         "level": 49,
-        "move": "pokemon:move/solar-beam"
+        "move": "gen4-mechanics:move/power-whip"
       },
       {
         "level": 53,
-        "move": "pokemon:move/body-slam"
+        "move": "gen4-mechanics:move/wring-out"
       }
     ]
   },
@@ -138,11 +130,11 @@
     "learnset": [
       {
         "level": 1,
-        "move": "pokemon:move/foresight"
+        "move": "pokemon:move/tackle"
       },
       {
         "level": 1,
-        "move": "pokemon:move/tackle"
+        "move": "pokemon:move/foresight"
       },
       {
         "level": 6,
@@ -190,15 +182,15 @@
       },
       {
         "level": 49,
-        "move": "pokemon:move/quick-attack"
+        "move": "gen4-mechanics:move/u-turn"
       },
       {
         "level": 54,
-        "move": "pokemon:move/aerial-ace"
+        "move": "gen4-mechanics:move/air-slash"
       },
       {
         "level": 57,
-        "move": "pokemon:move/signal-beam"
+        "move": "gen4-mechanics:move/bug-buzz"
       }
     ]
   },
@@ -211,7 +203,7 @@
       },
       {
         "level": 1,
-        "move": "pokemon:move/mud-sport"
+        "move": "pokemon:move/peck"
       },
       {
         "level": 1,
@@ -219,7 +211,7 @@
       },
       {
         "level": 1,
-        "move": "pokemon:move/peck"
+        "move": "pokemon:move/mud-sport"
       },
       {
         "level": 1,
@@ -243,7 +235,7 @@
       },
       {
         "level": 20,
-        "move": "pokemon:move/mud-shot"
+        "move": "gen4-mechanics:move/mud-bomb"
       },
       {
         "level": 25,
@@ -251,7 +243,7 @@
       },
       {
         "level": 28,
-        "move": "pokemon:move/aurora-beam"
+        "move": "gen4-mechanics:move/ice-fang"
       },
       {
         "level": 32,
@@ -260,10 +252,6 @@
       {
         "level": 33,
         "move": "pokemon:move/fury-attack"
-      },
-      {
-        "level": 34,
-        "move": "pokemon:move/ancient-power"
       },
       {
         "level": 40,
