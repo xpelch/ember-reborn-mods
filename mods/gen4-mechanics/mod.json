@@ -4,7 +4,7 @@
   "format_version": 3,
   "mod": {
     "id": "gen4-mechanics",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "name": {
       "en": "Gen 4 Mechanics",
       "fr": "Mecaniques Gen 4"
@@ -29,7 +29,6 @@
     "modern_repel_prompt": true,
     "party_exp_share": true,
     "capture_exp": true,
-    "party_move_relearner": true,
     "nature_stat_colors": true,
     "show_iv_ev_summary": true,
     "show_type_effectiveness": true

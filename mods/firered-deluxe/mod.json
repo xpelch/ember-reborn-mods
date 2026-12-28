@@ -4,7 +4,7 @@
   "format_version": 3,
   "mod": {
     "id": "firered-deluxe",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "name": {
       "en": "FireRed Deluxe",
       "fr": "FireRed Deluxe"
@@ -20,7 +20,8 @@
     "requires": [
       "gen4-mechanics",
       "gen4-crossgen-evos",
-      "gen4-learnsets"
+      "gen4-learnsets",
+      "move-relearner"
     ]
   },
   "trainers": []

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "move-relearner",
+    "version": "1.0.0",
+    "name": {
+      "en": "Move Relearner",
+      "fr": "Maitre des Capacites"
+    },
+    "description": {
+      "en": "Relearn level-up moves directly from the party menu and PC boxes, below Summary.",
+      "fr": "Reapprendre les capacites par niveau depuis le menu Equipe et les boites PC, sous Resume."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "gameplay_rules": {
+    "party_move_relearner": true
+  },
+  "trainers": []
+}

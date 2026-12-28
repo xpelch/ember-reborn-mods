@@ -7,6 +7,7 @@ Free mods for [Ember Reborn](https://github.com/xpelch/ember-reborn-releases).
 | Gen 4+ Mechanics | Physical/Special split, Fairy type, newer moves and abilities |
 | Gen 4 Cross-Gen Evolutions | 19 evolutions such as Electivire, Weavile and Togekiss, their items, and solo-friendly trade evolutions |
 | Gen 4 Learnsets | Gen 4 level-up moves for all 386 Pokémon |
+| Move Relearner | Relearn level-up moves from the party menu and PC boxes, below Summary |
 | FireRed Deluxe | A rebalanced campaign that uses all the mods above: TMs, shops, wild encounters and trainers |
 
 ## Install
