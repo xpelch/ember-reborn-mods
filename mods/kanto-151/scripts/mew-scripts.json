@@ -1,0 +1,84 @@
+[
+  {
+    "id": "mew-calls",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You feel a gaze from far away…\nIt comes from VIRIDIAN FOREST.",
+          "fr": "Un regard se pose sur vous…\nIl vient de la FORET DE JADE."
+        }
+      },
+      {
+        "op": "set_var",
+        "var": "mew-stage",
+        "value": 1
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "mew-appears",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "move",
+        "target": "player",
+        "steps": [
+          "emote_exclamation"
+        ],
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Something is watching you\nfrom the trees.",
+          "fr": "Quelque chose vous observe\nentre les arbres."
+        }
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nGo closer?",
+          "fr": "Vous n'aurez qu'une chance.\nApprocher ?"
+        },
+        "yes": "closer",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "closer"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/mew",
+        "level": 70
+      },
+      {
+        "op": "set_var",
+        "var": "mew-stage",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

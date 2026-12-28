@@ -1,0 +1,954 @@
+[
+  {
+    "map": "pokemon:map/celadon-city",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 5,
+    "max_level": 10
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/slowbro",
+    "min_level": 40,
+    "max_level": 50
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 40,
+    "max_level": 50
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-1f",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 40,
+    "max_level": 50
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 40,
+    "max_level": 50
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/slowbro",
+    "min_level": 55,
+    "max_level": 65
+  },
+  {
+    "map": "pokemon:map/cinnabar-island",
+    "table": "fishing",
+    "slot": 6,
+    "species": "pokemon:species/staryu",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/four-island",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-back",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 41,
+    "max_level": 41
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-entrance",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-entrance",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 41,
+    "max_level": 41
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-entrance",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 5,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/fuchsia-city",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/fuchsia-city",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/fuchsia-city",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/fuchsia-city",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/fuchsia-city",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/one-island",
+    "table": "fishing",
+    "slot": 6,
+    "species": "pokemon:species/staryu",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/one-island-treasure-beach",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 31,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/pallet-town",
+    "table": "fishing",
+    "slot": 6,
+    "species": "pokemon:species/staryu",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-1f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/vulpix",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/vulpix",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/vulpix",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-3f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/vulpix",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-3f",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/magmar",
+    "min_level": 32,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/vulpix",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-1f",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/charmander",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 11,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 13,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 12,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/mr-mime",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 0,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 24,
+    "max_level": 24
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/farfetchd",
+    "min_level": 24,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 28,
+    "max_level": 28
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/farfetchd",
+    "min_level": 26,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-14",
+    "table": "land",
+    "slot": 0,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 24,
+    "max_level": 24
+  },
+  {
+    "map": "pokemon:map/route-14",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-15",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-15",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-17",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/ponyta",
+    "min_level": 25,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-17",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/ponyta",
+    "min_level": 29,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/route-18",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/ponyta",
+    "min_level": 25,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-18",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/ponyta",
+    "min_level": 29,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/sandslash",
+    "min_level": 44,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-24",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 12,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-24",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 14,
+    "max_level": 14
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 14,
+    "max_level": 14
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 12,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/eevee",
+    "min_level": 9,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/squirtle",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 6,
+    "max_level": 6
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 8,
+    "max_level": 8
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/vulpix",
+    "min_level": 18,
+    "max_level": 18
+  },
+  {
+    "map": "pokemon:map/route-8",
+    "table": "land",
+    "slot": 2,
+    "species": "pokemon:species/vulpix",
+    "min_level": 16,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/route-8",
+    "table": "land",
+    "slot": 5,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/sandshrew",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/pinsir",
+    "min_level": 23,
+    "max_level": 23
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/safari-zone-east",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/safari-zone-east",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "water",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/safari-zone-west",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/safari-zone-west",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 29,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/jynx",
+    "min_level": 27,
+    "max_level": 29
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-1f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 26,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 31,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/slowbro",
+    "min_level": 33,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/jynx",
+    "min_level": 30,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 8,
+    "species": "pokemon:species/slowbro",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 10,
+    "species": "pokemon:species/slowbro",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/slowbro",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/omanyte",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 4,
+    "species": "pokemon:species/slowbro",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/kabuto",
+    "min_level": 30,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/seven-island-sevault-canyon-entrance",
+    "table": "land",
+    "slot": 7,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 41,
+    "max_level": 41
+  },
+  {
+    "map": "pokemon:map/six-island-ruin-valley",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 1,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 35,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 3,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 5,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowbro",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "fishing",
+    "slot": 9,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 25,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 1,
+    "species": "pokemon:species/bellsprout",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/weepinbell",
+    "min_level": 38,
+    "max_level": 38
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "water",
+    "slot": 1,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "water",
+    "slot": 2,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "water",
+    "slot": 4,
+    "species": "pokemon:species/slowbro",
+    "min_level": 35,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/victory-road-1f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/hitmonlee",
+    "min_level": 40,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/victory-road-2f",
+    "table": "land",
+    "slot": 6,
+    "species": "pokemon:species/sandslash",
+    "min_level": 46,
+    "max_level": 46
+  },
+  {
+    "map": "pokemon:map/victory-road-3f",
+    "table": "land",
+    "slot": 9,
+    "species": "pokemon:species/hitmonchan",
+    "min_level": 40,
+    "max_level": 44
+  },
+  {
+    "map": "pokemon:map/viridian-city",
+    "table": "fishing",
+    "slot": 8,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/viridian-city",
+    "table": "water",
+    "slot": 0,
+    "species": "pokemon:species/slowpoke",
+    "min_level": 20,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/viridian-forest",
+    "table": "land",
+    "slot": 11,
+    "species": "pokemon:species/bulbasaur",
+    "min_level": 5,
+    "max_level": 5
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "kanto-151",
+    "version": "1.0.0",
+    "name": {
+      "en": "Kanto 151",
+      "fr": "Les 151 de Kanto"
+    },
+    "description": {
+      "en": "All 151 Kanto Pokémon in one save, caught or evolved. Rare ones stay rare.",
+      "fr": "Les 151 Pokémon de Kanto dans une seule partie, capturés ou évolués. Les rares restent rares."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-learnsets"
+    ]
+  },
+  "variables": [
+    "mew-stage"
+  ],
+  "trainers": []
+}

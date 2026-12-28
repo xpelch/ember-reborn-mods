@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cerulean-cave-last-floor",
+    "map": "pokemon:map/cerulean-cave-b1f",
+    "kind": "map_load",
+    "condition": {
+      "var": "mew-stage",
+      "equals": 0
+    },
+    "script": "mew-calls"
+  },
+  {
+    "id": "forest-corner-1",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "step",
+    "x": 8,
+    "y": 39,
+    "condition": {
+      "var": "mew-stage",
+      "equals": 1
+    },
+    "script": "mew-appears"
+  },
+  {
+    "id": "forest-corner-2",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "step",
+    "x": 8,
+    "y": 40,
+    "condition": {
+      "var": "mew-stage",
+      "equals": 1
+    },
+    "script": "mew-appears"
+  },
+  {
+    "id": "forest-corner-3",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "step",
+    "x": 8,
+    "y": 41,
+    "condition": {
+      "var": "mew-stage",
+      "equals": 1
+    },
+    "script": "mew-appears"
+  },
+  {
+    "id": "forest-corner-4",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "step",
+    "x": 8,
+    "y": 42,
+    "condition": {
+      "var": "mew-stage",
+      "equals": 1
+    },
+    "script": "mew-appears"
+  },
+  {
+    "id": "forest-corner-5",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "step",
+    "x": 8,
+    "y": 43,
+    "condition": {
+      "var": "mew-stage",
+      "equals": 1
+    },
+    "script": "mew-appears"
+  }
+]
