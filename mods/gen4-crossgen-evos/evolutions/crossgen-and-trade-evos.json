@@ -137,93 +137,129 @@
     "from": "pokemon:species/kadabra",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
-    "into": "pokemon:species/alakazam",
-    "replace": true
+    "into": "pokemon:species/alakazam"
   },
   {
     "from": "pokemon:species/machoke",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
-    "into": "pokemon:species/machamp",
-    "replace": true
+    "into": "pokemon:species/machamp"
   },
   {
     "from": "pokemon:species/graveler",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
-    "into": "pokemon:species/golem",
-    "replace": true
+    "into": "pokemon:species/golem"
   },
   {
     "from": "pokemon:species/haunter",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
-    "into": "pokemon:species/gengar",
-    "replace": true
+    "into": "pokemon:species/gengar"
   },
   {
     "from": "pokemon:species/poliwhirl",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/kings-rock",
-    "into": "pokemon:species/politoed",
-    "replace": true
+    "into": "pokemon:species/politoed"
+  },
+  {
+    "from": "pokemon:species/poliwhirl",
+    "method": "trade",
+    "held_item": "pokemon:item/kings-rock",
+    "into": "pokemon:species/politoed"
   },
   {
     "from": "pokemon:species/slowpoke",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/kings-rock",
-    "into": "pokemon:species/slowking",
-    "replace": true
+    "into": "pokemon:species/slowking"
+  },
+  {
+    "from": "pokemon:species/slowpoke",
+    "method": "trade",
+    "held_item": "pokemon:item/kings-rock",
+    "into": "pokemon:species/slowking"
   },
   {
     "from": "pokemon:species/onix",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/metal-coat",
-    "into": "pokemon:species/steelix",
-    "replace": true
+    "into": "pokemon:species/steelix"
+  },
+  {
+    "from": "pokemon:species/onix",
+    "method": "trade",
+    "held_item": "pokemon:item/metal-coat",
+    "into": "pokemon:species/steelix"
   },
   {
     "from": "pokemon:species/scyther",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/metal-coat",
-    "into": "pokemon:species/scizor",
-    "replace": true
+    "into": "pokemon:species/scizor"
+  },
+  {
+    "from": "pokemon:species/scyther",
+    "method": "trade",
+    "held_item": "pokemon:item/metal-coat",
+    "into": "pokemon:species/scizor"
   },
   {
     "from": "pokemon:species/seadra",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/dragon-scale",
-    "into": "pokemon:species/kingdra",
-    "replace": true
+    "into": "pokemon:species/kingdra"
+  },
+  {
+    "from": "pokemon:species/seadra",
+    "method": "trade",
+    "held_item": "pokemon:item/dragon-scale",
+    "into": "pokemon:species/kingdra"
   },
   {
     "from": "pokemon:species/porygon",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/up-grade",
-    "into": "pokemon:species/porygon2",
-    "replace": true
+    "into": "pokemon:species/porygon2"
+  },
+  {
+    "from": "pokemon:species/porygon",
+    "method": "trade",
+    "held_item": "pokemon:item/up-grade",
+    "into": "pokemon:species/porygon2"
   },
   {
     "from": "pokemon:species/clamperl",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/deep-sea-tooth",
-    "into": "pokemon:species/huntail",
-    "replace": true
+    "into": "pokemon:species/huntail"
+  },
+  {
+    "from": "pokemon:species/clamperl",
+    "method": "trade",
+    "held_item": "pokemon:item/deep-sea-tooth",
+    "into": "pokemon:species/huntail"
   },
   {
     "from": "pokemon:species/clamperl",
     "method": "item",
     "item": "gen4-crossgen-evos:item/link-cord",
     "held_item": "pokemon:item/deep-sea-scale",
-    "into": "pokemon:species/gorebyss",
-    "replace": true
+    "into": "pokemon:species/gorebyss"
+  },
+  {
+    "from": "pokemon:species/clamperl",
+    "method": "trade",
+    "held_item": "pokemon:item/deep-sea-scale",
+    "into": "pokemon:species/gorebyss"
   },
   {
     "from": "pokemon:species/golbat",
