@@ -1,0 +1,116 @@
+[
+  {
+    "id": "gen4-crossgen-evos:species/ambipom",
+    "pokedex": {
+      "number": 424
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/mismagius",
+    "pokedex": {
+      "number": 429
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/honchkrow",
+    "pokedex": {
+      "number": 430
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/weavile",
+    "pokedex": {
+      "number": 461
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/magnezone",
+    "pokedex": {
+      "number": 462
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/lickilicky",
+    "pokedex": {
+      "number": 463
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/rhyperior",
+    "pokedex": {
+      "number": 464
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/tangrowth",
+    "pokedex": {
+      "number": 465
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/electivire",
+    "pokedex": {
+      "number": 466
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/magmortar",
+    "pokedex": {
+      "number": 467
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/togekiss",
+    "pokedex": {
+      "number": 468
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/yanmega",
+    "pokedex": {
+      "number": 469
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/leafeon",
+    "pokedex": {
+      "number": 470
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/glaceon",
+    "pokedex": {
+      "number": 471
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/gliscor",
+    "pokedex": {
+      "number": 472
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/mamoswine",
+    "pokedex": {
+      "number": 473
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/porygon-z",
+    "pokedex": {
+      "number": 474
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/gallade",
+    "pokedex": {
+      "number": 475
+    }
+  },
+  {
+    "id": "gen4-crossgen-evos:species/froslass",
+    "pokedex": {
+      "number": 478
+    }
+  }
+]

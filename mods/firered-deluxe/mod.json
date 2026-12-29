@@ -4,14 +4,14 @@
   "format_version": 3,
   "mod": {
     "id": "firered-deluxe",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "name": {
       "en": "FireRed Deluxe",
       "fr": "FireRed Deluxe"
     },
     "description": {
-      "en": "FireRed Deluxe campaign rebalance: TMs, shops, encounters, trainers, and ground items.",
-      "fr": "Reequilibrage de campagne FireRed Deluxe : CT, boutiques, rencontres, dresseurs et objets au sol."
+      "en": "FireRed Deluxe campaign rebalance: TMs, shops, encounters, trainers, and ground items. Needs Ember Reborn v32.",
+      "fr": "Reequilibrage de campagne FireRed Deluxe : CT, boutiques, rencontres, dresseurs et objets au sol. Demande Ember Reborn v32."
     },
     "authors": [
       "xpelch"
@@ -20,9 +20,13 @@
     "requires": [
       "gen4-mechanics",
       "gen4-crossgen-evos",
+      "gen4-species",
       "gen4-learnsets",
       "move-relearner",
-      "kanto-151"
+      "kanto-151",
+      "johto-100",
+      "hoenn-135",
+      "sinnoh-107"
     ]
   },
   "trainers": []

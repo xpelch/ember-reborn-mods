@@ -1,0 +1,272 @@
+[
+  {
+    "from": "gen4-species:species/turtwig",
+    "method": "level",
+    "level": 18,
+    "into": "gen4-species:species/grotle"
+  },
+  {
+    "from": "gen4-species:species/grotle",
+    "method": "level",
+    "level": 32,
+    "into": "gen4-species:species/torterra"
+  },
+  {
+    "from": "gen4-species:species/chimchar",
+    "method": "level",
+    "level": 14,
+    "into": "gen4-species:species/monferno"
+  },
+  {
+    "from": "gen4-species:species/monferno",
+    "method": "level",
+    "level": 36,
+    "into": "gen4-species:species/infernape"
+  },
+  {
+    "from": "gen4-species:species/piplup",
+    "method": "level",
+    "level": 16,
+    "into": "gen4-species:species/prinplup"
+  },
+  {
+    "from": "gen4-species:species/prinplup",
+    "method": "level",
+    "level": 36,
+    "into": "gen4-species:species/empoleon"
+  },
+  {
+    "from": "gen4-species:species/starly",
+    "method": "level",
+    "level": 14,
+    "into": "gen4-species:species/staravia"
+  },
+  {
+    "from": "gen4-species:species/staravia",
+    "method": "level",
+    "level": 34,
+    "into": "gen4-species:species/staraptor"
+  },
+  {
+    "from": "gen4-species:species/bidoof",
+    "method": "level",
+    "level": 15,
+    "into": "gen4-species:species/bibarel"
+  },
+  {
+    "from": "gen4-species:species/kricketot",
+    "method": "level",
+    "level": 10,
+    "into": "gen4-species:species/kricketune"
+  },
+  {
+    "from": "gen4-species:species/shinx",
+    "method": "level",
+    "level": 15,
+    "into": "gen4-species:species/luxio"
+  },
+  {
+    "from": "gen4-species:species/luxio",
+    "method": "level",
+    "level": 30,
+    "into": "gen4-species:species/luxray"
+  },
+  {
+    "from": "gen4-species:species/budew",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/roselia"
+  },
+  {
+    "from": "gen4-species:species/cranidos",
+    "method": "level",
+    "level": 30,
+    "into": "gen4-species:species/rampardos"
+  },
+  {
+    "from": "gen4-species:species/shieldon",
+    "method": "level",
+    "level": 30,
+    "into": "gen4-species:species/bastiodon"
+  },
+  {
+    "from": "gen4-species:species/burmy",
+    "method": "level",
+    "level": 20,
+    "gender": "female",
+    "into": "gen4-species:species/wormadam"
+  },
+  {
+    "from": "gen4-species:species/burmy",
+    "method": "level",
+    "level": 20,
+    "gender": "male",
+    "into": "gen4-species:species/mothim"
+  },
+  {
+    "from": "gen4-species:species/combee",
+    "method": "level",
+    "level": 21,
+    "gender": "female",
+    "into": "gen4-species:species/vespiquen"
+  },
+  {
+    "from": "gen4-species:species/buizel",
+    "method": "level",
+    "level": 26,
+    "into": "gen4-species:species/floatzel"
+  },
+  {
+    "from": "gen4-species:species/cherubi",
+    "method": "level",
+    "level": 25,
+    "into": "gen4-species:species/cherrim"
+  },
+  {
+    "from": "gen4-species:species/shellos",
+    "method": "level",
+    "level": 30,
+    "into": "gen4-species:species/gastrodon"
+  },
+  {
+    "from": "gen4-species:species/drifloon",
+    "method": "level",
+    "level": 28,
+    "into": "gen4-species:species/drifblim"
+  },
+  {
+    "from": "gen4-species:species/buneary",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "gen4-species:species/lopunny"
+  },
+  {
+    "from": "gen4-species:species/glameow",
+    "method": "level",
+    "level": 38,
+    "into": "gen4-species:species/purugly"
+  },
+  {
+    "from": "gen4-species:species/chingling",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/chimecho"
+  },
+  {
+    "from": "gen4-species:species/stunky",
+    "method": "level",
+    "level": 34,
+    "into": "gen4-species:species/skuntank"
+  },
+  {
+    "from": "gen4-species:species/bronzor",
+    "method": "level",
+    "level": 33,
+    "into": "gen4-species:species/bronzong"
+  },
+  {
+    "from": "gen4-species:species/gible",
+    "method": "level",
+    "level": 24,
+    "into": "gen4-species:species/gabite"
+  },
+  {
+    "from": "gen4-species:species/gabite",
+    "method": "level",
+    "level": 48,
+    "into": "gen4-species:species/garchomp"
+  },
+  {
+    "from": "gen4-species:species/munchlax",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/snorlax"
+  },
+  {
+    "from": "gen4-species:species/riolu",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "gen4-species:species/lucario"
+  },
+  {
+    "from": "gen4-species:species/hippopotas",
+    "method": "level",
+    "level": 34,
+    "into": "gen4-species:species/hippowdon"
+  },
+  {
+    "from": "gen4-species:species/skorupi",
+    "method": "level",
+    "level": 40,
+    "into": "gen4-species:species/drapion"
+  },
+  {
+    "from": "gen4-species:species/croagunk",
+    "method": "level",
+    "level": 37,
+    "into": "gen4-species:species/toxicroak"
+  },
+  {
+    "from": "gen4-species:species/finneon",
+    "method": "level",
+    "level": 31,
+    "into": "gen4-species:species/lumineon"
+  },
+  {
+    "from": "gen4-species:species/snover",
+    "method": "level",
+    "level": 40,
+    "into": "gen4-species:species/abomasnow"
+  },
+  {
+    "from": "pokemon:species/roselia",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/shiny-stone",
+    "into": "gen4-species:species/roserade"
+  },
+  {
+    "from": "pokemon:species/dusclops",
+    "method": "item",
+    "item": "gen4-crossgen-evos:item/dusk-stone",
+    "into": "gen4-species:species/dusknoir"
+  },
+  {
+    "from": "pokemon:species/nosepass",
+    "method": "item",
+    "item": "pokemon:item/thunder-stone",
+    "into": "gen4-species:species/probopass"
+  },
+  {
+    "from": "pokemon:species/nosepass",
+    "method": "level",
+    "level": 1,
+    "map": "pokemon:map/power-plant",
+    "into": "gen4-species:species/probopass"
+  },
+  {
+    "from": "gen4-species:species/bonsly",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/mimic",
+    "into": "pokemon:species/sudowoodo"
+  },
+  {
+    "from": "gen4-species:species/mime-jr",
+    "method": "level",
+    "level": 1,
+    "known_move": "pokemon:move/mimic",
+    "into": "pokemon:species/mr-mime"
+  },
+  {
+    "from": "gen4-species:species/happiny",
+    "method": "friendship",
+    "min_friendship": 220,
+    "into": "pokemon:species/chansey"
+  },
+  {
+    "from": "gen4-species:species/mantyke",
+    "method": "level",
+    "level": 25,
+    "into": "pokemon:species/mantine"
+  }
+]

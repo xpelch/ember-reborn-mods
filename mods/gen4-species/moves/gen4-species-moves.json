@@ -1,0 +1,93 @@
+[
+  {
+    "id": "gen4-species:move/chatter",
+    "like": "pokemon:move/confusion",
+    "name": {
+      "en": "CHATTER",
+      "fr": "BABIL"
+    },
+    "type": "pokemon:type/flying",
+    "damage_class": "special",
+    "pp": 20,
+    "power": 60,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 30,
+    "animation": "pokemon:move/hyper-voice",
+    "description": {
+      "en": "Attacks with a very\nloud chattering.\nMay confuse the\nfoe.",
+      "fr": "Attaque avec un\nbabil très bruyant.\nPeut rendre\nl'ennemi confus."
+    }
+  },
+  {
+    "id": "gen4-species:move/judgment",
+    "like": "pokemon:move/tackle",
+    "name": {
+      "en": "JUDGMENT",
+      "fr": "JUGEMENT"
+    },
+    "type": "pokemon:type/normal",
+    "damage_class": "special",
+    "pp": 10,
+    "power": 100,
+    "accuracy": 100,
+    "flags": [
+      "protectable",
+      "mirrorable",
+      "kings_rock_affected"
+    ],
+    "animation": "pokemon:move/hyper-beam",
+    "description": {
+      "en": "Releases countless\nshots of light at\nthe foe.",
+      "fr": "Libère une pluie de\ntraits de lumière\nsur l'ennemi."
+    }
+  },
+  {
+    "id": "gen4-species:move/seed-flare",
+    "like": "pokemon:move/psychic",
+    "name": {
+      "en": "SEED FLARE",
+      "fr": "FULMIGRAINE"
+    },
+    "type": "pokemon:type/grass",
+    "damage_class": "special",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 85,
+    "flags": [
+      "protectable",
+      "mirrorable"
+    ],
+    "chance": 40,
+    "animation": "pokemon:move/solar-beam",
+    "description": {
+      "en": "Bursts with a shock\nwave from within.\nMay lower SP. DEF.",
+      "fr": "Libère une onde de\nchoc intérieure.\nPeut baisser la\nDEF. SPE."
+    }
+  },
+  {
+    "id": "gen4-species:move/shadow-force",
+    "like": "pokemon:move/fly",
+    "name": {
+      "en": "SHADOW FORCE",
+      "fr": "REVENANT"
+    },
+    "type": "pokemon:type/ghost",
+    "damage_class": "physical",
+    "pp": 5,
+    "power": 120,
+    "accuracy": 100,
+    "flags": [
+      "contact",
+      "mirrorable"
+    ],
+    "animation": "pokemon:move/shadow-punch",
+    "description": {
+      "en": "Vanishes on the\nfirst turn, then\nstrikes the foe on\nthe second.",
+      "fr": "Disparaît au\npremier tour, puis\nfrappe l'ennemi au\nsecond."
+    }
+  }
+]

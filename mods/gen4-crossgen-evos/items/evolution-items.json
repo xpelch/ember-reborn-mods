@@ -28,8 +28,8 @@
       "fr": "PIERRE ECLAT"
     },
     "description": {
-      "en": "A sunlit gem. Use it on Togetic to evolve it.",
-      "fr": "Un éclat de soleil qui fait évoluer Togetic."
+      "en": "A sunlit gem. Evolves Togetic and others.",
+      "fr": "Un éclat de soleil. Fait évoluer Togetic et d'autres."
     },
     "pocket": "items",
     "price": 2100,
@@ -50,8 +50,8 @@
       "fr": "PIERRE NUIT"
     },
     "description": {
-      "en": "A deep violet gem for Murkrow or Misdreavus.",
-      "fr": "Sa lueur violette fait évoluer Cornèbre ou Feuforêve."
+      "en": "A deep violet gem. Evolves Murkrow and others.",
+      "fr": "Sa lueur violette fait évoluer Cornèbre et d'autres."
     },
     "pocket": "items",
     "price": 2100,

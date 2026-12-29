@@ -1,0 +1,82 @@
+[
+  {
+    "id": "regirock",
+    "sprite_sheet": "assets/regirock-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "regice",
+    "sprite_sheet": "assets/regice-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "registeel",
+    "sprite_sheet": "assets/registeel-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "latias",
+    "sprite_sheet": "assets/latias-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "latios",
+    "sprite_sheet": "assets/latios-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "kyogre",
+    "sprite_sheet": "assets/kyogre-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "groudon",
+    "sprite_sheet": "assets/groudon-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "rayquaza",
+    "sprite_sheet": "assets/rayquaza-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "jirachi",
+    "sprite_sheet": "assets/jirachi-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "deoxys",
+    "sprite_sheet": "assets/deoxys-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  }
+]

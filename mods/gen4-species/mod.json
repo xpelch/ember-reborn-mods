@@ -1,0 +1,27 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "gen4-species",
+    "version": "1.0.0",
+    "name": {
+      "en": "Gen 4 Species",
+      "fr": "Espèces de Sinnoh"
+    },
+    "description": {
+      "en": "The 88 other Sinnoh Pokémon, from Turtwig to Arceus. This mod makes them exist; Sinnoh 107 puts them in the wild. Needs Ember Reborn v32.",
+      "fr": "Les 88 autres Pokémon de Sinnoh, de Tortipouss à Arceus. Ce mod les fait exister ; Sinnoh 107 les place dans la nature. Demande Ember Reborn v32."
+    },
+    "authors": [
+      "xpelch",
+      "RHH (Rom Hacking Hideout) - sprites, cries, icons"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-mechanics",
+      "gen4-crossgen-evos"
+    ]
+  },
+  "trainers": []
+}

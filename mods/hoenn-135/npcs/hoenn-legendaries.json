@@ -1,0 +1,112 @@
+[
+  {
+    "id": "regirock",
+    "map": "pokemon:map/mt-ember-ruby-path-b5f",
+    "x": 7,
+    "y": 10,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/regirock",
+    "solid": true,
+    "visibility_flag": "met-regirock",
+    "script": "meet-regirock"
+  },
+  {
+    "id": "regice",
+    "map": "pokemon:map/four-island-icefall-cave-b1-f",
+    "x": 10,
+    "y": 9,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/regice",
+    "solid": true,
+    "visibility_flag": "met-regice",
+    "script": "meet-regice"
+  },
+  {
+    "id": "registeel",
+    "map": "pokemon:map/six-island-dotted-hole-sapphire-room",
+    "x": 7,
+    "y": 10,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/registeel",
+    "solid": true,
+    "visibility_flag": "met-registeel",
+    "script": "meet-registeel"
+  },
+  {
+    "id": "latias",
+    "map": "pokemon:map/five-island-meadow",
+    "x": 18,
+    "y": 33,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/latias",
+    "solid": true,
+    "visibility_flag": "met-latias",
+    "script": "meet-latias"
+  },
+  {
+    "id": "latios",
+    "map": "pokemon:map/six-island-outcast-island",
+    "x": 10,
+    "y": 23,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/latios",
+    "solid": true,
+    "visibility_flag": "met-latios",
+    "script": "meet-latios"
+  },
+  {
+    "id": "kyogre",
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "x": 24,
+    "y": 4,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/kyogre",
+    "solid": true,
+    "visibility_flag": "met-kyogre",
+    "script": "meet-kyogre"
+  },
+  {
+    "id": "groudon",
+    "map": "pokemon:map/seven-island-sevault-canyon",
+    "x": 12,
+    "y": 4,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/groudon",
+    "solid": true,
+    "visibility_flag": "met-groudon",
+    "script": "meet-groudon"
+  },
+  {
+    "id": "rayquaza",
+    "map": "pokemon:map/seven-island-trainer-tower",
+    "x": 56,
+    "y": 12,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/rayquaza",
+    "solid": true,
+    "visibility_flag": "met-rayquaza",
+    "script": "meet-rayquaza"
+  },
+  {
+    "id": "jirachi",
+    "map": "pokemon:map/mt-moon-b2f",
+    "x": 34,
+    "y": 20,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/jirachi",
+    "solid": true,
+    "visibility_flag": "met-jirachi",
+    "script": "meet-jirachi"
+  },
+  {
+    "id": "deoxys",
+    "map": "pokemon:map/pewter-city-museum-2f",
+    "x": 13,
+    "y": 4,
+    "facing": "south",
+    "appearance": "hoenn-135:appearance/deoxys",
+    "solid": true,
+    "visibility_flag": "met-deoxys",
+    "script": "meet-deoxys"
+  }
+]

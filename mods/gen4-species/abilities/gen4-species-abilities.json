@@ -1,0 +1,47 @@
+[
+  {
+    "id": "gen4-species:ability/aftermath",
+    "name": { "en": "AFTERMATH", "fr": "BOOM FINAL" },
+    "hooks": [
+      {
+        "point": "on-hit-ability",
+        "conditions": [
+          { "word": "move-flag-in", "flags": ["contact"] },
+          { "word": "hp-at-most", "of": "holder", "numerator": 1, "denominator": 255 }
+        ],
+        "effects": [{ "word": "damage-fraction", "of": "other", "numerator": 1, "denominator": 4 }]
+      }
+    ],
+    "description": { "en": "Hurts the foe that makes it faint.", "fr": "Blesse qui le met K.O. au contact." }
+  },
+  {
+    "id": "gen4-species:ability/anticipation",
+    "name": { "en": "ANTICIPATION", "fr": "ANTICIPATION" },
+    "hooks": [
+      {
+        "point": "on-entry",
+        "conditions": [{ "word": "foe-has-move", "match": "dangerous" }],
+        "effects": [{ "word": "show-message", "text": "battle/anticipation" }]
+      }
+    ],
+    "description": { "en": "Senses a foe's dangerous moves.", "fr": "Ressent les attaques dangereuses." }
+  },
+  {
+    "id": "gen4-species:ability/bad-dreams",
+    "like": "pokemon:ability/cacophony",
+    "name": { "en": "BAD DREAMS", "fr": "MAUVAIS REVE" },
+    "description": { "en": "No effect in battle.", "fr": "Sans effet en combat." }
+  },
+  {
+    "id": "gen4-species:ability/honey-gather",
+    "like": "pokemon:ability/cacophony",
+    "name": { "en": "HONEY GATHER", "fr": "CHERCHE MIEL" },
+    "description": { "en": "No effect in battle.", "fr": "Sans effet en combat." }
+  },
+  {
+    "id": "gen4-species:ability/multitype",
+    "like": "pokemon:ability/cacophony",
+    "name": { "en": "MULTITYPE", "fr": "MULTITYPE" },
+    "description": { "en": "No effect in battle.", "fr": "Sans effet en combat." }
+  }
+]

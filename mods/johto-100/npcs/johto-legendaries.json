@@ -1,0 +1,68 @@
+[
+  {
+    "id": "raikou",
+    "map": "pokemon:map/power-plant",
+    "x": 25,
+    "y": 10,
+    "facing": "south",
+    "appearance": "johto-100:appearance/raikou",
+    "solid": true,
+    "visibility_flag": "met-raikou",
+    "script": "meet-raikou"
+  },
+  {
+    "id": "entei",
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "x": 31,
+    "y": 5,
+    "facing": "south",
+    "appearance": "johto-100:appearance/entei",
+    "solid": true,
+    "visibility_flag": "met-entei",
+    "script": "meet-entei"
+  },
+  {
+    "id": "suicune",
+    "map": "pokemon:map/route-25",
+    "x": 60,
+    "y": 9,
+    "facing": "south",
+    "appearance": "johto-100:appearance/suicune",
+    "solid": true,
+    "visibility_flag": "met-suicune",
+    "script": "meet-suicune"
+  },
+  {
+    "id": "lugia",
+    "map": "pokemon:map/four-island-icefall-cave-back",
+    "x": 14,
+    "y": 15,
+    "facing": "south",
+    "appearance": "johto-100:appearance/lugia",
+    "solid": true,
+    "visibility_flag": "met-lugia",
+    "script": "meet-lugia"
+  },
+  {
+    "id": "ho-oh",
+    "map": "pokemon:map/route-22",
+    "x": 41,
+    "y": 2,
+    "facing": "south",
+    "appearance": "johto-100:appearance/ho-oh",
+    "solid": true,
+    "visibility_flag": "met-ho-oh",
+    "script": "meet-ho-oh"
+  },
+  {
+    "id": "celebi",
+    "map": "pokemon:map/three-island-berry-forest",
+    "x": 4,
+    "y": 20,
+    "facing": "south",
+    "appearance": "johto-100:appearance/celebi",
+    "solid": true,
+    "visibility_flag": "met-celebi",
+    "script": "meet-celebi"
+  }
+]

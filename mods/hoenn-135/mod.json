@@ -1,0 +1,40 @@
+{
+  "$schema": "../../sdk/gen3-content-mod.v1.schema.json",
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "hoenn-135",
+    "version": "1.0.0",
+    "name": {
+      "en": "Hoenn 135",
+      "fr": "Les 135 de Hoenn"
+    },
+    "description": {
+      "en": "The Hoenn Pokémon across Kanto and the Sevii Islands: all 135 in one save with FireRed Deluxe. Needs Ember Reborn v32.",
+      "fr": "Les Pokémon de Hoenn, à Kanto et dans les îles Sevii : les 135 dans une seule partie avec FireRed Deluxe. Demande Ember Reborn v32."
+    },
+    "authors": [
+      "xpelch"
+    ],
+    "game": "pokemon:game/firered",
+    "requires": [
+      "gen4-crossgen-evos"
+    ]
+  },
+  "flags": [
+    "met-regirock",
+    "met-regice",
+    "met-registeel",
+    "met-latias",
+    "met-latios",
+    "met-kyogre",
+    "met-groudon",
+    "met-rayquaza",
+    "met-jirachi",
+    "met-deoxys"
+  ],
+  "gameplay_rules": {
+    "show_national_pokedex": true
+  },
+  "trainers": []
+}

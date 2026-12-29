@@ -1,0 +1,34 @@
+[
+  {
+    "from": "pokemon:species/wurmple",
+    "method": "level",
+    "level": 7,
+    "gender": "male",
+    "into": "pokemon:species/silcoon"
+  },
+  {
+    "from": "pokemon:species/wurmple",
+    "method": "level",
+    "level": 7,
+    "gender": "female",
+    "into": "pokemon:species/cascoon"
+  },
+  {
+    "from": "pokemon:species/nincada",
+    "method": "level",
+    "level": 20,
+    "into": "pokemon:species/ninjask"
+  },
+  {
+    "from": "pokemon:species/nincada",
+    "method": "level",
+    "level": 20,
+    "location": "pokemon:location/pokemon-tower",
+    "into": "pokemon:species/shedinja"
+  },
+  {
+    "from": "pokemon:species/feebas",
+    "method": "friendship",
+    "into": "pokemon:species/milotic"
+  }
+]

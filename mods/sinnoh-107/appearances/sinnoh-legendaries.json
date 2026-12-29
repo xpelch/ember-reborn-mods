@@ -1,0 +1,114 @@
+[
+  {
+    "id": "uxie",
+    "sprite_sheet": "assets/uxie-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "mesprit",
+    "sprite_sheet": "assets/mesprit-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "azelf",
+    "sprite_sheet": "assets/azelf-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "dialga",
+    "sprite_sheet": "assets/dialga-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "palkia",
+    "sprite_sheet": "assets/palkia-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "heatran",
+    "sprite_sheet": "assets/heatran-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "regigigas",
+    "sprite_sheet": "assets/regigigas-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "giratina",
+    "sprite_sheet": "assets/giratina-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "cresselia",
+    "sprite_sheet": "assets/cresselia-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "phione",
+    "sprite_sheet": "assets/phione-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "manaphy",
+    "sprite_sheet": "assets/manaphy-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "darkrai",
+    "sprite_sheet": "assets/darkrai-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "shaymin",
+    "sprite_sheet": "assets/shaymin-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "arceus",
+    "sprite_sheet": "assets/arceus-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  }
+]

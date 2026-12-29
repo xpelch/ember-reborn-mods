@@ -1,0 +1,374 @@
+[
+  {
+    "id": "meet-raikou",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Sparks jump from its fur\nto the old machines.",
+          "fr": "Des étincelles sautent de son\npelage aux vieilles machines."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "RAIKOU does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "RAIKOU ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight RAIKOU?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter RAIKOU ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/raikou",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-entei",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The burnt floor is warm\nunder its paws.",
+          "fr": "Le sol brûlé est chaud\nsous ses pattes."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "ENTEI ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight ENTEI?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter ENTEI ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/entei",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-suicune",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It looks out to sea.\nThe wind has stopped.",
+          "fr": "Il regarde le large.\nLe vent est tombé."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SUICUNE does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "SUICUNE ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight SUICUNE?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter SUICUNE ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/suicune",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-lugia",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Behind the waterfall, the water\nholds its breath.",
+          "fr": "Derrière la cascade, l'eau\nretient son souffle."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "LUGIA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "LUGIA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight LUGIA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter LUGIA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/lugia",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-ho-oh",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "A rainbow feather falls\nat your feet.",
+          "fr": "Une plume arc-en-ciel tombe\nà vos pieds."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HO-OH does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "HO-OH ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight HO-OH?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter HO-OH ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/ho-oh",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-celebi",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The flowers around it bloom,\nclose, and bloom again.",
+          "fr": "Autour de lui, les fleurs\ns'ouvrent et se referment."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "CELEBI does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "CELEBI ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight CELEBI?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter CELEBI ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/celebi",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  }
+]

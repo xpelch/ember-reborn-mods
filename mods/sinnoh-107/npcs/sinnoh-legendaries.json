@@ -1,0 +1,156 @@
+[
+  {
+    "id": "uxie",
+    "map": "pokemon:map/six-island-ruin-valley",
+    "x": 24,
+    "y": 29,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/uxie",
+    "solid": true,
+    "visibility_flag": "met-uxie",
+    "script": "meet-uxie"
+  },
+  {
+    "id": "mesprit",
+    "map": "pokemon:map/five-island-memorial-pillar",
+    "x": 11,
+    "y": 44,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/mesprit",
+    "solid": true,
+    "visibility_flag": "met-mesprit",
+    "script": "meet-mesprit"
+  },
+  {
+    "id": "azelf",
+    "map": "pokemon:map/victory-road-3f",
+    "x": 23,
+    "y": 11,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/azelf",
+    "solid": true,
+    "visibility_flag": "met-azelf",
+    "script": "meet-azelf"
+  },
+  {
+    "id": "dialga",
+    "map": "pokemon:map/cerulean-cave-1f",
+    "x": 24,
+    "y": 19,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/dialga",
+    "solid": true,
+    "visibility_flag": "met-dialga",
+    "script": "meet-dialga"
+  },
+  {
+    "id": "palkia",
+    "map": "pokemon:map/six-island-altering-cave",
+    "x": 27,
+    "y": 11,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/palkia",
+    "solid": true,
+    "visibility_flag": "met-palkia",
+    "script": "meet-palkia"
+  },
+  {
+    "id": "heatran",
+    "map": "pokemon:map/mt-ember-ruby-path-b4f",
+    "x": 12,
+    "y": 11,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/heatran",
+    "solid": true,
+    "visibility_flag": "met-heatran",
+    "script": "meet-heatran"
+  },
+  {
+    "id": "regigigas",
+    "map": "pokemon:map/four-island-icefall-cave-1-f",
+    "x": 7,
+    "y": 16,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/regigigas",
+    "solid": true,
+    "visibility_flag": "met-regigigas",
+    "script": "meet-regigigas"
+  },
+  {
+    "id": "giratina",
+    "map": "pokemon:map/five-island-lost-cave-room14",
+    "x": 5,
+    "y": 3,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/giratina",
+    "solid": true,
+    "visibility_flag": "met-giratina",
+    "script": "meet-giratina"
+  },
+  {
+    "id": "cresselia",
+    "map": "pokemon:map/two-island-cape-brink",
+    "x": 8,
+    "y": 14,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/cresselia",
+    "solid": true,
+    "visibility_flag": "met-cresselia",
+    "script": "meet-cresselia"
+  },
+  {
+    "id": "phione",
+    "map": "pokemon:map/one-island-treasure-beach",
+    "x": 6,
+    "y": 21,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/phione",
+    "solid": true,
+    "visibility_flag": "met-phione",
+    "script": "meet-phione"
+  },
+  {
+    "id": "manaphy",
+    "map": "pokemon:map/five-island-water-labyrinth",
+    "x": 13,
+    "y": 9,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/manaphy",
+    "solid": true,
+    "visibility_flag": "met-manaphy",
+    "script": "meet-manaphy"
+  },
+  {
+    "id": "darkrai",
+    "map": "pokemon:map/pokemon-tower-7f",
+    "x": 13,
+    "y": 5,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/darkrai",
+    "solid": true,
+    "visibility_flag": "met-darkrai",
+    "script": "meet-darkrai"
+  },
+  {
+    "id": "shaymin",
+    "map": "pokemon:map/route-4",
+    "x": 58,
+    "y": 5,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/shaymin",
+    "solid": true,
+    "visibility_flag": "met-shaymin",
+    "script": "meet-shaymin"
+  },
+  {
+    "id": "arceus",
+    "map": "pokemon:map/seven-island-tanoby-ruins",
+    "x": 119,
+    "y": 11,
+    "facing": "south",
+    "appearance": "sinnoh-107:appearance/arceus",
+    "solid": true,
+    "visibility_flag": "met-arceus",
+    "script": "meet-arceus"
+  }
+]

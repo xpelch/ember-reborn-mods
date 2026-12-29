@@ -1,0 +1,794 @@
+[
+  {
+    "map": "pokemon:map/cerulean-cave-2f",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/bronzong",
+    "min_level": 52,
+    "max_level": 52
+  },
+  {
+    "map": "pokemon:map/cerulean-cave-2f",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/garchomp",
+    "min_level": 58,
+    "max_level": 58
+  },
+  {
+    "map": "pokemon:map/cinnabar-island",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/digletts-cave-b1f",
+    "table": "land",
+    "slot": 11,
+    "species": "gen4-species:species/shieldon",
+    "min_level": 18,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/five-island-memorial-pillar",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/five-island-memorial-pillar",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/combee",
+    "min_level": 8,
+    "max_level": 8
+  },
+  {
+    "map": "pokemon:map/five-island-memorial-pillar",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/budew",
+    "min_level": 14,
+    "max_level": 14
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-1-f",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/snover",
+    "min_level": 27,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-b1-f",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/snover",
+    "min_level": 27,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-back",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/abomasnow",
+    "min_level": 47,
+    "max_level": 47
+  },
+  {
+    "map": "pokemon:map/four-island-icefall-cave-entrance",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/abomasnow",
+    "min_level": 47,
+    "max_level": 47
+  },
+  {
+    "map": "pokemon:map/mt-ember-exterior",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/riolu",
+    "min_level": 40,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/mt-ember-summit-path-1f",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/bronzong",
+    "min_level": 33,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/mt-ember-summit-path-3f",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/bronzong",
+    "min_level": 33,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/mt-moon-b1f",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/bronzor",
+    "min_level": 6,
+    "max_level": 6
+  },
+  {
+    "map": "pokemon:map/one-island",
+    "table": "fishing",
+    "slot": 5,
+    "species": "gen4-species:species/finneon",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/one-island-kindle-road",
+    "table": "fishing",
+    "slot": 6,
+    "species": "gen4-species:species/finneon",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/one-island-kindle-road",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/floatzel",
+    "min_level": 31,
+    "max_level": 31
+  },
+  {
+    "map": "pokemon:map/one-island-kindle-road",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/finneon",
+    "min_level": 20,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/one-island-treasure-beach",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/gastrodon",
+    "min_level": 35,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/pallet-town",
+    "table": "fishing",
+    "slot": 5,
+    "species": "gen4-species:species/finneon",
+    "min_level": 15,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/pallet-town",
+    "table": "water",
+    "slot": 2,
+    "species": "gen4-species:species/finneon",
+    "min_level": 20,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-2f",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/stunky",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/pokemon-mansion-b1f",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/stunky",
+    "min_level": 30,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-3f",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/chingling",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-3f",
+    "table": "land",
+    "slot": 10,
+    "species": "gen4-species:species/chingling",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-4f",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 14,
+    "max_level": 14
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-5f",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/spiritomb",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-6f",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-7f",
+    "table": "land",
+    "slot": 6,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-7f",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 23,
+    "max_level": 23
+  },
+  {
+    "map": "pokemon:map/pokemon-tower-7f",
+    "table": "land",
+    "slot": 10,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 18,
+    "max_level": 18
+  },
+  {
+    "map": "pokemon:map/power-plant",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/rotom",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-1f",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/bonsly",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/gible",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "table": "land",
+    "slot": 11,
+    "species": "gen4-species:species/cranidos",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-1",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/starly",
+    "min_level": 3,
+    "max_level": 3
+  },
+  {
+    "map": "pokemon:map/route-1",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/bidoof",
+    "min_level": 3,
+    "max_level": 3
+  },
+  {
+    "map": "pokemon:map/route-10",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/buizel",
+    "min_level": 10,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/pachirisu",
+    "min_level": 13,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/drifloon",
+    "min_level": 11,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/mime-jr",
+    "min_level": 17,
+    "max_level": 17
+  },
+  {
+    "map": "pokemon:map/route-11",
+    "table": "land",
+    "slot": 11,
+    "species": "gen4-species:species/piplup",
+    "min_level": 10,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/buizel",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/chatot",
+    "min_level": 23,
+    "max_level": 23
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/finneon",
+    "min_level": 10,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-12",
+    "table": "water",
+    "slot": 2,
+    "species": "gen4-species:species/mantyke",
+    "min_level": 20,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/shellos",
+    "min_level": 27,
+    "max_level": 27
+  },
+  {
+    "map": "pokemon:map/route-13",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/shellos",
+    "min_level": 10,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-16",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/munchlax",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/route-18",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/luxio",
+    "min_level": 26,
+    "max_level": 26
+  },
+  {
+    "map": "pokemon:map/route-2",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/burmy",
+    "min_level": 4,
+    "max_level": 4
+  },
+  {
+    "map": "pokemon:map/route-2",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/starly",
+    "min_level": 2,
+    "max_level": 2
+  },
+  {
+    "map": "pokemon:map/route-20",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/mantyke",
+    "min_level": 10,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-21-south",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-21-south",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/cherubi",
+    "min_level": 21,
+    "max_level": 21
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/shinx",
+    "min_level": 4,
+    "max_level": 4
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/bidoof",
+    "min_level": 2,
+    "max_level": 2
+  },
+  {
+    "map": "pokemon:map/route-22",
+    "table": "land",
+    "slot": 6,
+    "species": "gen4-species:species/riolu",
+    "min_level": 3,
+    "max_level": 3
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 1,
+    "species": "gen4-species:species/hippopotas",
+    "min_level": 30,
+    "max_level": 33
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/skorupi",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/route-23",
+    "table": "water",
+    "slot": 2,
+    "species": "gen4-species:species/buizel",
+    "min_level": 25,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-24",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/buizel",
+    "min_level": 10,
+    "max_level": 20
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 6,
+    "species": "gen4-species:species/budew",
+    "min_level": 11,
+    "max_level": 11
+  },
+  {
+    "map": "pokemon:map/route-25",
+    "table": "land",
+    "slot": 11,
+    "species": "gen4-species:species/turtwig",
+    "min_level": 13,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/route-3",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/happiny",
+    "min_level": 5,
+    "max_level": 5
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "land",
+    "slot": 11,
+    "species": "gen4-species:species/chimchar",
+    "min_level": 12,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-4",
+    "table": "water",
+    "slot": 2,
+    "species": "gen4-species:species/buizel",
+    "min_level": 20,
+    "max_level": 30
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/buneary",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-5",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/mime-jr",
+    "min_level": 14,
+    "max_level": 14
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/glameow",
+    "min_level": 12,
+    "max_level": 12
+  },
+  {
+    "map": "pokemon:map/route-6",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/combee",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/route-7",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/cherubi",
+    "min_level": 18,
+    "max_level": 18
+  },
+  {
+    "map": "pokemon:map/route-9",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/stunky",
+    "min_level": 13,
+    "max_level": 13
+  },
+  {
+    "map": "pokemon:map/safari-zone-center",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/carnivine",
+    "min_level": 24,
+    "max_level": 24
+  },
+  {
+    "map": "pokemon:map/safari-zone-east",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/skorupi",
+    "min_level": 23,
+    "max_level": 23
+  },
+  {
+    "map": "pokemon:map/safari-zone-north",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/croagunk",
+    "min_level": 25,
+    "max_level": 25
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b1f",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/snover",
+    "min_level": 22,
+    "max_level": 22
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b2f",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/snover",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b3f",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/snover",
+    "min_level": 32,
+    "max_level": 32
+  },
+  {
+    "map": "pokemon:map/seafoam-islands-b4f",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/snover",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/seven-island-sevault-canyon",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/hippowdon",
+    "min_level": 50,
+    "max_level": 50
+  },
+  {
+    "map": "pokemon:map/seven-island-sevault-canyon-entrance",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/hippowdon",
+    "min_level": 48,
+    "max_level": 48
+  },
+  {
+    "map": "pokemon:map/seven-island-tanoby-ruins",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/six-island-altering-cave",
+    "table": "land",
+    "slot": 6,
+    "species": "gen4-species:species/gible",
+    "min_level": 16,
+    "max_level": 16
+  },
+  {
+    "map": "pokemon:map/six-island-green-path",
+    "table": "fishing",
+    "slot": 3,
+    "species": "gen4-species:species/finneon",
+    "min_level": 5,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/six-island-green-path",
+    "table": "water",
+    "slot": 1,
+    "species": "gen4-species:species/shellos",
+    "min_level": 20,
+    "max_level": 35
+  },
+  {
+    "map": "pokemon:map/six-island-pattern-bush",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/burmy",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/six-island-water-path",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/buizel",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/six-island-water-path",
+    "table": "land",
+    "slot": 5,
+    "species": "gen4-species:species/purugly",
+    "min_level": 41,
+    "max_level": 41
+  },
+  {
+    "map": "pokemon:map/three-island-berry-forest",
+    "table": "land",
+    "slot": 4,
+    "species": "gen4-species:species/cherrim",
+    "min_level": 34,
+    "max_level": 34
+  },
+  {
+    "map": "pokemon:map/three-island-port",
+    "table": "land",
+    "slot": 0,
+    "species": "gen4-species:species/shellos",
+    "min_level": 15,
+    "max_level": 15
+  },
+  {
+    "map": "pokemon:map/three-island-port",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/croagunk",
+    "min_level": 10,
+    "max_level": 10
+  },
+  {
+    "map": "pokemon:map/two-island-cape-brink",
+    "table": "land",
+    "slot": 3,
+    "species": "gen4-species:species/gastrodon",
+    "min_level": 36,
+    "max_level": 36
+  },
+  {
+    "map": "pokemon:map/victory-road-1f",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/bronzong",
+    "min_level": 40,
+    "max_level": 40
+  },
+  {
+    "map": "pokemon:map/victory-road-2f",
+    "table": "land",
+    "slot": 9,
+    "species": "gen4-species:species/lucario",
+    "min_level": 46,
+    "max_level": 46
+  },
+  {
+    "map": "pokemon:map/victory-road-3f",
+    "table": "land",
+    "slot": 7,
+    "species": "gen4-species:species/gible",
+    "min_level": 38,
+    "max_level": 42
+  },
+  {
+    "map": "pokemon:map/viridian-forest",
+    "table": "land",
+    "slot": 2,
+    "species": "gen4-species:species/kricketot",
+    "min_level": 5,
+    "max_level": 5
+  }
+]

@@ -1,0 +1,870 @@
+[
+  {
+    "id": "meet-uxie",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Its eyes are closed. It knows\nwhat the door says.",
+          "fr": "Les yeux clos, il sait\nce que dit la porte."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "UXIE does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "CREHELF ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight UXIE?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter CREHELF ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/uxie",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-mesprit",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It has been keeping the grave\ncompany.",
+          "fr": "Il tient compagnie\nà la tombe."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "MESPRIT does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "CREFOLLET ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight MESPRIT?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter CREFOLLET ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/mesprit",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-azelf",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It looks at you like someone\nwho never gave up.",
+          "fr": "Il vous regarde comme on\nregarde qui n'a pas lâché."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "AZELF does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "CREFADET ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight AZELF?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter CREFADET ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/azelf",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-dialga",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Your watch has stopped.",
+          "fr": "Votre montre s'est arrêtée."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "DIALGA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "DIALGA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight DIALGA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter DIALGA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/dialga",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-palkia",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The cave is larger here\nthan the hill above it.",
+          "fr": "Ici, la grotte est plus vaste\nque la colline."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "PALKIA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "PALKIA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight PALKIA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter PALKIA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/palkia",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-heatran",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The stone is melting\nunder its feet.",
+          "fr": "La pierre fond\nsous ses pieds."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HEATRAN does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "HEATRAN ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight HEATRAN?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter HEATRAN ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/heatran",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-regigigas",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Moss has grown on it.\nIts hands are moving.",
+          "fr": "La mousse l'a recouvert.\nSes mains bougent."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "REGIGIGAS does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "REGIGIGAS ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight REGIGIGAS?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter REGIGIGAS ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/regigigas",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-giratina",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Its shadow points\nthe wrong way.",
+          "fr": "Son ombre va\ndans le mauvais sens."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIRATINA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "GIRATINA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight GIRATINA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter GIRATINA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/giratina",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-cresselia",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It shines like a thin moon\nin full daylight.",
+          "fr": "Elle brille comme une lune fine\nen plein jour."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "CRESSELIA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "CRESSELIA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight CRESSELIA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter CRESSELIA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/cresselia",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-phione",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The tide left it here.\nIt wants to play.",
+          "fr": "La marée l'a laissé là.\nIl veut jouer."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "PHIONE does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "PHIONE ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight PHIONE?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter PHIONE ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/phione",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-manaphy",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It has crossed the whole sea\nto come back here.",
+          "fr": "Il a traversé toute la mer\npour revenir ici."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "MANAPHY does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "MANAPHY ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight MANAPHY?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter MANAPHY ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/manaphy",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-darkrai",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "You remember this\nfrom a bad dream.",
+          "fr": "Vous avez déjà vu ça\ndans un mauvais rêve."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "DARKRAI does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "DARKRAI ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight DARKRAI?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter DARKRAI ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/darkrai",
+        "level": 60
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-shaymin",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "One of the flowers sneezes.",
+          "fr": "Une des fleurs éternue."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SHAYMIN does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "SHAYMIN ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight SHAYMIN?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter SHAYMIN ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/shaymin",
+        "level": 60
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-arceus",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The writing on the ruins\ndescribes it.",
+          "fr": "Les inscriptions des ruines\nparlent de lui."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ARCEUS does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "ARCEUS ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight ARCEUS?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter ARCEUS ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "gen4-species:species/arceus",
+        "level": 80
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  }
+]

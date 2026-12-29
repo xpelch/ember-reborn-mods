@@ -1,0 +1,50 @@
+[
+  {
+    "id": "raikou",
+    "sprite_sheet": "assets/raikou-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "entei",
+    "sprite_sheet": "assets/entei-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "suicune",
+    "sprite_sheet": "assets/suicune-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "lugia",
+    "sprite_sheet": "assets/lugia-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "ho-oh",
+    "sprite_sheet": "assets/ho-oh-overworld.png",
+    "width": 64,
+    "height": 64,
+    "inanimate": true,
+    "text_color": "pokemon"
+  },
+  {
+    "id": "celebi",
+    "sprite_sheet": "assets/celebi-overworld.png",
+    "width": 32,
+    "height": 32,
+    "inanimate": true,
+    "text_color": "pokemon"
+  }
+]

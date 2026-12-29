@@ -1,0 +1,622 @@
+[
+  {
+    "id": "meet-regirock",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The rock has seven eyes.\nThey light up one by one.",
+          "fr": "La roche a sept yeux.\nIls s'allument un à un."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "REGIROCK does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "REGIROCK ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight REGIROCK?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter REGIROCK ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/regirock",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-regice",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Your breath turns to snow\nin front of it.",
+          "fr": "Votre souffle devient neige\ndevant lui."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "REGICE does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "REGICE ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight REGICE?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter REGICE ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/regice",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-registeel",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It rings like a bell\nwhen you touch it.",
+          "fr": "Il sonne comme une cloche\nquand on le touche."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "REGISTEEL does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "REGISTEEL ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight REGISTEEL?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter REGISTEEL ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/registeel",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-latias",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "For a second, you saw\nonly the grass behind it.",
+          "fr": "Une seconde, vous n'avez vu\nque l'herbe derrière elle."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "LATIAS does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "LATIAS ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight LATIAS?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter LATIAS ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/latias",
+        "level": 55
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-latios",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "You suddenly see yourself,\nfrom where it stands.",
+          "fr": "Vous vous voyez soudain,\nde là où il se tient."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "LATIOS does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "LATIOS ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight LATIOS?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter LATIOS ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/latios",
+        "level": 55
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-kyogre",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rain falls inside the cave.",
+          "fr": "Il pleut à l'intérieur\nde la grotte."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KYOGRE does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "KYOGRE ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight KYOGRE?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter KYOGRE ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/kyogre",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-groudon",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The ground is cracked and dry\nall around it.",
+          "fr": "Autour de lui, la terre\nest sèche et fendue."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GROUDON does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "GROUDON ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight GROUDON?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter GROUDON ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/groudon",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-rayquaza",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It came down from the sky\nto look at the tower.",
+          "fr": "Il est descendu du ciel\npour regarder la tour."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "RAYQUAZA does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "RAYQUAZA ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight RAYQUAZA?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter RAYQUAZA ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/rayquaza",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-jirachi",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "It sleeps in the crater.\nOne eye opens.",
+          "fr": "Il dort dans le cratère.\nUn oeil s'ouvre."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "JIRACHI does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "JIRACHI ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight JIRACHI?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter JIRACHI ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/jirachi",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  },
+  {
+    "id": "meet-deoxys",
+    "commands": [
+      { "op": "lock" },
+      {
+        "op": "message",
+        "text": {
+          "en": "The meteorite is warm.\nSomething came out of it.",
+          "fr": "La météorite est tiède.\nQuelque chose en est sorti."
+        }
+      },
+      {
+        "op": "if_flag",
+        "flag": "pokemon:flag/champion",
+        "is_set": true,
+        "goto": "ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "DEOXYS does not move.\nIt is waiting for a CHAMPION.",
+          "fr": "DEOXYS ne bouge pas.\nSeul un MAITRE peut l'affronter."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ready"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "You will only get one chance.\nFight DEOXYS?",
+          "fr": "Vous n'aurez qu'une chance.\nAffronter DEOXYS ?"
+        },
+        "yes": "fight",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/deoxys",
+        "level": 70
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      { "op": "release" },
+      { "op": "end" }
+    ]
+  }
+]

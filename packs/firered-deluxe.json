@@ -2,14 +2,18 @@
   "schema_version": 1,
   "id": "firered-deluxe",
   "name": "FireRed Deluxe",
-  "description": "Explicit load-order stack combining Gen 4 mechanics, Gen 4 cross-gen evolutions, Gen 4 learnsets, Move Relearner, Kanto 151, and FireRed Deluxe campaign balance.",
+  "description": "Explicit load-order stack combining Gen 4 mechanics, Gen 4 cross-gen evolutions, Gen 4 species, Gen 4 learnsets, Move Relearner, Kanto 151, Johto 100, Hoenn 135, Sinnoh 107, and FireRed Deluxe campaign balance.",
   "game": "pokemon:game/firered",
   "mods": [
     "gen4-mechanics",
     "gen4-crossgen-evos",
+    "gen4-species",
     "gen4-learnsets",
     "move-relearner",
     "kanto-151",
+    "johto-100",
+    "hoenn-135",
+    "sinnoh-107",
     "firered-deluxe"
   ]
 }

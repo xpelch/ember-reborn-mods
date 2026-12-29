@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pokemon:script/celadon-city-department-store-4f-clerk-3",
+    "items": [
+      "pokemon:item/poke-doll",
+      "pokemon:item/retro-mail",
+      "pokemon:item/fire-stone",
+      "pokemon:item/thunder-stone",
+      "pokemon:item/water-stone",
+      "pokemon:item/leaf-stone",
+      "pokemon:item/sun-stone",
+      {
+        "item": "pokemon:item/moon-stone",
+        "price": 2100
+      },
+      "gen4-crossgen-evos:item/shiny-stone",
+      "gen4-crossgen-evos:item/dusk-stone",
+      "gen4-crossgen-evos:item/dawn-stone",
+      "gen4-crossgen-evos:item/ice-stone",
+      "gen4-crossgen-evos:item/link-cord",
+      "gen4-crossgen-evos:item/electirizer",
+      "gen4-crossgen-evos:item/magmarizer",
+      "gen4-crossgen-evos:item/protector",
+      "gen4-crossgen-evos:item/dubious-disc",
+      "gen4-crossgen-evos:item/razor-claw",
+      "gen4-crossgen-evos:item/razor-fang",
+      "pokemon:item/kings-rock",
+      "pokemon:item/deep-sea-tooth",
+      "pokemon:item/deep-sea-scale",
+      "pokemon:item/metal-coat",
+      "pokemon:item/dragon-scale",
+      "pokemon:item/up-grade"
+    ]
+  }
+]
