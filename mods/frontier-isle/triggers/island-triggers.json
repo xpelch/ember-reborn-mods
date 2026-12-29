@@ -1,0 +1,341 @@
+[
+  {
+    "id": "village-load",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_load",
+    "script": "village-on-load"
+  },
+  {
+    "id": "sign-sawmill",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 4,
+    "y": 8,
+    "facing": "any",
+    "script": "site-sawmill"
+  },
+  {
+    "id": "sign-spring",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 14,
+    "y": 7,
+    "facing": "any",
+    "script": "site-spring"
+  },
+  {
+    "id": "sign-farm",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 30,
+    "y": 8,
+    "facing": "any",
+    "script": "site-farm"
+  },
+  {
+    "id": "sign-workshop",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 4,
+    "y": 17,
+    "facing": "any",
+    "script": "site-workshop"
+  },
+  {
+    "id": "sign-mine",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 30,
+    "y": 16,
+    "facing": "any",
+    "script": "site-mine"
+  },
+  {
+    "id": "sign-woods",
+    "map": "frontier-isle:map/timber-woods",
+    "kind": "sign",
+    "x": 15,
+    "y": 13,
+    "facing": "any",
+    "script": "sign-woods"
+  },
+  {
+    "id": "sign-meadow",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "kind": "sign",
+    "x": 9,
+    "y": 16,
+    "facing": "any",
+    "script": "sign-meadow"
+  },
+  {
+    "id": "sign-quarry",
+    "map": "frontier-isle:map/iron-quarry",
+    "kind": "sign",
+    "x": 10,
+    "y": 15,
+    "facing": "any",
+    "script": "sign-quarry"
+  },
+  {
+    "id": "sign-cape",
+    "map": "frontier-isle:map/windy-cape",
+    "kind": "sign",
+    "x": 17,
+    "y": 6,
+    "facing": "any",
+    "script": "sign-cape"
+  },
+  {
+    "id": "sign-cape-head",
+    "map": "frontier-isle:map/windy-cape-head",
+    "kind": "sign",
+    "x": 5,
+    "y": 8,
+    "facing": "any",
+    "script": "sign-cape-head"
+  },
+  {
+    "id": "door-sawmill-a",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 6,
+    "y": 8,
+    "facing": "any",
+    "script": "site-sawmill"
+  },
+  {
+    "id": "door-sawmill-step",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 6,
+    "y": 8,
+    "script": "site-sawmill"
+  },
+  {
+    "id": "door-farm-a",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 26,
+    "y": 8,
+    "facing": "any",
+    "script": "site-farm"
+  },
+  {
+    "id": "door-farm-step",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 26,
+    "y": 8,
+    "script": "site-farm"
+  },
+  {
+    "id": "door-mine-a",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 27,
+    "y": 15,
+    "facing": "any",
+    "script": "site-mine"
+  },
+  {
+    "id": "door-mine-step",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 27,
+    "y": 15,
+    "script": "site-mine"
+  },
+  {
+    "id": "door-workshop-a",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 7,
+    "y": 17,
+    "facing": "any",
+    "script": "site-workshop"
+  },
+  {
+    "id": "door-workshop-step",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 7,
+    "y": 17,
+    "script": "site-workshop"
+  },
+  {
+    "id": "door-spring-l",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 17,
+    "y": 6,
+    "facing": "any",
+    "script": "site-spring"
+  },
+  {
+    "id": "door-spring-r",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 18,
+    "y": 6,
+    "facing": "any",
+    "script": "site-spring"
+  },
+  {
+    "id": "door-dock-a",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "sign",
+    "x": 17,
+    "y": 23,
+    "facing": "any",
+    "script": "site-dock"
+  },
+  {
+    "id": "door-dock-step",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 17,
+    "y": 23,
+    "script": "site-dock"
+  },
+  {
+    "id": "gate-quarry-l",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 17,
+    "y": 2,
+    "condition": {
+      "var": "quarry-open",
+      "equals": 0
+    },
+    "script": "block-quarry"
+  },
+  {
+    "id": "gate-quarry-r",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 18,
+    "y": 2,
+    "condition": {
+      "var": "quarry-open",
+      "equals": 0
+    },
+    "script": "block-quarry"
+  },
+  {
+    "id": "gate-cape-t",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 2,
+    "y": 19,
+    "condition": {
+      "var": "cape-open",
+      "equals": 0
+    },
+    "script": "block-cape"
+  },
+  {
+    "id": "gate-cape-b",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "step",
+    "x": 2,
+    "y": 20,
+    "condition": {
+      "var": "cape-open",
+      "equals": 0
+    },
+    "script": "block-cape"
+  },
+  {
+    "id": "catch-sync",
+    "kind": "steps",
+    "every": 1,
+    "var": "step-one",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-timber-woods",
+    "map": "frontier-isle:map/timber-woods",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-sunlit-meadow",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-iron-quarry",
+    "map": "frontier-isle:map/iron-quarry",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-iron-quarry-deep",
+    "map": "frontier-isle:map/iron-quarry-deep",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-windy-cape",
+    "map": "frontier-isle:map/windy-cape",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "after-battle-windy-cape-head",
+    "map": "frontier-isle:map/windy-cape-head",
+    "kind": "after_battle",
+    "script": "step-one-check"
+  },
+  {
+    "id": "worker-step-tick",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-ten",
+    "script": "step-ten-tick"
+  },
+  {
+    "id": "map-build-sawmill",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-sawmill"
+  },
+  {
+    "id": "map-build-farm",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-farm"
+  },
+  {
+    "id": "map-build-mine",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-mine"
+  },
+  {
+    "id": "map-build-spring",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-spring"
+  },
+  {
+    "id": "map-build-workshop",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-workshop"
+  },
+  {
+    "id": "map-build-dock",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-dock"
+  },
+  {
+    "id": "map-build-passes",
+    "map": "frontier-isle:map/frontier-village",
+    "kind": "map_build",
+    "script": "map-build-passes"
+  }
+]

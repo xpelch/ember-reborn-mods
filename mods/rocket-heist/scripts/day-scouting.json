@@ -1,0 +1,634 @@
+[
+  {
+    "id": "day-return-hideout",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 0
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-exit",
+        "wait": true
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pewter-day-npc",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "CURATOR: We lock the fossil wing\nat night. Enjoy your visit!",
+          "fr": "CONSERVATEUR : On ferme l'aile\nfossile le soir. Bonne visite !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pewter-day-route",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-route",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-pewter",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-pewter}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-pewter}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Hall guard paces left & right.\nVault guard looks west!",
+          "fr": "Garde salle va gauche/droite.\nGarde coffre regarde l'ouest !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pewter-day-lock",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-lock",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-pewter",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-pewter}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-pewter}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock on east gate,\nplus a heavy iron grate!",
+          "fr": "Serrure électrique à l'est,\net lourde grille au coffre !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pewter-day-exit-clue",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-exit",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-pewter",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-pewter}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-pewter}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Back door propped open!\nFast way out tonight!",
+          "fr": "Porte arrière calée ouverte !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "celadon-day-npc",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "CLERK: We just put laser beams\nin front of the Crown Ruby!",
+          "fr": "VENDEUSE : On vient de poser des\nlasers devant le Rubis Royal !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "celadon-day-route",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-route",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-celadon",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-celadon}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-celadon}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Floor guard paces up & down.\nVault guard only looks east!",
+          "fr": "Garde rayon va haut/bas.\nGarde coffre regarde l'est !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "celadon-day-lock",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-lock",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-celadon",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-celadon}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-celadon}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock, laser beams,\nand a heavy gold vault shutter!",
+          "fr": "Serrure électrique, lasers\net lourd volet en or !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "celadon-day-exit-clue",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-exit",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-celadon",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-celadon}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-celadon}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Purple room chute unlatched!\nFast way out tonight!",
+          "fr": "Trappe salle violette libre !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "silph-day-npc",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "INTERN: No grates here - the\nmiddle vault uses a keycard!",
+          "fr": "STAGIAIRE : Pas de grilles !\nLe coffre s'ouvre par badge !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "silph-day-route",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-route",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-silph",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-silph}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-silph}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "West & south guards pace up/down\nNorth guard looks west!",
+          "fr": "Gardes ouest/sud vont haut/bas.\nGarde nord regarde l'ouest !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "silph-day-lock",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-lock",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-silph",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-silph}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-silph}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric blast door, lasers,\nand a keycard vault door!",
+          "fr": "Porte électrique, lasers\net porte à badge au coffre !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "silph-day-exit-clue",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": true,
+        "goto": "repeat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "scout-silph",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "repeat"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Clue noted! ({VAR:scout-silph}/3 found)",
+          "fr": "Indice noté ! ({VAR:scout-silph}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "repeat"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "East elevator propped open!\nFast way out tonight!",
+          "fr": "Ascenseur est calé ouvert !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "draft-tables-build",
+    "map": "steal-draft:map/draft-hall",
+    "kind": "map_build",
+    "script": "draft-table-sync"
+  },
+  {
+    "id": "draft-exit-guard-1",
+    "map": "steal-draft:map/draft-hall",
+    "kind": "step",
+    "x": 8,
+    "y": 10,
+    "condition": {
+      "var": "stage",
+      "equals": 1
+    },
+    "script": "draft-exit-guard"
+  },
+  {
+    "id": "draft-exit-guard-2",
+    "map": "steal-draft:map/draft-hall",
+    "kind": "step",
+    "x": 8,
+    "y": 10,
+    "condition": {
+      "var": "stage",
+      "equals": 2
+    },
+    "script": "draft-exit-guard"
+  },
+  {
+    "id": "draft-exit-guard-3",
+    "map": "steal-draft:map/draft-hall",
+    "kind": "step",
+    "x": 8,
+    "y": 10,
+    "condition": {
+      "var": "stage",
+      "equals": 3
+    },
+    "script": "draft-exit-guard"
+  },
+  {
+    "id": "archipelago-sync",
+    "map": "steal-draft:map/archipelago",
+    "kind": "map_load",
+    "script": "sync-hud-vars"
+  },
+  {
+    "id": "plaza-board-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 25,
+    "y": 19,
+    "script": "read-bracket-board"
+  },
+  {
+    "id": "plaza-directions-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 21,
+    "y": 24,
+    "script": "read-island-map-sign"
+  },
+  {
+    "id": "north-camp-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 21,
+    "y": 8,
+    "script": "island-plaque-north"
+  },
+  {
+    "id": "east-camp-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 38,
+    "y": 22,
+    "script": "island-plaque-east"
+  },
+  {
+    "id": "south-camp-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 21,
+    "y": 31,
+    "script": "island-plaque-south"
+  },
+  {
+    "id": "west-camp-sign",
+    "map": "steal-draft:map/archipelago",
+    "kind": "sign",
+    "x": 9,
+    "y": 22,
+    "script": "island-plaque-west"
+  },
+  {
+    "id": "lobby-sync",
+    "map": "steal-draft:map/stadium-lobby",
+    "kind": "map_load",
+    "script": "sync-hud-vars"
+  },
+  {
+    "id": "lobby-board-sign",
+    "map": "steal-draft:map/stadium-lobby",
+    "kind": "sign",
+    "x": 4,
+    "y": 2,
+    "script": "read-bracket-board"
+  },
+  {
+    "id": "lobby-elevator-step",
+    "map": "steal-draft:map/stadium-lobby",
+    "kind": "step",
+    "x": 12,
+    "y": 2,
+    "script": "lobby-elevator-step"
+  },
+  {
+    "id": "lobby-elevator-sign",
+    "map": "steal-draft:map/stadium-lobby",
+    "kind": "sign",
+    "x": 12,
+    "y": 2,
+    "script": "lobby-elevator-sign"
+  },
+  {
+    "id": "lobby-arena-guard",
+    "map": "steal-draft:map/stadium-lobby",
+    "kind": "step",
+    "x": 7,
+    "y": 2,
+    "condition": {
+      "var": "stage",
+      "equals": 4
+    },
+    "script": "arena-gate-guard"
+  },
+  {
+    "id": "arena-mat-step",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 9,
+    "y": 10,
+    "condition": {
+      "var": "stage",
+      "equals": 5
+    },
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-steal-guard-l",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 8,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 7
+    },
+    "script": "court-exit-guard"
+  },
+  {
+    "id": "arena-steal-guard-c",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 9,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 7
+    },
+    "script": "court-exit-guard"
+  },
+  {
+    "id": "arena-steal-guard-r",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 10,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 7
+    },
+    "script": "court-exit-guard"
+  },
+  {
+    "id": "arena-midway-guard-l",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 8,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 8
+    },
+    "script": "court-exit-guard"
+  },
+  {
+    "id": "arena-midway-guard-c",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 9,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 8
+    },
+    "script": "court-exit-guard"
+  },
+  {
+    "id": "arena-midway-guard-r",
+    "map": "steal-draft:map/stadium-arena",
+    "kind": "step",
+    "x": 10,
+    "y": 14,
+    "condition": {
+      "var": "stage",
+      "equals": 8
+    },
+    "script": "court-exit-guard"
+  }
+]

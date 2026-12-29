@@ -1,0 +1,19 @@
+{
+  "id": "pewter-night",
+  "source": {
+    "file": "maps/pewter_night.tmj",
+    "sha256": "0e3d4210207e348946dfd89a97fc172e78c2672cc7ff916823851733d2d76589"
+  },
+  "name": {
+    "en": "PEWTER MUSEUM (NIGHT)",
+    "fr": "MUSÉE ARGENTA (NUIT)"
+  },
+  "primary_tileset": "rocket-heist:tileset/pewter-night",
+  "secondary_tileset": "rocket-heist:tileset/pewter-night",
+  "weather": "shade",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-rocket-hideout",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

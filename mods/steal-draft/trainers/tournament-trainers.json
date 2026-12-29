@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "tr-opp-01",
+    "map": "steal-draft:map/backstage",
+    "x": 2,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/blaine",
+    "class": "pokemon:trainer-class/class-67",
+    "name": "KAI",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "arcanine",
+        "level": 50,
+        "moves": [
+          "flamethrower",
+          "extreme-speed",
+          "bite",
+          "iron-tail"
+        ],
+        "ability": "intimidate",
+        "ivs": 14,
+        "held_item": "charcoal"
+      },
+      {
+        "species": "camerupt",
+        "level": 50,
+        "moves": [
+          "flamethrower",
+          "earthquake",
+          "rock-slide",
+          "amnesia"
+        ],
+        "ability": "magma-armor",
+        "ivs": 12,
+        "held_item": "soft-sand"
+      },
+      {
+        "species": "rapidash",
+        "level": 50,
+        "moves": [
+          "ember",
+          "stomp",
+          "tail-whip",
+          "agility"
+        ],
+        "ability": "run-away",
+        "ivs": 6
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Ready? Let my flames test you!",
+        "fr": "Prêt ? Teste donc mes flammes !"
+      },
+      "defeat": {
+        "en": "Burned out! Step up and choose.",
+        "fr": "Éteint ! Avance et choisis."
+      },
+      "after": {
+        "en": "Take good care of my partner.",
+        "fr": "Prends soin de mon partenaire."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-02",
+    "map": "steal-draft:map/backstage",
+    "x": 3,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/swimmer-f-land",
+    "class": "pokemon:trainer-class/class-74",
+    "name": "CORA",
+    "music": "swimmer",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "vaporeon",
+        "level": 50,
+        "moves": [
+          "surf",
+          "ice-beam",
+          "quick-attack",
+          "acid-armor"
+        ],
+        "ability": "water-absorb",
+        "ivs": 14
+      },
+      {
+        "species": "lanturn",
+        "level": 50,
+        "moves": [
+          "water-pulse",
+          "spark",
+          "ice-beam",
+          "confuse-ray"
+        ],
+        "ability": "volt-absorb",
+        "ivs": 12
+      },
+      {
+        "species": "seaking",
+        "level": 50,
+        "moves": [
+          "horn-attack",
+          "water-pulse",
+          "supersonic",
+          "flail"
+        ],
+        "ability": "swift-swim",
+        "ivs": 6
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Calm tides win. Ready to sink?",
+        "fr": "L'eau calme gagne. Prêt ?"
+      },
+      "defeat": {
+        "en": "The tide turned! Claim one.",
+        "fr": "La marée tourne ! Prends-en un."
+      },
+      "after": {
+        "en": "Watch how your rival counters.",
+        "fr": "Surveille les choix du rival."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-03",
+    "map": "steal-draft:map/backstage",
+    "x": 4,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/camper",
+    "class": "pokemon:trainer-class/class-102",
+    "name": "BRAM",
+    "music": "male",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "exeggutor",
+        "level": 50,
+        "moves": [
+          "psychic",
+          "giga-drain",
+          "sunny-day",
+          "solar-beam"
+        ],
+        "ability": "chlorophyll",
+        "ivs": 14,
+        "held_item": "twisted-spoon"
+      },
+      {
+        "species": "breloom",
+        "level": 50,
+        "moves": [
+          "sky-uppercut",
+          "giga-drain",
+          "mach-punch",
+          "stun-spore"
+        ],
+        "ability": "effect-spore",
+        "ivs": 12,
+        "held_item": "black-belt"
+      },
+      {
+        "species": "parasect",
+        "level": 50,
+        "moves": [
+          "slash",
+          "bullet-seed",
+          "spore",
+          "protect"
+        ],
+        "ability": "effect-spore",
+        "ivs": 6
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Step in and watch your footing!",
+        "fr": "Entre et surveille tes pas !"
+      },
+      "defeat": {
+        "en": "Clean cut! Take your pick.",
+        "fr": "Bien tranché ! Choisis ton prix."
+      },
+      "after": {
+        "en": "Every steal shifts the bracket.",
+        "fr": "Chaque vol change le tournoi."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-04",
+    "map": "steal-draft:map/backstage",
+    "x": 5,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/hiker",
+    "class": "pokemon:trainer-class/class-65",
+    "name": "TORG",
+    "music": "hiker",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "marowak",
+        "level": 50,
+        "moves": [
+          "bonemerang",
+          "rock-slide",
+          "double-edge",
+          "swords-dance"
+        ],
+        "ability": "rock-head",
+        "ivs": 14,
+        "held_item": "soft-sand"
+      },
+      {
+        "species": "skarmory",
+        "level": 50,
+        "moves": [
+          "steel-wing",
+          "aerial-ace",
+          "toxic",
+          "protect"
+        ],
+        "ability": "keen-eye",
+        "ivs": 14
+      },
+      {
+        "species": "onix",
+        "level": 50,
+        "moves": [
+          "rock-throw",
+          "bind",
+          "screech",
+          "sandstorm"
+        ],
+        "ability": "rock-head",
+        "ivs": 6
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Boulders don't budge! Bring it!",
+        "fr": "Mes rocs tiennent ! En garde !"
+      },
+      "defeat": {
+        "en": "Cracked open! Go steal one.",
+        "fr": "Fissure nette ! Prends-en un."
+      },
+      "after": {
+        "en": "Solid defense wins tournaments.",
+        "fr": "La défense gagne les tournois."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-05",
+    "map": "steal-draft:map/backstage",
+    "x": 6,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/rocker",
+    "class": "pokemon:trainer-class/class-76",
+    "name": "VOLT",
+    "music": "cool",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "magneton",
+        "level": 50,
+        "moves": [
+          "thunderbolt",
+          "tri-attack",
+          "thunder-wave",
+          "supersonic"
+        ],
+        "ability": "sturdy",
+        "ivs": 18,
+        "held_item": "magnet"
+      },
+      {
+        "species": "electabuzz",
+        "level": 50,
+        "moves": [
+          "thunderbolt",
+          "psychic",
+          "brick-break",
+          "quick-attack"
+        ],
+        "ability": "static",
+        "ivs": 16
+      },
+      {
+        "species": "electrode",
+        "level": 50,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "screech",
+          "light-screen"
+        ],
+        "ability": "static",
+        "ivs": 8
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Crank the amps! Live wire!",
+        "fr": "Monte les amplis ! Décharge !"
+      },
+      "defeat": {
+        "en": "Short-circuited! Pick one.",
+        "fr": "Court-circuit ! Prends-en un."
+      },
+      "after": {
+        "en": "Steel resists half the field.",
+        "fr": "L'Acier bloque tant de types."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-06",
+    "map": "steal-draft:map/backstage",
+    "x": 7,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/cooltrainer-f",
+    "class": "pokemon:trainer-class/class-79",
+    "name": "SKYE",
+    "music": "female",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "dodrio",
+        "level": 50,
+        "moves": [
+          "drill-peck",
+          "tri-attack",
+          "steel-wing",
+          "agility"
+        ],
+        "ability": "early-bird",
+        "ivs": 18,
+        "held_item": "sharp-beak"
+      },
+      {
+        "species": "crobat",
+        "level": 50,
+        "moves": [
+          "sludge-bomb",
+          "aerial-ace",
+          "bite",
+          "confuse-ray"
+        ],
+        "ability": "inner-focus",
+        "ivs": 16
+      },
+      {
+        "species": "pidgeot",
+        "level": 50,
+        "moves": [
+          "wing-attack",
+          "quick-attack",
+          "feather-dance",
+          "whirlwind"
+        ],
+        "ability": "keen-eye",
+        "ivs": 8
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "My flock strikes in a blink!",
+        "fr": "Ma nuée frappe en un éclair !"
+      },
+      "defeat": {
+        "en": "Clipped our wings! Take one.",
+        "fr": "Ailes coupées ! Prends-en un."
+      },
+      "after": {
+        "en": "Speed wins against your rival.",
+        "fr": "La vitesse compte au duel."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-07",
+    "map": "steal-draft:map/backstage",
+    "x": 8,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/channeler",
+    "class": "pokemon:trainer-class/class-75",
+    "name": "MIRA",
+    "music": "suspicious",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "slowbro",
+        "level": 50,
+        "moves": [
+          "surf",
+          "psychic",
+          "ice-beam",
+          "calm-mind"
+        ],
+        "ability": "own-tempo",
+        "ivs": 18,
+        "held_item": "mystic-water"
+      },
+      {
+        "species": "espeon",
+        "level": 50,
+        "moves": [
+          "psychic",
+          "shadow-ball",
+          "morning-sun",
+          "calm-mind"
+        ],
+        "ability": "synchronize",
+        "ivs": 16
+      },
+      {
+        "species": "mr-mime",
+        "level": 50,
+        "moves": [
+          "psybeam",
+          "magical-leaf",
+          "encore",
+          "light-screen"
+        ],
+        "ability": "soundproof",
+        "ivs": 8
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "I read your first pick already.",
+        "fr": "J'ai déjà lu ton premier choix."
+      },
+      "defeat": {
+        "en": "Unforeseen! Claim your pick.",
+        "fr": "Imprévu ! Prends ton choix."
+      },
+      "after": {
+        "en": "Your rival thinks ahead too.",
+        "fr": "Ton rival anticipe aussi."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-08",
+    "map": "steal-draft:map/backstage",
+    "x": 9,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/biker",
+    "class": "pokemon:trainer-class/class-66",
+    "name": "KNOX",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "nidoking",
+        "level": 50,
+        "moves": [
+          "sludge-bomb",
+          "earthquake",
+          "ice-beam",
+          "megahorn"
+        ],
+        "ability": "poison-point",
+        "ivs": 18,
+        "held_item": "poison-barb"
+      },
+      {
+        "species": "weezing",
+        "level": 50,
+        "moves": [
+          "sludge-bomb",
+          "flamethrower",
+          "thunderbolt",
+          "shadow-ball"
+        ],
+        "ability": "levitate",
+        "ivs": 16,
+        "held_item": "poison-barb"
+      },
+      {
+        "species": "arbok",
+        "level": 50,
+        "moves": [
+          "acid",
+          "bite",
+          "glare",
+          "screech"
+        ],
+        "ability": "intimidate",
+        "ivs": 8
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Eat my exhaust! Stand firm!",
+        "fr": "Avale ma fumée ! Tiens bon !"
+      },
+      "defeat": {
+        "en": "Stalled out! Take your cut.",
+        "fr": "Moteur calé ! Prends ta part."
+      },
+      "after": {
+        "en": "Varied moves beat plain force.",
+        "fr": "La variété bat la force brute."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-09",
+    "map": "steal-draft:map/backstage",
+    "x": 10,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/beauty",
+    "class": "pokemon:trainer-class/class-73",
+    "name": "MARINA",
+    "music": "cool",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "starmie",
+        "level": 50,
+        "moves": [
+          "surf",
+          "psychic",
+          "thunderbolt",
+          "ice-beam"
+        ],
+        "ability": "natural-cure",
+        "ivs": 22,
+        "held_item": "mystic-water"
+      },
+      {
+        "species": "lapras",
+        "level": 50,
+        "moves": [
+          "ice-beam",
+          "surf",
+          "thunderbolt",
+          "body-slam"
+        ],
+        "ability": "water-absorb",
+        "ivs": 20,
+        "held_item": "never-melt-ice"
+      },
+      {
+        "species": "golduck",
+        "level": 50,
+        "moves": [
+          "water-pulse",
+          "confusion",
+          "screech",
+          "psych-up"
+        ],
+        "ability": "damp",
+        "ivs": 10
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Only sharp teams stay afloat!",
+        "fr": "Les vraies équipes flottent !"
+      },
+      "defeat": {
+        "en": "Well played! Claim your steal.",
+        "fr": "Bien joué ! Prends ton butin."
+      },
+      "after": {
+        "en": "Starmie answers almost anything.",
+        "fr": "Staross répond presque à tout."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-10",
+    "map": "steal-draft:map/backstage",
+    "x": 2,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/black-belt",
+    "class": "pokemon:trainer-class/class-80",
+    "name": "RYU",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "heracross",
+        "level": 50,
+        "moves": [
+          "megahorn",
+          "brick-break",
+          "earthquake",
+          "rock-slide"
+        ],
+        "ability": "guts",
+        "ivs": 22,
+        "held_item": "silver-powder"
+      },
+      {
+        "species": "kangaskhan",
+        "level": 50,
+        "moves": [
+          "body-slam",
+          "earthquake",
+          "shadow-ball",
+          "fake-out"
+        ],
+        "ability": "early-bird",
+        "ivs": 20,
+        "held_item": "silk-scarf"
+      },
+      {
+        "species": "hitmonchan",
+        "level": 50,
+        "moves": [
+          "mach-punch",
+          "comet-punch",
+          "agility",
+          "counter"
+        ],
+        "ability": "keen-eye",
+        "ivs": 10
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "No tricks - just raw impact!",
+        "fr": "Pas de ruse, juste l'impact !"
+      },
+      "defeat": {
+        "en": "You broke my guard! Choose.",
+        "fr": "Garde brisée ! Choisis bien."
+      },
+      "after": {
+        "en": "A good switch saves a match.",
+        "fr": "Un bon relais sauve un match."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-11",
+    "map": "steal-draft:map/backstage",
+    "x": 3,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/cooltrainer-m",
+    "class": "pokemon:trainer-class/class-78",
+    "name": "DANE",
+    "music": "cool",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "aerodactyl",
+        "level": 50,
+        "moves": [
+          "rock-slide",
+          "earthquake",
+          "aerial-ace",
+          "double-edge"
+        ],
+        "ability": "rock-head",
+        "ivs": 22,
+        "held_item": "hard-stone"
+      },
+      {
+        "species": "houndoom",
+        "level": 50,
+        "moves": [
+          "flamethrower",
+          "crunch",
+          "solar-beam",
+          "sunny-day"
+        ],
+        "ability": "flash-fire",
+        "ivs": 20,
+        "held_item": "black-glasses"
+      },
+      {
+        "species": "persian",
+        "level": 50,
+        "moves": [
+          "fury-swipes",
+          "bite",
+          "fake-out",
+          "screech"
+        ],
+        "ability": "limber",
+        "ivs": 10
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Ancient speed meets dark fire!",
+        "fr": "Vitesse antique et feu obscur !"
+      },
+      "defeat": {
+        "en": "Outpaced! Step up and take one.",
+        "fr": "Dépassé ! Avance en prendre un."
+      },
+      "after": {
+        "en": "Aerodactyl punishes slow teams.",
+        "fr": "Ptéra punit les équipes lentes."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-12",
+    "map": "steal-draft:map/backstage",
+    "x": 4,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/lorelei",
+    "class": "pokemon:trainer-class/class-105",
+    "name": "VERA",
+    "music": "elite_four",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "jynx",
+        "level": 50,
+        "moves": [
+          "ice-beam",
+          "psychic",
+          "lovely-kiss",
+          "calm-mind"
+        ],
+        "ability": "oblivious",
+        "ivs": 22,
+        "held_item": "never-melt-ice"
+      },
+      {
+        "species": "cloyster",
+        "level": 50,
+        "moves": [
+          "surf",
+          "ice-beam",
+          "protect",
+          "spike-cannon"
+        ],
+        "ability": "shell-armor",
+        "ivs": 20,
+        "held_item": "mystic-water"
+      },
+      {
+        "species": "dewgong",
+        "level": 50,
+        "moves": [
+          "aurora-beam",
+          "headbutt",
+          "rest",
+          "protect"
+        ],
+        "ability": "thick-fat",
+        "ivs": 10
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "One slip on the ice and I win!",
+        "fr": "Un faux pas et je gagne !"
+      },
+      "defeat": {
+        "en": "Melted right through! Take one.",
+        "fr": "Garde fondue ! Prends ton prix."
+      },
+      "after": {
+        "en": "Ice rips Dragons apart.",
+        "fr": "La Glace brise les Dragons."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-13",
+    "map": "steal-draft:map/backstage",
+    "x": 5,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/lance",
+    "class": "pokemon:trainer-class/class-87",
+    "name": "DRAKE",
+    "music": "elite_four",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "dragonite",
+        "level": 50,
+        "moves": [
+          "dragon-claw",
+          "flamethrower",
+          "thunderbolt",
+          "earthquake"
+        ],
+        "ability": "inner-focus",
+        "ivs": 26,
+        "held_item": "dragon-fang"
+      },
+      {
+        "species": "gyarados",
+        "level": 50,
+        "moves": [
+          "body-slam",
+          "earthquake",
+          "hydro-pump",
+          "dragon-dance"
+        ],
+        "ability": "intimidate",
+        "ivs": 24
+      },
+      {
+        "species": "kabutops",
+        "level": 50,
+        "moves": [
+          "mud-shot",
+          "slash",
+          "ancient-power",
+          "endure"
+        ],
+        "ability": "battle-armor",
+        "ivs": 12
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Only a champ beats my dragons!",
+        "fr": "Seul un champion me battra !"
+      },
+      "defeat": {
+        "en": "You earned the Final! Take one.",
+        "fr": "Tu mérites la Finale ! Choisis."
+      },
+      "after": {
+        "en": "Your rival watches from above.",
+        "fr": "Ton rival observe d'en haut."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-14",
+    "map": "steal-draft:map/backstage",
+    "x": 6,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/agatha",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "SYLVIA",
+    "music": "elite_four",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "snorlax",
+        "level": 50,
+        "moves": [
+          "strength",
+          "earthquake",
+          "shadow-ball",
+          "rest"
+        ],
+        "ability": "thick-fat",
+        "ivs": 26
+      },
+      {
+        "species": "milotic",
+        "level": 50,
+        "moves": [
+          "surf",
+          "ice-beam",
+          "recover",
+          "toxic"
+        ],
+        "ability": "marvel-scale",
+        "ivs": 24,
+        "held_item": "mystic-water"
+      },
+      {
+        "species": "lickitung",
+        "level": 50,
+        "moves": [
+          "lick",
+          "stomp",
+          "supersonic",
+          "defense-curl"
+        ],
+        "ability": "own-tempo",
+        "ivs": 12
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Break a wall that heals itself!",
+        "fr": "Brise un mur qui se soigne !"
+      },
+      "defeat": {
+        "en": "What power! Claim your steal.",
+        "fr": "Quelle force ! Prends ton vol."
+      },
+      "after": {
+        "en": "Snorlax anchors any Final team.",
+        "fr": "Ronflex tient n'importe quoi."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-15",
+    "map": "steal-draft:map/backstage",
+    "x": 7,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/koga",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "CORVUS",
+    "music": "elite_four",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "metagross",
+        "level": 50,
+        "moves": [
+          "meteor-mash",
+          "psychic",
+          "shadow-ball",
+          "iron-defense"
+        ],
+        "ability": "clear-body",
+        "ivs": 26,
+        "held_item": "metal-coat"
+      },
+      {
+        "species": "flygon",
+        "level": 50,
+        "moves": [
+          "earthquake",
+          "rock-slide",
+          "dragon-claw",
+          "flamethrower"
+        ],
+        "ability": "levitate",
+        "ivs": 26,
+        "held_item": "soft-sand"
+      },
+      {
+        "species": "pinsir",
+        "level": 50,
+        "moves": [
+          "vice-grip",
+          "seismic-toss",
+          "focus-energy",
+          "guillotine"
+        ],
+        "ability": "hyper-cutter",
+        "ivs": 12
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Steel fists and quakes! Ready?",
+        "fr": "Poings d'acier ! En garde !"
+      },
+      "defeat": {
+        "en": "Sharp! Take your steal onward.",
+        "fr": "Tranchant ! Prends ton vol."
+      },
+      "after": {
+        "en": "Watch your rival's next pick.",
+        "fr": "Méfie-toi du choix du rival."
+      }
+    }
+  },
+  {
+    "id": "tr-opp-16",
+    "map": "steal-draft:map/backstage",
+    "x": 8,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/misty",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "LYRA",
+    "music": "elite_four",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "kingdra",
+        "level": 50,
+        "moves": [
+          "surf",
+          "blizzard",
+          "rain-dance",
+          "protect"
+        ],
+        "ability": "swift-swim",
+        "ivs": 26,
+        "held_item": "mystic-water"
+      },
+      {
+        "species": "ampharos",
+        "level": 50,
+        "moves": [
+          "thunderbolt",
+          "brick-break",
+          "body-slam",
+          "thunder-wave"
+        ],
+        "ability": "static",
+        "ivs": 26,
+        "held_item": "magnet"
+      },
+      {
+        "species": "poliwrath",
+        "level": 50,
+        "moves": [
+          "water-pulse",
+          "submission",
+          "hypnosis",
+          "mind-reader"
+        ],
+        "ability": "water-absorb",
+        "ivs": 12
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Thunder at sea! Cross if you can",
+        "fr": "Orage en mer ! Passe si tu peux"
+      },
+      "defeat": {
+        "en": "The storm clears! Take one.",
+        "fr": "L'orage passe ! Prends-en un."
+      },
+      "after": {
+        "en": "Kingdra has almost no weakness.",
+        "fr": "Hyporoi a peu de faiblesses."
+      }
+    }
+  },
+  {
+    "id": "tr-rival-midway",
+    "map": "steal-draft:map/backstage",
+    "x": 9,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/blue",
+    "class": "pokemon:trainer-class/class-89",
+    "name": "RIVAL",
+    "name_source": "rival_identity",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "blastoise",
+        "level": 50,
+        "moves": [
+          "surf",
+          "ice-beam",
+          "bite",
+          "protect"
+        ],
+        "ability": "torrent",
+        "ivs": 20
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Halfway! Whose stolen team\nis stronger?",
+        "fr": "Mi-tournoi ! Qui a bâti la\nmeilleure équipe volée ?"
+      },
+      "defeat": {
+        "en": "Tch... You got me.\nTake one from my line.",
+        "fr": "Tch... Tu m'as eu.\nPrends-en un dans ma ligne."
+      },
+      "after": {
+        "en": "Enjoy it now. I'll be ready\nfor the Final.",
+        "fr": "Profites-en. Je serai prêt\npour la Finale."
+      }
+    }
+  },
+  {
+    "id": "tr-rival-final",
+    "map": "steal-draft:map/backstage",
+    "x": 10,
+    "y": 6,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/blue",
+    "class": "pokemon:trainer-class/class-90",
+    "name": "RIVAL",
+    "name_source": "rival_identity",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves",
+      "assess_viability",
+      "prefer_knockouts"
+    ],
+    "party": [
+      {
+        "species": "blastoise",
+        "level": 50,
+        "moves": [
+          "surf",
+          "ice-beam",
+          "bite",
+          "protect"
+        ],
+        "ability": "torrent",
+        "ivs": 20
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "The Final! Every steal led\nhere. Give it all!",
+        "fr": "La Finale ! Chaque vol nous\nmène ici. Donne tout !"
+      },
+      "defeat": {
+        "en": "No way! Even with my stolen\nteam, you still win!",
+        "fr": "Pas possible ! Même avec mon\néquipe volée, tu gagnes !"
+      },
+      "after": {
+        "en": "Next draft, I'm taking the\nfirst pick back.",
+        "fr": "Au prochain draft, je prends\nle premier choix."
+      }
+    }
+  }
+]

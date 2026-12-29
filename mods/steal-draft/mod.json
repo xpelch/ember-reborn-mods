@@ -1,0 +1,1556 @@
+{
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "steal-draft",
+    "version": "0.1.0",
+    "name": {
+      "en": "Steal Draft (Beta)",
+      "fr": "Draft Volé (Bêta)"
+    },
+    "description": {
+      "en": "An eight-round Lv.50 tournament across five islands. Draft three Pokémon, meet rival teams, steal one after every win, and face the real squad your rival built.",
+      "fr": "Un tournoi en huit manches Niv.50 sur cinq îles. Choisis trois Pokémon, observe tes rivaux, vole-en un après chaque victoire et affronte l'équipe bâtie par ton rival."
+    },
+    "authors": [
+      "Ember Reborn Studio"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "flags": [
+    "draft-ball-1",
+    "draft-ball-2",
+    "draft-ball-3",
+    "draft-ball-4",
+    "draft-ball-5",
+    "draft-ball-6",
+    "draft-ball-7",
+    "draft-ball-8",
+    "draft-rival-hide",
+    "opp-01-hide",
+    "opp-02-hide",
+    "opp-03-hide",
+    "opp-04-hide",
+    "opp-05-hide",
+    "opp-06-hide",
+    "opp-07-hide",
+    "opp-08-hide",
+    "opp-09-hide",
+    "opp-10-hide",
+    "opp-11-hide",
+    "opp-12-hide",
+    "opp-13-hide",
+    "opp-14-hide",
+    "opp-15-hide",
+    "opp-16-hide",
+    "arena-opp-01-hide",
+    "arena-opp-02-hide",
+    "arena-opp-03-hide",
+    "arena-opp-04-hide",
+    "arena-opp-05-hide",
+    "arena-opp-06-hide",
+    "arena-opp-07-hide",
+    "arena-opp-08-hide",
+    "arena-opp-09-hide",
+    "arena-opp-10-hide",
+    "arena-opp-11-hide",
+    "arena-opp-12-hide",
+    "arena-opp-13-hide",
+    "arena-opp-14-hide",
+    "arena-opp-15-hide",
+    "arena-opp-16-hide",
+    "rival-mon-1-hide",
+    "rival-mon-2-hide",
+    "rival-mon-3-hide",
+    "rival-mon-4-hide",
+    "rival-mon-5-hide",
+    "rival-mon-6-hide",
+    "steal-ball-1",
+    "steal-ball-2",
+    "steal-ball-3",
+    "revenge-north-hide",
+    "revenge-east-hide",
+    "revenge-south-hide",
+    "revenge-west-hide",
+    "revenge-court-hide",
+    "revenge-match",
+    "scouted-a",
+    "scouted-b",
+    "loan-used",
+    "midway-done",
+    "rival-arena-hide",
+    "champ-trophy-shown"
+  ],
+  "variables": [
+    "stage",
+    "in-draft",
+    "in-tourney",
+    {
+      "id": "round",
+      "digits": 1
+    },
+    {
+      "id": "round-places",
+      "labels": [
+        {
+          "en": "tables",
+          "fr": "les tables"
+        },
+        {
+          "en": "north, east",
+          "fr": "nord, est"
+        },
+        {
+          "en": "south, west",
+          "fr": "sud, ouest"
+        },
+        {
+          "en": "Stadium",
+          "fr": "le Stade"
+        }
+      ]
+    },
+    "bracket-seed",
+    "draft-table",
+    "draft-last-seen",
+    {
+      "id": "chosen-opp",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "KAI",
+          "fr": "KAI"
+        },
+        {
+          "en": "CORA",
+          "fr": "CORA"
+        },
+        {
+          "en": "BRAM",
+          "fr": "BRAM"
+        },
+        {
+          "en": "TORG",
+          "fr": "TORG"
+        },
+        {
+          "en": "VOLT",
+          "fr": "VOLT"
+        },
+        {
+          "en": "SKYE",
+          "fr": "SKYE"
+        },
+        {
+          "en": "MIRA",
+          "fr": "MIRA"
+        },
+        {
+          "en": "KNOX",
+          "fr": "KNOX"
+        },
+        {
+          "en": "MARINA",
+          "fr": "MARINA"
+        },
+        {
+          "en": "RYU",
+          "fr": "RYU"
+        },
+        {
+          "en": "DANE",
+          "fr": "DANE"
+        },
+        {
+          "en": "VERA",
+          "fr": "VERA"
+        },
+        {
+          "en": "DRAKE",
+          "fr": "DRAKE"
+        },
+        {
+          "en": "SYLVIA",
+          "fr": "SYLVIA"
+        },
+        {
+          "en": "CORVUS",
+          "fr": "CORVUS"
+        },
+        {
+          "en": "LYRA",
+          "fr": "LYRA"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        }
+      ]
+    },
+    "court-opp",
+    {
+      "id": "rival-opp",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "KAI",
+          "fr": "KAI"
+        },
+        {
+          "en": "CORA",
+          "fr": "CORA"
+        },
+        {
+          "en": "BRAM",
+          "fr": "BRAM"
+        },
+        {
+          "en": "TORG",
+          "fr": "TORG"
+        },
+        {
+          "en": "VOLT",
+          "fr": "VOLT"
+        },
+        {
+          "en": "SKYE",
+          "fr": "SKYE"
+        },
+        {
+          "en": "MIRA",
+          "fr": "MIRA"
+        },
+        {
+          "en": "KNOX",
+          "fr": "KNOX"
+        },
+        {
+          "en": "MARINA",
+          "fr": "MARINA"
+        },
+        {
+          "en": "RYU",
+          "fr": "RYU"
+        },
+        {
+          "en": "DANE",
+          "fr": "DANE"
+        },
+        {
+          "en": "VERA",
+          "fr": "VERA"
+        },
+        {
+          "en": "DRAKE",
+          "fr": "DRAKE"
+        },
+        {
+          "en": "SYLVIA",
+          "fr": "SYLVIA"
+        },
+        {
+          "en": "CORVUS",
+          "fr": "CORVUS"
+        },
+        {
+          "en": "LYRA",
+          "fr": "LYRA"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        }
+      ]
+    },
+    "rival-last-pos",
+    "rival-last-reason",
+    {
+      "id": "rival-count",
+      "digits": 1
+    },
+    {
+      "id": "player-count",
+      "digits": 1
+    },
+    "lead-type-grp",
+    "tmp-slot",
+    "tmp-pos",
+    "tmp-val",
+    "tmp-val2",
+    "tmp-stole-seen",
+    "draft-first-pick",
+    "rival-wins",
+    {
+      "id": "losses",
+      "digits": 2
+    },
+    {
+      "id": "steals-made",
+      "digits": 1
+    },
+    "rival-stole-yours",
+    "rival-stolen-pos",
+    {
+      "id": "thief-opp",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "KAI",
+          "fr": "KAI"
+        },
+        {
+          "en": "CORA",
+          "fr": "CORA"
+        },
+        {
+          "en": "BRAM",
+          "fr": "BRAM"
+        },
+        {
+          "en": "TORG",
+          "fr": "TORG"
+        },
+        {
+          "en": "VOLT",
+          "fr": "VOLT"
+        },
+        {
+          "en": "SKYE",
+          "fr": "SKYE"
+        },
+        {
+          "en": "MIRA",
+          "fr": "MIRA"
+        },
+        {
+          "en": "KNOX",
+          "fr": "KNOX"
+        },
+        {
+          "en": "MARINA",
+          "fr": "MARINA"
+        },
+        {
+          "en": "RYU",
+          "fr": "RYU"
+        },
+        {
+          "en": "DANE",
+          "fr": "DANE"
+        },
+        {
+          "en": "VERA",
+          "fr": "VERA"
+        },
+        {
+          "en": "DRAKE",
+          "fr": "DRAKE"
+        },
+        {
+          "en": "SYLVIA",
+          "fr": "SYLVIA"
+        },
+        {
+          "en": "CORVUS",
+          "fr": "CORVUS"
+        },
+        {
+          "en": "LYRA",
+          "fr": "LYRA"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        }
+      ]
+    },
+    {
+      "id": "opp-a",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "KAI",
+          "fr": "KAI"
+        },
+        {
+          "en": "CORA",
+          "fr": "CORA"
+        },
+        {
+          "en": "BRAM",
+          "fr": "BRAM"
+        },
+        {
+          "en": "TORG",
+          "fr": "TORG"
+        },
+        {
+          "en": "VOLT",
+          "fr": "VOLT"
+        },
+        {
+          "en": "SKYE",
+          "fr": "SKYE"
+        },
+        {
+          "en": "MIRA",
+          "fr": "MIRA"
+        },
+        {
+          "en": "KNOX",
+          "fr": "KNOX"
+        },
+        {
+          "en": "MARINA",
+          "fr": "MARINA"
+        },
+        {
+          "en": "RYU",
+          "fr": "RYU"
+        },
+        {
+          "en": "DANE",
+          "fr": "DANE"
+        },
+        {
+          "en": "VERA",
+          "fr": "VERA"
+        },
+        {
+          "en": "DRAKE",
+          "fr": "DRAKE"
+        },
+        {
+          "en": "SYLVIA",
+          "fr": "SYLVIA"
+        },
+        {
+          "en": "CORVUS",
+          "fr": "CORVUS"
+        },
+        {
+          "en": "LYRA",
+          "fr": "LYRA"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        }
+      ]
+    },
+    {
+      "id": "opp-b",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "KAI",
+          "fr": "KAI"
+        },
+        {
+          "en": "CORA",
+          "fr": "CORA"
+        },
+        {
+          "en": "BRAM",
+          "fr": "BRAM"
+        },
+        {
+          "en": "TORG",
+          "fr": "TORG"
+        },
+        {
+          "en": "VOLT",
+          "fr": "VOLT"
+        },
+        {
+          "en": "SKYE",
+          "fr": "SKYE"
+        },
+        {
+          "en": "MIRA",
+          "fr": "MIRA"
+        },
+        {
+          "en": "KNOX",
+          "fr": "KNOX"
+        },
+        {
+          "en": "MARINA",
+          "fr": "MARINA"
+        },
+        {
+          "en": "RYU",
+          "fr": "RYU"
+        },
+        {
+          "en": "DANE",
+          "fr": "DANE"
+        },
+        {
+          "en": "VERA",
+          "fr": "VERA"
+        },
+        {
+          "en": "DRAKE",
+          "fr": "DRAKE"
+        },
+        {
+          "en": "SYLVIA",
+          "fr": "SYLVIA"
+        },
+        {
+          "en": "CORVUS",
+          "fr": "CORVUS"
+        },
+        {
+          "en": "LYRA",
+          "fr": "LYRA"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        },
+        {
+          "en": "Rival",
+          "fr": "Rival"
+        }
+      ]
+    },
+    "rival-next-slot",
+    "north-star",
+    "east-star",
+    "south-star",
+    "west-star"
+  ],
+  "mode": {
+    "title": {
+      "en": "Steal Draft (Beta)",
+      "fr": "Draft Volé (Bêta)"
+    },
+    "guide": {
+      "label": {
+        "en": "BRACKET",
+        "fr": "TABLEAU"
+      },
+      "script": "steal-draft:script/start-guide"
+    },
+    "start": {
+      "map": "steal-draft:map/draft-hall",
+      "x": 8,
+      "y": 4,
+      "facing": "south",
+      "script": "steal-draft:script/mode-start",
+      "money": 0
+    }
+  },
+  "hud": [
+    {
+      "id": "goal-draft-1",
+      "line": 1,
+      "text": {
+        "en": "Pick 1 Pokémon on a table",
+        "fr": "Prends 1 Pokémon sur table"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-draft-2",
+      "line": 1,
+      "text": {
+        "en": "Pick 2 more Pokémon",
+        "fr": "Prends 2 autres Pokémon"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-draft-3",
+      "line": 1,
+      "text": {
+        "en": "Pick 1 last Pokémon",
+        "fr": "Prends 1 dernier Pokémon"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-court-steal",
+      "line": 1,
+      "text": {
+        "en": "Walk up and steal 1 Pokémon",
+        "fr": "Avance et vole 1 Pokémon"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 7
+        }
+      ]
+    },
+    {
+      "id": "goal-midway-steal",
+      "line": 1,
+      "text": {
+        "en": "Walk up and steal 1 Pokémon",
+        "fr": "Avance et vole 1 Pokémon"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 8
+        }
+      ]
+    },
+    {
+      "id": "goal-loan",
+      "line": 1,
+      "text": {
+        "en": "Get a free loan in Lobby",
+        "fr": "Prêt gratuit dans le Hall"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 4
+        },
+        {
+          "var": "player-count",
+          "at_most": 1
+        },
+        {
+          "flag": "loan-used",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-midway",
+      "line": 1,
+      "text": {
+        "en": "Face {RIVAL} at the Stadium",
+        "fr": "Défie {RIVAL} au Stade"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 5
+        },
+        {
+          "var": "round",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-final",
+      "line": 1,
+      "text": {
+        "en": "Final vs {RIVAL} at Stadium",
+        "fr": "Finale : {RIVAL} au Stade"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 5
+        },
+        {
+          "var": "round",
+          "equals": 8
+        }
+      ]
+    },
+    {
+      "id": "goal-fight-opp",
+      "line": 1,
+      "text": {
+        "en": "Fight {NAME:chosen-opp} in Stadium",
+        "fr": "Défie {NAME:chosen-opp} au Stade"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-scout-r1",
+      "line": 1,
+      "text": {
+        "en": "Win to steal: {NAME:round-places}",
+        "fr": "Gagne, vole : {NAME:round-places}"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 4
+        },
+        {
+          "var": "round",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-scout",
+      "line": 1,
+      "text": {
+        "en": "Meet rivals: {NAME:round-places}",
+        "fr": "Vois rivaux : {NAME:round-places}"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-champion",
+      "line": 1,
+      "text": {
+        "en": "Champion! Try a new draft",
+        "fr": "Champion ! Rejoue un draft"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "state-draft",
+      "line": 2,
+      "text": {
+        "en": "Draft  You {VAR:player-count}/3  Rival {VAR:rival-count}/3",
+        "fr": "Draft  Toi {VAR:player-count}/3  Rival {VAR:rival-count}/3"
+      },
+      "when": [
+        {
+          "var": "in-draft",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "state-tourney",
+      "line": 2,
+      "text": {
+        "en": "Round {VAR:round}/8  You {VAR:player-count}  Rival {VAR:rival-count}",
+        "fr": "Manche {VAR:round}/8  Toi {VAR:player-count}  Rival {VAR:rival-count}"
+      },
+      "when": [
+        {
+          "var": "in-tourney",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "state-champ",
+      "line": 2,
+      "text": {
+        "en": "Steals {VAR:steals-made}  Losses {VAR:losses}",
+        "fr": "Vols {VAR:steals-made}  Défaites {VAR:losses}"
+      },
+      "when": [
+        {
+          "var": "stage",
+          "equals": 6
+        }
+      ]
+    }
+  ],
+  "hd_look": {
+    "tiles": [
+      {
+        "kind": "tree",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          300,
+          317,
+          319,
+          321,
+          336,
+          338,
+          340,
+          354,
+          356,
+          358,
+          360,
+          373,
+          375,
+          377,
+          397,
+          401,
+          414,
+          416,
+          418,
+          479,
+          480,
+          499,
+          511,
+          514,
+          525,
+          576,
+          613,
+          659,
+          661,
+          689,
+          742,
+          744,
+          746,
+          757,
+          759,
+          761,
+          763,
+          765,
+          767,
+          768,
+          773,
+          775,
+          789,
+          791,
+          793,
+          795,
+          797,
+          799,
+          805,
+          824,
+          826,
+          828,
+          830,
+          832,
+          839,
+          840,
+          842,
+          844,
+          846,
+          848,
+          854,
+          855,
+          856,
+          857,
+          858,
+          862,
+          864,
+          866,
+          868,
+          869,
+          871,
+          876,
+          879,
+          881,
+          902,
+          904,
+          906,
+          907,
+          920,
+          921,
+          926,
+          927,
+          937,
+          938,
+          939,
+          943,
+          945,
+          946,
+          947,
+          949,
+          951,
+          954,
+          956,
+          958,
+          961,
+          962,
+          966,
+          970,
+          971,
+          972,
+          982,
+          987,
+          988,
+          989,
+          990
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "steal-draft:tileset/draft-hall",
+        "tiles": [
+          6
+        ],
+        "box": [
+          4,
+          10,
+          12,
+          15
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/draft-hall",
+        "tiles": [
+          21
+        ],
+        "box": [
+          1,
+          0,
+          9,
+          8
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/draft-hall",
+        "tiles": [
+          5
+        ],
+        "box": [
+          1,
+          10,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/draft-hall",
+        "tiles": [
+          20
+        ],
+        "box": [
+          7,
+          0,
+          15,
+          8
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/draft-hall",
+        "tiles": [
+          4
+        ],
+        "box": [
+          7,
+          10,
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          19
+        ],
+        "box": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          18
+        ],
+        "box": [
+          0,
+          1,
+          16,
+          2
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          7
+        ],
+        "box": [
+          0,
+          5,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          100,
+          107,
+          158,
+          166
+        ],
+        "box": [
+          2,
+          0,
+          13,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          25,
+          27,
+          31
+        ],
+        "box": [
+          3,
+          3,
+          13,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          85,
+          94,
+          151,
+          154
+        ],
+        "box": [
+          3,
+          12,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          17
+        ],
+        "box": [
+          6,
+          1,
+          16,
+          2
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-arena",
+        "tiles": [
+          6
+        ],
+        "box": [
+          6,
+          10,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "steal-draft:tileset/stadium-lobby",
+        "tiles": [
+          3,
+          9
+        ],
+        "box": [
+          4,
+          10,
+          12,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-lobby",
+        "tiles": [
+          70
+        ],
+        "box": [
+          4,
+          4,
+          10,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "steal-draft:tileset/stadium-lobby",
+        "tiles": [
+          17
+        ],
+        "box": [
+          4,
+          9,
+          11,
+          16
+        ]
+      }
+    ],
+    "building_lights": [
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          343,
+          435,
+          469,
+          540
+        ],
+        "box": [
+          1,
+          8,
+          10,
+          14
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          260,
+          270,
+          420,
+          1006
+        ],
+        "box": [
+          1,
+          7,
+          7,
+          13
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          258,
+          268,
+          269,
+          755,
+          1005
+        ],
+        "box": [
+          1,
+          7,
+          15,
+          13
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          471
+        ],
+        "box": [
+          4,
+          0,
+          6,
+          5
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          143,
+          394,
+          413,
+          508
+        ],
+        "box": [
+          4,
+          0,
+          9,
+          5
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          141,
+          393,
+          411,
+          675,
+          853
+        ],
+        "box": [
+          4,
+          0,
+          12,
+          10
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          95,
+          353,
+          372,
+          444,
+          492
+        ],
+        "box": [
+          4,
+          4,
+          10,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          93,
+          352,
+          370
+        ],
+        "box": [
+          4,
+          9,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          633
+        ],
+        "box": [
+          5,
+          0,
+          11,
+          13
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          137,
+          390,
+          408,
+          412,
+          506,
+          627
+        ],
+        "box": [
+          5,
+          0,
+          12,
+          5
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          89,
+          349,
+          367,
+          371
+        ],
+        "box": [
+          5,
+          4,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          596
+        ],
+        "box": [
+          5,
+          13,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          644
+        ],
+        "box": [
+          5,
+          14,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          87,
+          348,
+          366,
+          591,
+          835
+        ],
+        "box": [
+          6,
+          4,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          135,
+          389,
+          407,
+          626,
+          850
+        ],
+        "box": [
+          7,
+          0,
+          12,
+          5
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          256,
+          267,
+          754,
+          1004
+        ],
+        "box": [
+          9,
+          7,
+          15,
+          13
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          133
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          11
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          23
+        ],
+        "box": [
+          0,
+          0,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          85
+        ],
+        "box": [
+          0,
+          0,
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          131,
+          1003
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          11
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          83,
+          99,
+          125,
+          127,
+          147,
+          1001
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          101
+        ],
+        "box": [
+          0,
+          14,
+          8,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          999
+        ],
+        "box": [
+          0,
+          14,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          97
+        ],
+        "box": [
+          2,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          19
+        ],
+        "box": [
+          3,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          145
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          11
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          81
+        ],
+        "box": [
+          9,
+          14,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          211,
+          997
+        ],
+        "box": [
+          10,
+          6,
+          14,
+          7
+        ]
+      }
+    ]
+  }
+}

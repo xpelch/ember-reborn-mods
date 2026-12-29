@@ -1,0 +1,19 @@
+{
+  "id": "timber-woods",
+  "source": {
+    "file": "maps/timber_woods.tmj",
+    "sha256": "2d9db6f1bed1a174c7951b9e5737d41efc0c2c26f64d834c6f048e7e49a093ac"
+  },
+  "name": {
+    "en": "TIMBER WOODS",
+    "fr": "BOIS DE COUPE"
+  },
+  "primary_tileset": "frontier-isle:tileset/timber-woods",
+  "secondary_tileset": "frontier-isle:tileset/timber-woods",
+  "weather": "shade",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-viridian-forest",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

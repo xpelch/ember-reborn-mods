@@ -1,0 +1,19 @@
+{
+  "id": "silph-day",
+  "source": {
+    "file": "maps/silph_day.tmj",
+    "sha256": "76de9d57305971b95b26f8508fb4e3589b3fb610d80fc5f260e554bd6c39cdc9"
+  },
+  "name": {
+    "en": "SILPH LAB (DAY)",
+    "fr": "LABO SYLPHE (JOUR)"
+  },
+  "primary_tileset": "rocket-heist:tileset/silph-day",
+  "secondary_tileset": "rocket-heist:tileset/silph-day",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-silph",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

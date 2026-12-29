@@ -1,0 +1,7610 @@
+[
+  {
+    "id": "first-day",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_respawn",
+        "map": "rocket-heist:map/hideout",
+        "x": 13,
+        "y": 5
+      },
+      {
+        "op": "give_pokemon",
+        "species": "voltorb",
+        "level": 22,
+        "box": 1,
+        "position": 1,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "rollout",
+          "light-screen"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "gloom",
+        "level": 22,
+        "box": 1,
+        "position": 2,
+        "moves": [
+          "cut",
+          "sleep-powder",
+          "acid",
+          "mega-drain"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "machop",
+        "level": 22,
+        "box": 1,
+        "position": 3,
+        "moves": [
+          "strength",
+          "karate-chop",
+          "low-kick",
+          "leer"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "arbok",
+        "level": 22,
+        "box": 1,
+        "position": 4,
+        "moves": [
+          "dig",
+          "screech",
+          "glare",
+          "bite"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "koffing",
+        "level": 22,
+        "box": 1,
+        "position": 5,
+        "moves": [
+          "smokescreen",
+          "sludge",
+          "tackle",
+          "poison-gas"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "haunter",
+        "level": 22,
+        "box": 1,
+        "position": 6,
+        "moves": [
+          "hypnosis",
+          "night-shade",
+          "lick",
+          "confuse-ray"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "drowzee",
+        "level": 22,
+        "box": 1,
+        "position": 7,
+        "moves": [
+          "hypnosis",
+          "confusion",
+          "headbutt",
+          "disable"
+        ]
+      },
+      {
+        "op": "give_pokemon",
+        "species": "meowth",
+        "level": 22,
+        "box": 1,
+        "position": 8,
+        "moves": [
+          "thief",
+          "screech",
+          "pay-day",
+          "bite"
+        ]
+      },
+      {
+        "op": "set_flag",
+        "flag": "intro-done"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIOVANNI: Welcome, {PLAYER}.\nPewter Museum is our first job.",
+          "fr": "GIOVANNI : Bienvenue, {PLAYER}.\nLe Musée d'Argenta d'abord."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Check the map table to visit\nthe museum by day first.",
+          "fr": "Va à la table des plans pour\nvisiter le musée de jour."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "heist-guide",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_var",
+        "var": "in-heist",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "g_night"
+      },
+      {
+        "op": "if_var",
+        "var": "in-day",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "g_day"
+      },
+      {
+        "op": "if_var",
+        "var": "has-loot",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "g_sell"
+      },
+      {
+        "op": "if_var",
+        "var": "jobs-done",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "g_boss"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "g_ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Scout by day at the table,\nthen pick 3 in the west pen.",
+          "fr": "BUT : Repère de jour à la table,\npuis choisis 3 à l'enclos."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Use the map table\nto scout or start a job!",
+          "fr": "BUT : Va à la table des plans\npour repérer ou lancer un coup !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_day"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Find the guard list,\nthe locks, and the back exit.",
+          "fr": "BUT : Trouve gardes, verrous\net la sortie arrière."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_night"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "g_esc"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Reach the vault quietly.\nUse POKéMON on guards and locks!",
+          "fr": "BUT : Rejoins le coffre.\nUtilise tes POKéMON sans bruit !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_esc"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Get out before 0 steps!\n{VAR:escape-steps} steps. {NAME:alarm}.",
+          "fr": "BUT : Sors avant 0 pas !\n{VAR:escape-steps} pas. {NAME:alarm}."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_sell"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: Sell {NAME:loot-held} to\nSilvio on the east side.",
+          "fr": "BUT : Vends {NAME:loot-held} à\nSilvio à droite pour ta paie."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "g_boss"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GOAL: All three jobs are done!\nTalk to Giovanni!",
+          "fr": "BUT : Les trois coups finis !\nVa voir Giovanni !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Check your notes?",
+          "fr": "Consulter tes notes ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Clues found",
+              "fr": "Indices trouvés"
+            },
+            "goto": "pg_clues"
+          },
+          {
+            "label": {
+              "en": "My team's tools",
+              "fr": "Outils de l'équipe"
+            },
+            "goto": "pg_tools"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "pg_clues"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CLUES: Pick a building to read\nyour saved notes.",
+          "fr": "INDICES : Choisis un bâtiment\npour relire tes notes."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "1. Pewter Museum",
+              "fr": "1. Musée Argenta"
+            },
+            "goto": "cl_p"
+          },
+          {
+            "label": {
+              "en": "2. Celadon Jewels",
+              "fr": "2. Bijoux Célado."
+            },
+            "goto": "cl_c"
+          },
+          {
+            "label": {
+              "en": "3. Silph Lab",
+              "fr": "3. Labo Sylphe"
+            },
+            "goto": "cl_s"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "cl_p"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "pg_clues"
+      },
+      {
+        "op": "label",
+        "name": "cl_c"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "pg_clues"
+      },
+      {
+        "op": "label",
+        "name": "cl_s"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "pg_clues"
+      },
+      {
+        "op": "label",
+        "name": "pg_tools"
+      },
+      {
+        "op": "call",
+        "script": "check-team-summary"
+      },
+      {
+        "op": "if_var",
+        "var": "chk-d",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "pg_tools_show"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "pg_tools_show"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "pg_tools_show"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guards:{NAME:chk-a} Lock:{NAME:chk-b}\nGrate:{NAME:chk-c} Tech:{NAME:chk-d}",
+          "fr": "Gardes:{NAME:chk-a} Verrou:{NAME:chk-b}\nGrille:{NAME:chk-c} Tech:{NAME:chk-d}"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "check-team-summary",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "chk-a",
+        "value": 1
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "sleep-powder"
+        },
+        "if_missing": "g_t2"
+      },
+      {
+        "op": "goto",
+        "label": "chk_lock"
+      },
+      {
+        "op": "label",
+        "name": "g_t2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "hypnosis"
+        },
+        "if_missing": "g_t3"
+      },
+      {
+        "op": "goto",
+        "label": "chk_lock"
+      },
+      {
+        "op": "label",
+        "name": "g_t3"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "screech"
+        },
+        "if_missing": "g_no"
+      },
+      {
+        "op": "goto",
+        "label": "chk_lock"
+      },
+      {
+        "op": "label",
+        "name": "g_no"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-a",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "chk_lock"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-b",
+        "value": 1
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "type": "electric"
+        },
+        "if_missing": "l_t2"
+      },
+      {
+        "op": "goto",
+        "label": "chk_grate"
+      },
+      {
+        "op": "label",
+        "name": "l_t2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "cut"
+        },
+        "if_missing": "l_no"
+      },
+      {
+        "op": "goto",
+        "label": "chk_grate"
+      },
+      {
+        "op": "label",
+        "name": "l_no"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-b",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "chk_grate"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-c",
+        "value": 1
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "strength"
+        },
+        "if_missing": "gr_t2"
+      },
+      {
+        "op": "goto",
+        "label": "chk_laser"
+      },
+      {
+        "op": "label",
+        "name": "gr_t2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "dig"
+        },
+        "if_missing": "gr_no"
+      },
+      {
+        "op": "goto",
+        "label": "chk_laser"
+      },
+      {
+        "op": "label",
+        "name": "gr_no"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-c",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "chk_laser"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 1
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "smokescreen"
+        },
+        "if_missing": "ls_t2"
+      },
+      {
+        "op": "goto",
+        "label": "chk_card"
+      },
+      {
+        "op": "label",
+        "name": "ls_t2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "type": "ghost"
+        },
+        "if_missing": "ls_no"
+      },
+      {
+        "op": "goto",
+        "label": "chk_card"
+      },
+      {
+        "op": "label",
+        "name": "ls_no"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "chk_card"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "type": "psychic"
+        },
+        "if_missing": "cd_t2"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cd_t2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "thief"
+        },
+        "if_missing": "cd_no"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cd_no"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "giovanni-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_var",
+        "var": "jobs-done",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "all_done"
+      },
+      {
+        "op": "party_size",
+        "var": "tmp-val"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "status"
+      },
+      {
+        "op": "box_count",
+        "box": 1,
+        "var": "tmp-check"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "status"
+      },
+      {
+        "op": "give_pokemon",
+        "species": "zubat",
+        "level": 20,
+        "moves": [
+          "screech",
+          "wing-attack",
+          "bite",
+          "confuse-ray"
+        ]
+      },
+      {
+        "op": "set_var",
+        "var": "team-size",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIOVANNI: Everyone caught? Take\nthis ZUBAT. Don't fail again.",
+          "fr": "GIOVANNI : Tous pris ? Prends ce\nNOSFERAPTI. Ne te rate plus."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "status"
+      },
+      {
+        "op": "if_var",
+        "var": "jobs-done",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "score"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIOVANNI: The map table is right\nbehind me. Visit by day first.",
+          "fr": "GIOVANNI : La table est derrière\nmoi. Repère d'abord de jour."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "score"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIOVANNI: {VAR:jobs-done}/3 jobs done.\nClean: {VAR:clean-jobs}. Lost: {VAR:crew-lost}.",
+          "fr": "GIOVANNI : {VAR:jobs-done}/3 coups.\nCalmes:{VAR:clean-jobs} Perdus:{VAR:crew-lost}"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "all_done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ending-seen"
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-obtain-badge",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GIOVANNI: All three targets hit!\nTotal cash: ${VAR:cash-earned}.",
+          "fr": "GIOVANNI : Les trois cibles !\nTotal gagné : {VAR:cash-earned} P."
+        }
+      },
+      {
+        "op": "if_var",
+        "var": "clean-jobs",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "rank_clean"
+      },
+      {
+        "op": "if_var",
+        "var": "crew-lost",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "rank_sharp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rank: LOUD ROOKIE. Noisy work,\nbut Kanto knows our name.",
+          "fr": "Rang : DÉBUTANT BRUYANT.\nBrouillon, mais ça a marché."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "rank_sharp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rank: SHADOW CAPTAIN! Whole\nteam safe, cool nerves.",
+          "fr": "Rang : CAPITAINE OMBRE !\nÉquipe intacte, sang-froid."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "rank_clean"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rank: MASTER THIEF! Three clean\njobs with zero alarms! Superb!",
+          "fr": "Rang : AS DU CAMBRIOLAGE !\nTrois coups sans alarme ! Bravo!"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "fence-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_var",
+        "var": "loot-held",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "sell_loot"
+      },
+      {
+        "op": "label",
+        "name": "shop_menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "SILVIO: You hold ${MONEY}.\nGear for your next job?",
+          "fr": "SILVIO : Tu as {MONEY} P.\nMatériel pour le coup ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Inside Tip ($2500)",
+              "fr": "Tuyau interne (2500 P)"
+            },
+            "goto": "info_tip"
+          },
+          {
+            "label": {
+              "en": "Smoke Ball ($3000)",
+              "fr": "Boule Fumée (3000 P)"
+            },
+            "goto": "info_smoke"
+          },
+          {
+            "label": {
+              "en": "Getaway Car ($4000)",
+              "fr": "Voiture fuite (4000 P)"
+            },
+            "goto": "info_car"
+          },
+          {
+            "label": {
+              "en": "Battle potions...",
+              "fr": "Potions combat..."
+            },
+            "goto": "do_meds"
+          },
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Partir"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "info_tip"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-tip",
+        "is_set": true,
+        "goto": "have_gear"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Reveals 1 clue on your next job.\nCosts $2500. Buy it?",
+          "fr": "Révèle 1 indice au prochain coup\nPrix : 2500 P. Acheter ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Buy ($2500)",
+              "fr": "Acheter (2500 P)"
+            },
+            "goto": "buy_tip"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "shop_menu"
+          }
+        ],
+        "cancel": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "buy_tip"
+      },
+      {
+        "op": "take_money",
+        "amount": 2500,
+        "if_missing": "no_cash"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "add_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-shop",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Inside Tip bought! It will print\n1 clue on your next job.",
+          "fr": "Tuyau acheté ! Il donnera\n1 indice au prochain coup."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "info_smoke"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-smoke",
+        "is_set": true,
+        "goto": "have_gear"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "First guard sight: no alarm!\nCosts $3000 (1 job). Buy it?",
+          "fr": "1er garde qui te voit : 0 alarme\nPrix : 3000 P (1 coup). Acheter?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Buy ($3000)",
+              "fr": "Acheter (3000 P)"
+            },
+            "goto": "buy_smoke"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "shop_menu"
+          }
+        ],
+        "cancel": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "buy_smoke"
+      },
+      {
+        "op": "take_money",
+        "amount": 3000,
+        "if_missing": "no_cash"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gear-smoke"
+      },
+      {
+        "op": "add_var",
+        "var": "gear-mask",
+        "value": 2
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-shop",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Smoke Ball bought! First guard\nsighting won't raise alarm.",
+          "fr": "Boule Fumée ! Le 1er garde\nqui te voit ne sonne rien."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "info_car"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-car",
+        "is_set": true,
+        "goto": "have_gear"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "+20 escape steps on next job.\nCosts $4000 (1 job). Buy it?",
+          "fr": "+20 pas pour fuir au prochain.\nPrix : 4000 P (1 coup). Acheter?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Buy ($4000)",
+              "fr": "Acheter (4000 P)"
+            },
+            "goto": "buy_car"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "shop_menu"
+          }
+        ],
+        "cancel": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "buy_car"
+      },
+      {
+        "op": "take_money",
+        "amount": 4000,
+        "if_missing": "no_cash"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gear-car"
+      },
+      {
+        "op": "add_var",
+        "var": "gear-mask",
+        "value": 4
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-shop",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Getaway Car ready! +20 escape\nsteps on your next job.",
+          "fr": "Voiture prête ! +20 pas pour\nfuir au prochain coup."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "do_meds"
+      },
+      {
+        "op": "open_shop",
+        "items": [
+          "super-potion",
+          "hyper-potion",
+          "full-heal",
+          "revive"
+        ]
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "have_gear"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SILVIO: Already set for your\nnext job!",
+          "fr": "SILVIO : Tu l'as déjà pour\nton prochain coup !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "no_cash"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SILVIO: Not enough money yet.\nBring me loot from a job first.",
+          "fr": "SILVIO : Pas assez d'argent.\nRapporte d'abord un butin."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "shop_menu"
+      },
+      {
+        "op": "label",
+        "name": "sell_loot"
+      },
+      {
+        "op": "call",
+        "script": "silvio-sell-loot"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "silvio-sell-loot",
+    "commands": [
+      {
+        "op": "give_money",
+        "var": "payout-pending"
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-obtain-item",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "extra-held",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "msg_extra"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SILVIO: Nice! ${VAR:payout-pending} for\nthe {NAME:loot-held}.",
+          "fr": "SILVIO : Super ! {VAR:payout-pending} P\npour : {NAME:loot-held}."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "mark_job"
+      },
+      {
+        "op": "label",
+        "name": "msg_extra"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SILVIO: ${VAR:payout-pending} total!\n(+${VAR:extra-pay} for {NAME:extra-held})",
+          "fr": "SILVIO : {VAR:payout-pending} P !\n(+{VAR:extra-pay} P : {NAME:extra-held})"
+        }
+      },
+      {
+        "op": "label",
+        "name": "mark_job"
+      },
+      {
+        "op": "if_var",
+        "var": "loot-held",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "fence_j1"
+      },
+      {
+        "op": "if_var",
+        "var": "loot-held",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "fence_j2"
+      },
+      {
+        "op": "goto",
+        "label": "fence_j3"
+      },
+      {
+        "op": "label",
+        "name": "fence_j1"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-fenced",
+        "is_set": true,
+        "goto": "clear_loot"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-fenced"
+      },
+      {
+        "op": "add_var",
+        "var": "jobs-done",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "clear_loot"
+      },
+      {
+        "op": "label",
+        "name": "fence_j2"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-fenced",
+        "is_set": true,
+        "goto": "clear_loot"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-fenced"
+      },
+      {
+        "op": "add_var",
+        "var": "jobs-done",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "clear_loot"
+      },
+      {
+        "op": "label",
+        "name": "fence_j3"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-fenced",
+        "is_set": true,
+        "goto": "clear_loot"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-fenced"
+      },
+      {
+        "op": "add_var",
+        "var": "jobs-done",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "clear_loot"
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "jobs-done",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "tell_boss"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "tell_boss"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SILVIO: All three jobs done!\nGo talk to Giovanni!",
+          "fr": "SILVIO : Les trois coups finis !\nVa voir Giovanni !"
+        }
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "crew-board-p1",
+    "commands": [
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 0
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "voltorb"
+        },
+        "if_missing": "nb_0"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "nb_0"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "gloom"
+        },
+        "if_missing": "nb_1"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "nb_1"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "machop"
+        },
+        "if_missing": "nb_2"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "nb_2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "arbok"
+        },
+        "if_missing": "nb_3"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 8
+      },
+      {
+        "op": "label",
+        "name": "nb_3"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "m_0"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m_1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m_2"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m_3"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m_4"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m_5"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m_6"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m_7"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m_8"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m_9"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m_10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m_11"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m_12"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 13,
+        "goto": "m_13"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 14,
+        "goto": "m_14"
+      },
+      {
+        "op": "goto",
+        "label": "m_15"
+      },
+      {
+        "op": "label",
+        "name": "m_0"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_1"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_2"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_3"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_4"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_5"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_6"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_7"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK  Dig+Cry",
+              "fr": "ARBOK  Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_8"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_9"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_10"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_11"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP  Grates",
+              "fr": "MACHOC  Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_12"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_13"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM  Cut+Sleep",
+              "fr": "ORTIDE  Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_14"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB  Locks",
+              "fr": "VOLTORBE  Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_15"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "VOLTORB [IN] Locks",
+              "fr": "VOLTORBE [IN] Serr."
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "GLOOM [IN] Cut+Sleep",
+              "fr": "ORTIDE [IN] Fil+Dodo"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "MACHOP [IN] Grates",
+              "fr": "MACHOC [IN] Grilles"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "ARBOK [IN] Dig+Cry",
+              "fr": "ARBOK [IN] Dig+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "Next page (5-8)",
+              "fr": "Page 2 (5-8)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "pick_0"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_1"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_2"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_3"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 4
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "swap_page"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "close"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 0
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "crew-board-p2",
+    "commands": [
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 0
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "koffing"
+        },
+        "if_missing": "nb_0"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "nb_0"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "haunter"
+        },
+        "if_missing": "nb_1"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "nb_1"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "drowzee"
+        },
+        "if_missing": "nb_2"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "nb_2"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "species": "meowth"
+        },
+        "if_missing": "nb_3"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 8
+      },
+      {
+        "op": "label",
+        "name": "nb_3"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "m_0"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m_1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m_2"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m_3"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m_4"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m_5"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m_6"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m_7"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m_8"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m_9"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m_10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m_11"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m_12"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 13,
+        "goto": "m_13"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 14,
+        "goto": "m_14"
+      },
+      {
+        "op": "goto",
+        "label": "m_15"
+      },
+      {
+        "op": "label",
+        "name": "m_0"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_1"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_2"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_3"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_4"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_5"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_6"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_7"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH  Card+Cry",
+              "fr": "MIAOUSS  Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_8"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_9"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_10"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_11"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE  Card+Slp",
+              "fr": "SOPORIFIK  Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_12"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_13"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER  Las+Slp",
+              "fr": "SPECTRUM  Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_14"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING  Lasers",
+              "fr": "SMOGO  Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "m_15"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CREW ({VAR:team-size}/3): Pick one\nto put in or out.",
+          "fr": "ÉQUIPE ({VAR:team-size}/3) :\nMets ou retire un POKéMON."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "KOFFING [IN] Lasers",
+              "fr": "SMOGO [IN] Lasers"
+            },
+            "goto": "pick_0"
+          },
+          {
+            "label": {
+              "en": "HAUNTER [IN] Las+Slp",
+              "fr": "SPECTRUM [IN] Las+Do"
+            },
+            "goto": "pick_1"
+          },
+          {
+            "label": {
+              "en": "DROWZEE [IN] Card+Slp",
+              "fr": "SOPORIFIK [IN] Badge"
+            },
+            "goto": "pick_2"
+          },
+          {
+            "label": {
+              "en": "MEOWTH [IN] Card+Cry",
+              "fr": "MIAOUSS [IN] Badg+Cri"
+            },
+            "goto": "pick_3"
+          },
+          {
+            "label": {
+              "en": "First page (1-4)",
+              "fr": "Page 1 (1-4)"
+            },
+            "goto": "swap_page"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close"
+          }
+        ],
+        "cancel": "close"
+      },
+      {
+        "op": "label",
+        "name": "pick_0"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 5
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_1"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 6
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_2"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 7
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "pick_3"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 8
+      },
+      {
+        "op": "call",
+        "script": "crew-toggle"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "swap_page"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "close"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 0
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "crew-board",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "label",
+        "name": "page1"
+      },
+      {
+        "op": "call",
+        "script": "crew-board-p1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "page1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "page2"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "page2"
+      },
+      {
+        "op": "call",
+        "script": "crew-board-p2"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "page1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "page2"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "crew-toggle",
+    "commands": [
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_boxed",
+        "box": 1,
+        "position_var": "tmp-val",
+        "goto": "add_mon"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "le",
+        "value": 1,
+        "goto": "keep_one"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "rm_1"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "rm_2"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "rm_3"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "rm_4"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "rm_5"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "rm_6"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "rm_7"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "rm_8"
+      },
+      {
+        "op": "goto",
+        "label": "missing"
+      },
+      {
+        "op": "label",
+        "name": "rm_1"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "voltorb"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_2"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "gloom"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_3"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "machop"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_4"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "arbok"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_5"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "koffing"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_6"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "haunter"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_7"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "drowzee"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "rm_8"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "species": "meowth"
+        },
+        "if_missing": "missing"
+      },
+      {
+        "op": "goto",
+        "label": "do_store"
+      },
+      {
+        "op": "label",
+        "name": "do_store"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position_var": "tmp-val",
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} returned to pen.",
+          "fr": "{BUFFER1} rentre à l'enclos."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "keep_one"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Keep at least 1 POKéMON.",
+          "fr": "Garde au moins 1 POKéMON."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "missing"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Caught by police earlier.",
+          "fr": "Pris par la police plus tôt."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "add_mon"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "lt",
+        "value": 3,
+        "goto": "take_it"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "label",
+        "name": "take_it"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position_var": "tmp-val",
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "copy_var",
+        "var": "tmp-slot",
+        "from": "team-size"
+      },
+      {
+        "op": "sub_var",
+        "var": "tmp-slot",
+        "value": 1
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} joined! ({VAR:team-size}/3)",
+          "fr": "{BUFFER1} rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "apply-inside-tip",
+    "commands": [
+      {
+        "op": "if_flag",
+        "flag": "gear-tip",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "tip_p"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "tip_c"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-route",
+        "is_set": false,
+        "goto": "s_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-lock",
+        "is_set": false,
+        "goto": "s_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": false,
+        "goto": "s_e"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "tip_p"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-route",
+        "is_set": false,
+        "goto": "p_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-lock",
+        "is_set": false,
+        "goto": "p_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-exit",
+        "is_set": false,
+        "goto": "p_e"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "tip_c"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-route",
+        "is_set": false,
+        "goto": "c_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-lock",
+        "is_set": false,
+        "goto": "c_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-exit",
+        "is_set": false,
+        "goto": "c_e"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "p_r"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Hall guard paces left & right.\nVault guard looks west!",
+          "fr": "Garde salle va gauche/droite.\nGarde coffre regarde l'ouest !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "p_l"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock on east gate,\nplus a heavy iron grate!",
+          "fr": "Serrure électrique à l'est,\net lourde grille au coffre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "p_e"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-p-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-pewter",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Back door propped open!\nFast way out tonight!",
+          "fr": "Porte arrière calée ouverte !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "c_r"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Floor guard paces up & down.\nVault guard only looks east!",
+          "fr": "Garde rayon va haut/bas.\nGarde coffre regarde l'est !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "c_l"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock, laser beams,\nand a heavy gold vault shutter!",
+          "fr": "Serrure électrique, lasers\net lourd volet en or !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "c_e"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-c-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-celadon",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Purple room chute unlatched!\nFast way out tonight!",
+          "fr": "Trappe salle violette libre !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "s_r"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-route"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "West & south guards pace up/down\nNorth guard looks west!",
+          "fr": "Gardes ouest/sud vont haut/bas.\nGarde nord regarde l'ouest !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "s_l"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-lock"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric blast door, lasers,\nand a keycard vault door!",
+          "fr": "Porte électrique, lasers\net porte à badge au coffre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "s_e"
+      },
+      {
+        "op": "set_flag",
+        "flag": "scout-s-exit"
+      },
+      {
+        "op": "add_var",
+        "var": "scout-silph",
+        "value": 1
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-tip"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Inside Tip! Clue saved.",
+          "fr": "Tuyau ! Indice noté."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "East elevator propped open!\nFast way out tonight!",
+          "fr": "Ascenseur est calé ouvert !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "read-clues-job",
+    "commands": [
+      {
+        "op": "label",
+        "name": "clue_menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "CLUE JOURNAL: Pick a note.",
+          "fr": "JOURNAL : Choisis un indice."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Guard patrols",
+              "fr": "Rondes des gardes"
+            },
+            "goto": "want_r"
+          },
+          {
+            "label": {
+              "en": "Locks & vault",
+              "fr": "Verrous & coffre"
+            },
+            "goto": "want_l"
+          },
+          {
+            "label": {
+              "en": "Back exit",
+              "fr": "Sortie arrière"
+            },
+            "goto": "want_e"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "want_r"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "p_r"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "c_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-route",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "West & south guards pace up/down\nNorth guard looks west!",
+          "fr": "Gardes ouest/sud vont haut/bas.\nGarde nord regarde l'ouest !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "p_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-route",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Hall guard paces left & right.\nVault guard looks west!",
+          "fr": "Garde salle va gauche/droite.\nGarde coffre regarde l'ouest !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "c_r"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-route",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Floor guard paces up & down.\nVault guard only looks east!",
+          "fr": "Garde rayon va haut/bas.\nGarde coffre regarde l'est !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "want_l"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "p_l"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "c_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-lock",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric blast door, lasers,\nand a keycard vault door!",
+          "fr": "Porte électrique, lasers\net porte à badge au coffre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "p_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-lock",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock on east gate,\nplus a heavy iron grate!",
+          "fr": "Serrure électrique à l'est,\net lourde grille au coffre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "c_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-lock",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Electric lock, laser beams,\nand a heavy gold vault shutter!",
+          "fr": "Serrure électrique, lasers\net lourd volet en or !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "want_e"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "p_e"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "c_e"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "East elevator propped open!\nFast way out tonight!",
+          "fr": "Ascenseur est calé ouvert !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "p_e"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-exit",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Back door propped open!\nFast way out tonight!",
+          "fr": "Porte arrière calée ouverte !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "c_e"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-exit",
+        "is_set": false,
+        "goto": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Purple room chute unlatched!\nFast way out tonight!",
+          "fr": "Trappe salle violette libre !\nSortie rapide pour ce soir !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "not_found"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Not scouted yet! Visit by day\nto find this clue.",
+          "fr": "Pas encore repéré ! Visite de\njour pour cet indice."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "clue_menu"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "clear-night-gear",
+    "commands": [
+      {
+        "op": "if_flag",
+        "flag": "gear-smoke",
+        "is_set": false,
+        "goto": "chk_car"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-smoke"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 2
+      },
+      {
+        "op": "label",
+        "name": "chk_car"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-car",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-car"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "pen-keeper-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Team healed ({VAR:team-size}/3)!\nTouch a POKéMON to take it.",
+          "fr": "Équipe soignée ({VAR:team-size}/3) !\nTouche un POKéMON au sol."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Put one back",
+              "fr": "Remettre un POKéMON"
+            },
+            "goto": "put_back"
+          },
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Partir"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "put_back"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "le",
+        "value": 1,
+        "goto": "need_one"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} returned to pen.",
+          "fr": "{BUFFER1} rentre à l'enclos."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "need_one"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Keep at least 1 POKéMON.\nTouch one on the floor to swap.",
+          "fr": "Garde au moins 1 POKéMON.\nTouche-en un au sol à échanger."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-store-slot",
+    "commands": [
+      {
+        "op": "label",
+        "name": "chk_1"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "voltorb"
+        },
+        "if_missing": "chk_2"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 1,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "voltorb"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_2"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "gloom"
+        },
+        "if_missing": "chk_3"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 2,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "gloom"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_3"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "machop"
+        },
+        "if_missing": "chk_4"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 3,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "machop"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_4"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "arbok"
+        },
+        "if_missing": "chk_5"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 4,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "arbok"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_5"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "koffing"
+        },
+        "if_missing": "chk_6"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 5,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "koffing"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_6"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "haunter"
+        },
+        "if_missing": "chk_7"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 6,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "haunter"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_7"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "drowzee"
+        },
+        "if_missing": "chk_8"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 7,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "drowzee"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_8"
+      },
+      {
+        "op": "find_pokemon",
+        "slot_var": "tmp-slot",
+        "where": {
+          "species": "meowth"
+        },
+        "if_missing": "chk_zubat"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 8,
+        "if_refused": "refused"
+      },
+      {
+        "op": "play_cry",
+        "species": "meowth"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "chk_zubat"
+      },
+      {
+        "op": "store_pokemon",
+        "slot_var": "tmp-slot",
+        "box": 1,
+        "position": 9,
+        "if_refused": "refused"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "refused"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Couldn't put that POKéMON back.",
+          "fr": "Impossible de le remettre."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-1",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "voltorb"
+      },
+      {
+        "op": "play_cry",
+        "species": "voltorb"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Opens electric locks quietly.\nTake VOLTORB? ({VAR:team-size}/3)",
+          "fr": "Ouvre les serrures sans bruit.\nPrendre VOLTORBE ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Opens electric locks quietly.\nTeam full (3/3). Swap one?",
+          "fr": "Ouvre les serrures sans bruit.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 1,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "VOLTORB joined! ({VAR:team-size}/3)",
+          "fr": "VOLTORBE rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-2",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "gloom"
+      },
+      {
+        "op": "play_cry",
+        "species": "gloom"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Cuts wires and sleeps guards.\nTake GLOOM? ({VAR:team-size}/3)",
+          "fr": "Coupe les fils, endort gardes.\nPrendre ORTIDE ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Cuts wires and sleeps guards.\nTeam full (3/3). Swap one?",
+          "fr": "Coupe les fils, endort gardes.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 2,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "GLOOM joined! ({VAR:team-size}/3)",
+          "fr": "ORTIDE rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-3",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "machop"
+      },
+      {
+        "op": "play_cry",
+        "species": "machop"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Lifts heavy grates & shutters.\nTake MACHOP? ({VAR:team-size}/3)",
+          "fr": "Soulève grilles et volets.\nPrendre MACHOC ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Lifts heavy grates & shutters.\nTeam full (3/3). Swap one?",
+          "fr": "Soulève grilles et volets.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 3,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "MACHOP joined! ({VAR:team-size}/3)",
+          "fr": "MACHOC rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-4",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "arbok"
+      },
+      {
+        "op": "play_cry",
+        "species": "arbok"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Digs grates and scares guards.\nTake ARBOK? ({VAR:team-size}/3)",
+          "fr": "Creuse et détourne les gardes.\nPrendre ARBOK ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Digs grates and scares guards.\nTeam full (3/3). Swap one?",
+          "fr": "Creuse et détourne les gardes.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 4,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ARBOK joined! ({VAR:team-size}/3)",
+          "fr": "ARBOK rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-5",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "koffing"
+      },
+      {
+        "op": "play_cry",
+        "species": "koffing"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Hides laser beams in smoke.\nTake KOFFING? ({VAR:team-size}/3)",
+          "fr": "Cache les lasers en fumée.\nPrendre SMOGO ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Hides laser beams in smoke.\nTeam full (3/3). Swap one?",
+          "fr": "Cache les lasers en fumée.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 5,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KOFFING joined! ({VAR:team-size}/3)",
+          "fr": "SMOGO rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-6",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "haunter"
+      },
+      {
+        "op": "play_cry",
+        "species": "haunter"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Passes lasers & sleeps guards.\nTake HAUNTER? ({VAR:team-size}/3)",
+          "fr": "Passe lasers et endort gardes.\nPrendre SPECTRUM ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Passes lasers & sleeps guards.\nTeam full (3/3). Swap one?",
+          "fr": "Passe lasers et endort gardes.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 6,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HAUNTER joined! ({VAR:team-size}/3)",
+          "fr": "SPECTRUM rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-7",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "drowzee"
+      },
+      {
+        "op": "play_cry",
+        "species": "drowzee"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Reads codes and sleeps guards.\nTake DROWZEE? ({VAR:team-size}/3)",
+          "fr": "Lit les codes, endort gardes.\nPrendre SOPORIFIK ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Reads codes and sleeps guards.\nTeam full (3/3). Swap one?",
+          "fr": "Lit les codes, endort gardes.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 7,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "DROWZEE joined! ({VAR:team-size}/3)",
+          "fr": "SOPORIFIK rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "pen-mon-8",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "show_picture",
+        "species": "meowth"
+      },
+      {
+        "op": "play_cry",
+        "species": "meowth"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Steals cards and scares guards.\nTake MEOWTH? ({VAR:team-size}/3)",
+          "fr": "Vole badges, détourne gardes.\nPrendre MIAOUSS ? ({VAR:team-size}/3)"
+        },
+        "yes": "do_take",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "ask_swap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Steals cards and scares guards.\nTeam full (3/3). Swap one?",
+          "fr": "Vole badges, détourne gardes.\nÉquipe pleine (3/3). Échanger ?"
+        },
+        "yes": "do_swap",
+        "no": "leave"
+      },
+      {
+        "op": "label",
+        "name": "do_swap"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "choose_pokemon",
+        "var": "tmp-slot",
+        "cancel": "done"
+      },
+      {
+        "op": "call",
+        "script": "pen-store-slot"
+      },
+      {
+        "op": "goto",
+        "label": "do_take_nopic"
+      },
+      {
+        "op": "label",
+        "name": "do_take"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "do_take_nopic"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position": 8,
+        "if_refused": "done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "MEOWTH joined! ({VAR:team-size}/3)",
+          "fr": "MIAOUSS rejoint ! ({VAR:team-size}/3)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "leave"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "planning-table",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_var",
+        "var": "loot-held",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "sell_first"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "MAP TABLE: Pick a building.",
+          "fr": "TABLE : Choisis un bâtiment."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "1. Pewter Museum",
+              "fr": "1. Musée Argenta"
+            },
+            "goto": "j1"
+          },
+          {
+            "label": {
+              "en": "2. Celadon Jewels",
+              "fr": "2. Bijoux Célado."
+            },
+            "goto": "j2"
+          },
+          {
+            "label": {
+              "en": "3. Silph Lab",
+              "fr": "3. Labo Sylphe"
+            },
+            "goto": "j3"
+          },
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Quitter"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "j1"
+      },
+      {
+        "op": "call",
+        "script": "plan-pewter"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "j2"
+      },
+      {
+        "op": "call",
+        "script": "plan-celadon"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "j3"
+      },
+      {
+        "op": "call",
+        "script": "plan-silph"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "sell_first"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Sell {NAME:loot-held} to Silvio on\nthe east side first!",
+          "fr": "Vends {NAME:loot-held} à Silvio\nà droite avant de repartir !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "plan-pewter",
+    "commands": [
+      {
+        "op": "call",
+        "script": "check-team-summary"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-exit",
+        "is_set": false,
+        "goto": "msk_g"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "msk_g"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-route",
+        "is_set": true,
+        "goto": "msk_l"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-a",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "msk_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-p-lock",
+        "is_set": true,
+        "goto": "show_ready"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-b",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-c",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "show_ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guards:{NAME:chk-a}  Lock:{NAME:chk-b}\nGrate:{NAME:chk-c}",
+          "fr": "Gardes:{NAME:chk-a} Verrou:{NAME:chk-b}\nGrille:{NAME:chk-c}"
+        }
+      },
+      {
+        "op": "label",
+        "name": "plan_menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Exit:{NAME:chk-exit} Gear:{NAME:gear-mask}\nWhat is the plan?",
+          "fr": "Sortie:{NAME:chk-exit} Kit:{NAME:gear-mask}\nQuel est le plan ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Visit by day (safe)",
+              "fr": "Visiter de jour (sûr)"
+            },
+            "goto": "go_day"
+          },
+          {
+            "label": {
+              "en": "Break in tonight",
+              "fr": "Y aller cette nuit"
+            },
+            "goto": "go_night"
+          },
+          {
+            "label": {
+              "en": "Read saved clues",
+              "fr": "Lire les indices"
+            },
+            "goto": "see_clues"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "see_clues"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "plan_menu"
+      },
+      {
+        "op": "label",
+        "name": "go_day"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 1
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/pewter-day",
+        "spawn": "rocket-heist:spawn/pewter-day-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "go_night"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_crew"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "active-job",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-guard1-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-guard1-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-guard2-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-guard2-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-lock-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-grate-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-loot-taken"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-extra-taken"
+      },
+      {
+        "op": "set_flag",
+        "flag": "p-officer-hide"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/pewter-night",
+        "spawn": "rocket-heist:spawn/pewter-night-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_crew"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Pick 1 to 3 POKéMON on the left\nbefore going at night!",
+          "fr": "Prends 1 à 3 POKéMON à gauche\navant d'y aller !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "plan-celadon",
+    "commands": [
+      {
+        "op": "call",
+        "script": "check-team-summary"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-exit",
+        "is_set": false,
+        "goto": "msk_g"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "msk_g"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-route",
+        "is_set": true,
+        "goto": "msk_l"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-a",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "msk_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-c-lock",
+        "is_set": true,
+        "goto": "show_ready"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-b",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-c",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "show_ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guards:{NAME:chk-a}  Lock:{NAME:chk-b}\nShutter:{NAME:chk-c} Laser:{NAME:chk-d}",
+          "fr": "Gardes:{NAME:chk-a} Verrou:{NAME:chk-b}\nVolet:{NAME:chk-c}  Laser:{NAME:chk-d}"
+        }
+      },
+      {
+        "op": "label",
+        "name": "plan_menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Exit:{NAME:chk-exit} Gear:{NAME:gear-mask}\nWhat is the plan?",
+          "fr": "Sortie:{NAME:chk-exit} Kit:{NAME:gear-mask}\nQuel est le plan ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Visit by day (safe)",
+              "fr": "Visiter de jour (sûr)"
+            },
+            "goto": "go_day"
+          },
+          {
+            "label": {
+              "en": "Break in tonight",
+              "fr": "Y aller cette nuit"
+            },
+            "goto": "go_night"
+          },
+          {
+            "label": {
+              "en": "Read saved clues",
+              "fr": "Lire les indices"
+            },
+            "goto": "see_clues"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "see_clues"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "plan_menu"
+      },
+      {
+        "op": "label",
+        "name": "go_day"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 2
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/celadon-day",
+        "spawn": "rocket-heist:spawn/celadon-day-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "go_night"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_crew"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "active-job",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-guard1-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-guard1-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-guard2-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-guard2-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-lock-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-laser-off"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-grate-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-loot-taken"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-extra-taken"
+      },
+      {
+        "op": "set_flag",
+        "flag": "c-officer-hide"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/celadon-night",
+        "spawn": "rocket-heist:spawn/celadon-night-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_crew"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Pick 1 to 3 POKéMON on the left\nbefore going at night!",
+          "fr": "Prends 1 à 3 POKéMON à gauche\navant d'y aller !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "plan-silph",
+    "commands": [
+      {
+        "op": "call",
+        "script": "check-team-summary"
+      },
+      {
+        "op": "copy_var",
+        "var": "chk-c",
+        "from": "chk-d"
+      },
+      {
+        "op": "copy_var",
+        "var": "chk-d",
+        "from": "tmp-check"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": false,
+        "goto": "msk_g"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-exit",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "msk_g"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-route",
+        "is_set": true,
+        "goto": "msk_l"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-a",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "msk_l"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-lock",
+        "is_set": true,
+        "goto": "show_ready"
+      },
+      {
+        "op": "set_var",
+        "var": "chk-b",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-c",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "chk-d",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "show_ready"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guards:{NAME:chk-a}  Lock:{NAME:chk-b}\nLaser:{NAME:chk-c}   Card:{NAME:chk-d}",
+          "fr": "Gardes:{NAME:chk-a} Porte:{NAME:chk-b}\nLaser:{NAME:chk-c}  Badge:{NAME:chk-d}"
+        }
+      },
+      {
+        "op": "label",
+        "name": "plan_menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Exit:{NAME:chk-exit} Gear:{NAME:gear-mask}\nWhat is the plan?",
+          "fr": "Sortie:{NAME:chk-exit} Kit:{NAME:gear-mask}\nQuel est le plan ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Visit by day (safe)",
+              "fr": "Visiter de jour (sûr)"
+            },
+            "goto": "go_day"
+          },
+          {
+            "label": {
+              "en": "Break in tonight",
+              "fr": "Y aller cette nuit"
+            },
+            "goto": "go_night"
+          },
+          {
+            "label": {
+              "en": "Read saved clues",
+              "fr": "Lire les indices"
+            },
+            "goto": "see_clues"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "see_clues"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "read-clues-job"
+      },
+      {
+        "op": "goto",
+        "label": "plan_menu"
+      },
+      {
+        "op": "label",
+        "name": "go_day"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 3
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/silph-day",
+        "spawn": "rocket-heist:spawn/silph-day-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "go_night"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "if_var",
+        "var": "team-size",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_crew"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-val",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "apply-inside-tip"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "active-job",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard1-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard1-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard2-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard2-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard3-blind"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-guard3-hide"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-lock-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-laser-off"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-terminal-open"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-loot-taken"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-extra-taken"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-officer-hide"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/silph-night",
+        "spawn": "rocket-heist:spawn/silph-night-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_crew"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Pick 1 to 3 POKéMON on the left\nbefore going at night!",
+          "fr": "Prends 1 à 3 POKéMON à gauche\navant d'y aller !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hideout-door-sign",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Use the big map table inside\nto head out on a job.",
+          "fr": "Utilise la grande table ici\npour partir en mission."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "hideout-bust-return",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

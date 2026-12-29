@@ -1,0 +1,502 @@
+[
+  {
+    "id": "pewter-guard",
+    "map": "rocket-heist:map/security-roster",
+    "x": 1,
+    "y": 2,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-65",
+    "name": "GUARD",
+    "music": "intense",
+    "party": [
+      {
+        "species": "growlithe",
+        "level": 19,
+        "moves": [
+          "ember",
+          "bite",
+          "leer",
+          "roar"
+        ]
+      },
+      {
+        "species": "machop",
+        "level": 19,
+        "moves": [
+          "karate-chop",
+          "low-kick",
+          "leer",
+          "focus-energy"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Stop! Hands off the fossils!",
+        "fr": "Halte ! Lâche ces fossiles !"
+      },
+      "defeat": {
+        "en": "Ugh... Backup will be here!",
+        "fr": "Aie... Les renforts arrivent !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "pewter-lock-sec",
+    "map": "rocket-heist:map/security-roster",
+    "x": 3,
+    "y": 2,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/worker-m",
+    "class": "pokemon:trainer-class/class-68",
+    "name": "WATCHDOG",
+    "music": "intense",
+    "party": [
+      {
+        "species": "magnemite",
+        "level": 19,
+        "moves": [
+          "thunder-shock",
+          "sonic-boom",
+          "thunder-wave",
+          "tackle"
+        ]
+      },
+      {
+        "species": "voltorb",
+        "level": 19,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "screech",
+          "tackle"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Lock alarm! Guard units out!",
+        "fr": "Alarme serrure ! Unités dehors !"
+      },
+      "defeat": {
+        "en": "Lock circuits fried!",
+        "fr": "Circuits grillés !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "pewter-officer",
+    "map": "rocket-heist:map/security-roster",
+    "x": 5,
+    "y": 2,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "OFFICER",
+    "music": "intense",
+    "party": [
+      {
+        "species": "growlithe",
+        "level": 21,
+        "moves": [
+          "flame-wheel",
+          "bite",
+          "leer",
+          "take-down"
+        ]
+      },
+      {
+        "species": "poliwhirl",
+        "level": 21,
+        "moves": [
+          "water-gun",
+          "water-pulse",
+          "hypnosis",
+          "double-slap"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Doors locked! Drop the fossil!",
+        "fr": "Sortie bloquée ! Lâche ça !"
+      },
+      "defeat": {
+        "en": "No... They broke through!",
+        "fr": "Non... Ils ont forcé la voie !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "celadon-guard",
+    "map": "rocket-heist:map/security-roster",
+    "x": 7,
+    "y": 2,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-80",
+    "name": "GUARD",
+    "music": "intense",
+    "party": [
+      {
+        "species": "growlithe",
+        "level": 21,
+        "moves": [
+          "flame-wheel",
+          "bite",
+          "roar",
+          "take-down"
+        ]
+      },
+      {
+        "species": "persian",
+        "level": 21,
+        "moves": [
+          "bite",
+          "faint-attack",
+          "screech",
+          "scratch"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Thief at the jewel counter!",
+        "fr": "Voleur au rayon bijoux !"
+      },
+      "defeat": {
+        "en": "Watch the vault! They're fast!",
+        "fr": "Alerte au coffre ! Trop rapide !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "celadon-lock-sec",
+    "map": "rocket-heist:map/security-roster",
+    "x": 9,
+    "y": 2,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/worker-m",
+    "class": "pokemon:trainer-class/class-68",
+    "name": "SECURITY",
+    "music": "intense",
+    "party": [
+      {
+        "species": "magnemite",
+        "level": 21,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "supersonic",
+          "tackle"
+        ]
+      },
+      {
+        "species": "porygon",
+        "level": 21,
+        "moves": [
+          "psybeam",
+          "tackle",
+          "recover",
+          "sharpen"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Office lock tripped!",
+        "fr": "Alarme au bureau !"
+      },
+      "defeat": {
+        "en": "Lock defense... beaten.",
+        "fr": "Défense... neutralisée."
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "celadon-laser-sec",
+    "map": "rocket-heist:map/security-roster",
+    "x": 1,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/scientist",
+    "class": "pokemon:trainer-class/class-82",
+    "name": "TECH",
+    "music": "intense",
+    "party": [
+      {
+        "species": "kadabra",
+        "level": 21,
+        "moves": [
+          "confusion",
+          "psybeam",
+          "disable",
+          "recover"
+        ]
+      },
+      {
+        "species": "electrode",
+        "level": 21,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "rollout",
+          "screech"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Laser tripped! Don't move!",
+        "fr": "Laser coupé ! Ne bouge plus !"
+      },
+      "defeat": {
+        "en": "Lasers down! Call the police!",
+        "fr": "Lasers éteints ! Appelez !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "celadon-officer",
+    "map": "rocket-heist:map/security-roster",
+    "x": 3,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "CAPTAIN",
+    "music": "intense",
+    "party": [
+      {
+        "species": "growlithe",
+        "level": 22,
+        "moves": [
+          "flame-wheel",
+          "bite",
+          "take-down",
+          "roar"
+        ]
+      },
+      {
+        "species": "primeape",
+        "level": 22,
+        "moves": [
+          "karate-chop",
+          "low-kick",
+          "seismic-toss",
+          "leer"
+        ]
+      },
+      {
+        "species": "poliwhirl",
+        "level": 22,
+        "moves": [
+          "water-pulse",
+          "hypnosis",
+          "body-slam",
+          "water-gun"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Celadon Police! You're caught!",
+        "fr": "Police ! Tu es pris !"
+      },
+      "defeat": {
+        "en": "How did they slip past us?!",
+        "fr": "Comment ont-ils pu passer ?!"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "silph-guard",
+    "map": "rocket-heist:map/security-roster",
+    "x": 5,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-82",
+    "name": "SILPH SEC",
+    "music": "intense",
+    "party": [
+      {
+        "species": "magneton",
+        "level": 23,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "thunder-wave",
+          "supersonic"
+        ]
+      },
+      {
+        "species": "machoke",
+        "level": 23,
+        "moves": [
+          "karate-chop",
+          "low-kick",
+          "revenge",
+          "leer"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Silph security! Freeze!",
+        "fr": "Sécurité Sylphe ! Halte !"
+      },
+      "defeat": {
+        "en": "Ring the bells! They got past!",
+        "fr": "Sonnez l'alarme ! Ils passent !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "silph-tech-sec",
+    "map": "rocket-heist:map/security-roster",
+    "x": 7,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/scientist",
+    "class": "pokemon:trainer-class/class-82",
+    "name": "CHIEF",
+    "music": "intense",
+    "party": [
+      {
+        "species": "porygon",
+        "level": 23,
+        "moves": [
+          "psybeam",
+          "tri-attack",
+          "recover",
+          "agility"
+        ]
+      },
+      {
+        "species": "kadabra",
+        "level": 23,
+        "moves": [
+          "psybeam",
+          "confusion",
+          "reflect",
+          "recover"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Vault alarm! Guard the lab!",
+        "fr": "Alarme ! Défendez le labo !"
+      },
+      "defeat": {
+        "en": "The vault door... it's open!",
+        "fr": "Le coffre... est ouvert !"
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  },
+  {
+    "id": "silph-officer",
+    "map": "rocket-heist:map/security-roster",
+    "x": 9,
+    "y": 4,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/policeman",
+    "class": "pokemon:trainer-class/class-86",
+    "name": "CHIEF",
+    "music": "intense",
+    "party": [
+      {
+        "species": "growlithe",
+        "level": 23,
+        "moves": [
+          "flame-wheel",
+          "bite",
+          "take-down",
+          "roar"
+        ]
+      },
+      {
+        "species": "magneton",
+        "level": 23,
+        "moves": [
+          "spark",
+          "sonic-boom",
+          "thunder-wave",
+          "tri-attack"
+        ]
+      },
+      {
+        "species": "hitmonchan",
+        "level": 24,
+        "moves": [
+          "mach-punch",
+          "comet-punch",
+          "pursuit",
+          "agility"
+        ]
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Police Chief! Hand it over!",
+        "fr": "Chef Police ! Rends ça !"
+      },
+      "defeat": {
+        "en": "Team Rocket got clean away...",
+        "fr": "La Team Rocket nous a échappé..."
+      },
+      "after": {
+        "en": "Stand down.",
+        "fr": "Reste au sol."
+      }
+    }
+  }
+]

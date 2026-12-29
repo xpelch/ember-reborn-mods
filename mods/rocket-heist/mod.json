@@ -1,0 +1,2149 @@
+{
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "rocket-heist",
+    "version": "0.1.0",
+    "name": {
+      "en": "Rocket Heist (Beta)",
+      "fr": "Casse Rocket (Bêta)"
+    },
+    "description": {
+      "en": "You are in Team Rocket. Visit Pewter Museum, Celadon Jewels and Silph Lab by day, pick 3 of 8 POKéMON on the pen floor as tools, sneak past guards at night and escape before steps run out.",
+      "fr": "Tu es dans la Team Rocket. Visite le Musée d'Argenta, Céladopole et Sylphe de jour, choisis 3 POKéMON sur 8 au sol, déjoue les gardes la nuit et sors avant la fin des pas."
+    },
+    "authors": [
+      "Ember Reborn Studio"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "gameplay_rules": {
+    "indoor_running": true
+  },
+  "flags": [
+    "intro-done",
+    "ending-seen",
+    "job1-done",
+    "job2-done",
+    "job3-done",
+    "job1-fenced",
+    "job2-fenced",
+    "job3-fenced",
+    "job1-clean",
+    "job2-clean",
+    "job3-clean",
+    "job1-extra-paid",
+    "job2-extra-paid",
+    "job3-extra-paid",
+    "scout-p-route",
+    "scout-p-lock",
+    "scout-p-exit",
+    "scout-c-route",
+    "scout-c-lock",
+    "scout-c-exit",
+    "scout-s-route",
+    "scout-s-lock",
+    "scout-s-exit",
+    "first-sight-warned",
+    "back-locked",
+    "exit-fought",
+    "gear-tip",
+    "gear-smoke",
+    "gear-car",
+    "p-guard1-blind",
+    "p-guard1-hide",
+    "p-guard2-blind",
+    "p-guard2-hide",
+    "p-lock-open",
+    "p-grate-open",
+    "p-loot-taken",
+    "p-extra-taken",
+    "p-officer-hide",
+    "c-guard1-blind",
+    "c-guard1-hide",
+    "c-guard2-blind",
+    "c-guard2-hide",
+    "c-lock-open",
+    "c-laser-off",
+    "c-grate-open",
+    "c-loot-taken",
+    "c-extra-taken",
+    "c-officer-hide",
+    "s-guard1-blind",
+    "s-guard1-hide",
+    "s-guard2-blind",
+    "s-guard2-hide",
+    "s-guard3-blind",
+    "s-guard3-hide",
+    "s-lock-open",
+    "s-laser-off",
+    "s-terminal-open",
+    "s-loot-taken",
+    "s-extra-taken",
+    "s-officer-hide"
+  ],
+  "variables": [
+    {
+      "id": "in-heist",
+      "digits": 1
+    },
+    {
+      "id": "in-day",
+      "digits": 1
+    },
+    {
+      "id": "active-job",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Pewter Museum",
+          "fr": "Musée Argenta"
+        },
+        {
+          "en": "Celadon Jewels",
+          "fr": "Bijoux Célado."
+        },
+        {
+          "en": "Silph Lab",
+          "fr": "Labo Sylphe"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "alarm",
+      "labels": [
+        {
+          "en": "Quiet",
+          "fr": "Calme"
+        },
+        {
+          "en": "Alert",
+          "fr": "Alerte"
+        },
+        {
+          "en": "High",
+          "fr": "Haute"
+        },
+        {
+          "en": "Locked!",
+          "fr": "Bloqué !"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "escape-steps",
+      "digits": 2
+    },
+    {
+      "id": "back-lock-steps",
+      "digits": 2
+    },
+    {
+      "id": "step-tick",
+      "digits": 1
+    },
+    {
+      "id": "loot-held",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Old Amber",
+          "fr": "Vieil Ambre"
+        },
+        {
+          "en": "Crown Ruby",
+          "fr": "Rubis Royal"
+        },
+        {
+          "en": "Prototype",
+          "fr": "Prototype"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "extra-held",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Moon Fossil",
+          "fr": "Fossile Lune"
+        },
+        {
+          "en": "Sapphire",
+          "fr": "Saphir"
+        },
+        {
+          "en": "Master Ball",
+          "fr": "Master Ball"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "extra-pay",
+      "digits": 4
+    },
+    {
+      "id": "has-loot",
+      "digits": 1
+    },
+    {
+      "id": "escape-active",
+      "digits": 1
+    },
+    {
+      "id": "late-escape",
+      "digits": 1
+    },
+    "payout-pending",
+    {
+      "id": "jobs-done",
+      "digits": 1
+    },
+    {
+      "id": "clean-jobs",
+      "digits": 1
+    },
+    {
+      "id": "crew-lost",
+      "digits": 1
+    },
+    "cash-earned",
+    {
+      "id": "team-size",
+      "digits": 1
+    },
+    {
+      "id": "gear-mask",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Tip",
+          "fr": "Tuyau"
+        },
+        {
+          "en": "Smoke",
+          "fr": "Fumée"
+        },
+        {
+          "en": "Tip+Smoke",
+          "fr": "Tuyau+Fumée"
+        },
+        {
+          "en": "Car",
+          "fr": "Voiture"
+        },
+        {
+          "en": "Tip+Car",
+          "fr": "Tuyau+Voit."
+        },
+        {
+          "en": "Smoke+Car",
+          "fr": "Fumée+Voit."
+        },
+        {
+          "en": "All 3",
+          "fr": "Les 3"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "scout-pewter",
+      "digits": 1
+    },
+    {
+      "id": "scout-celadon",
+      "digits": 1
+    },
+    {
+      "id": "scout-silph",
+      "digits": 1
+    },
+    {
+      "id": "lesson-guard-done",
+      "digits": 1
+    },
+    {
+      "id": "lesson-lock-done",
+      "digits": 1
+    },
+    {
+      "id": "lesson-grate-done",
+      "digits": 1
+    },
+    {
+      "id": "chk-a",
+      "labels": [
+        {
+          "en": "???",
+          "fr": "???"
+        },
+        {
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "en": "NO",
+          "fr": "NON"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "chk-b",
+      "labels": [
+        {
+          "en": "???",
+          "fr": "???"
+        },
+        {
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "en": "NO",
+          "fr": "NON"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "chk-c",
+      "labels": [
+        {
+          "en": "???",
+          "fr": "???"
+        },
+        {
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "en": "NO",
+          "fr": "NON"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "chk-d",
+      "labels": [
+        {
+          "en": "???",
+          "fr": "???"
+        },
+        {
+          "en": "OK",
+          "fr": "OK"
+        },
+        {
+          "en": "NO",
+          "fr": "NON"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "chk-exit",
+      "labels": [
+        {
+          "en": "Locked",
+          "fr": "Fermée"
+        },
+        {
+          "en": "Open",
+          "fr": "Ouverte"
+        }
+      ],
+      "digits": 1
+    },
+    {
+      "id": "tmp-slot",
+      "digits": 1
+    },
+    {
+      "id": "tmp-val",
+      "digits": 2
+    },
+    {
+      "id": "tmp-check",
+      "digits": 2
+    }
+  ],
+  "mode": {
+    "title": {
+      "en": "Rocket Heist (Beta)",
+      "fr": "Casse Rocket (Bêta)"
+    },
+    "start": {
+      "map": "rocket-heist:map/hideout",
+      "x": 13,
+      "y": 5,
+      "facing": "east",
+      "script": "first-day",
+      "money": 500
+    },
+    "guide": {
+      "label": {
+        "en": "PLAN",
+        "fr": "PLAN"
+      },
+      "script": "heist-guide"
+    }
+  },
+  "hud": [
+    {
+      "id": "g-p-esc-side",
+      "line": 1,
+      "text": {
+        "en": "Run to the back door!",
+        "fr": "Cours à la porte arrière !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 1
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        },
+        {
+          "flag": "scout-p-exit"
+        }
+      ]
+    },
+    {
+      "id": "g-p-esc-main",
+      "line": 1,
+      "text": {
+        "en": "Run to the front door!",
+        "fr": "Cours à la porte d'entrée !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 1
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-c-esc-side",
+      "line": 1,
+      "text": {
+        "en": "Run to chute (purple room)!",
+        "fr": "Cours à la trappe violette !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        },
+        {
+          "flag": "scout-c-exit"
+        }
+      ]
+    },
+    {
+      "id": "g-c-esc-main",
+      "line": 1,
+      "text": {
+        "en": "Run to the front exit!",
+        "fr": "Cours à la sortie à l'est !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-s-esc-side",
+      "line": 1,
+      "text": {
+        "en": "Run to the east elevator!",
+        "fr": "Cours à l'ascenseur est !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        },
+        {
+          "flag": "scout-s-exit"
+        }
+      ]
+    },
+    {
+      "id": "g-s-esc-main",
+      "line": 1,
+      "text": {
+        "en": "Run to the west elevator!",
+        "fr": "Cours à l'ascenseur ouest !"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-p-lock",
+      "line": 1,
+      "text": {
+        "en": "Open the east archive lock",
+        "fr": "Ouvre la serrure à l'est"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 1
+        },
+        {
+          "flag": "p-lock-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-p-grate",
+      "line": 1,
+      "text": {
+        "en": "Pass the north iron grate",
+        "fr": "Passe la grille au nord"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 1
+        },
+        {
+          "flag": "p-grate-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-p-loot",
+      "line": 1,
+      "text": {
+        "en": "Take the Old Amber fossil",
+        "fr": "Prends le Vieil Ambre"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-c-lock",
+      "line": 1,
+      "text": {
+        "en": "Open the purple room gate",
+        "fr": "Ouvre la salle violette"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        },
+        {
+          "flag": "c-lock-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-c-laser",
+      "line": 1,
+      "text": {
+        "en": "Get past the laser beams",
+        "fr": "Passe les faisceaux laser"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        },
+        {
+          "flag": "c-laser-off",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-c-grate",
+      "line": 1,
+      "text": {
+        "en": "Open the gold vault door",
+        "fr": "Ouvre le volet du coffre"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        },
+        {
+          "flag": "c-grate-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-c-loot",
+      "line": 1,
+      "text": {
+        "en": "Take the Crown Ruby",
+        "fr": "Prends le Rubis Royal"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "g-s-lock",
+      "line": 1,
+      "text": {
+        "en": "Open the south blast door",
+        "fr": "Ouvre la porte au sud"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        },
+        {
+          "flag": "s-lock-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-s-laser",
+      "line": 1,
+      "text": {
+        "en": "Get past the east lasers",
+        "fr": "Passe les lasers à l'est"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        },
+        {
+          "flag": "s-laser-off",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-s-term",
+      "line": 1,
+      "text": {
+        "en": "Open the north vault door",
+        "fr": "Ouvre le sas au nord"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        },
+        {
+          "flag": "s-terminal-open",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-s-loot",
+      "line": 1,
+      "text": {
+        "en": "Take the Lab Prototype",
+        "fr": "Prends le Prototype"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "active-job",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "g-pd-1",
+      "line": 1,
+      "text": {
+        "en": "Guard list: west wing desk",
+        "fr": "Liste gardes : bureau ouest"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 1
+        },
+        {
+          "flag": "scout-p-route",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-pd-2",
+      "line": 1,
+      "text": {
+        "en": "Check keypad by east gate",
+        "fr": "Vois le boîtier à l'est"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 1
+        },
+        {
+          "flag": "scout-p-lock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-pd-3",
+      "line": 1,
+      "text": {
+        "en": "Prop open north-east door",
+        "fr": "Cale la porte au nord-est"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 1
+        },
+        {
+          "flag": "scout-p-exit",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-pd-4",
+      "line": 1,
+      "text": {
+        "en": "Leave by the front door",
+        "fr": "Sors par la porte d'entrée"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-cd-1",
+      "line": 1,
+      "text": {
+        "en": "Guard list: south mall desk",
+        "fr": "Liste : comptoir au sud"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 2
+        },
+        {
+          "flag": "scout-c-route",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-cd-2",
+      "line": 1,
+      "text": {
+        "en": "Check keypad by purple room",
+        "fr": "Boîtier : salle violette"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 2
+        },
+        {
+          "flag": "scout-c-lock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-cd-3",
+      "line": 1,
+      "text": {
+        "en": "Open chute in purple room",
+        "fr": "Trappe en salle violette"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 2
+        },
+        {
+          "flag": "scout-c-exit",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-cd-4",
+      "line": 1,
+      "text": {
+        "en": "Leave by the east exit",
+        "fr": "Sors par la sortie à l'est"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "g-sd-1",
+      "line": 1,
+      "text": {
+        "en": "Guard list: west entry desk",
+        "fr": "Liste : bureau d'entrée"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 3
+        },
+        {
+          "flag": "scout-s-route",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-sd-2",
+      "line": 1,
+      "text": {
+        "en": "Check middle vault keycard",
+        "fr": "Vois le badge du coffre"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 3
+        },
+        {
+          "flag": "scout-s-lock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-sd-3",
+      "line": 1,
+      "text": {
+        "en": "Prop open the east elevator",
+        "fr": "Cale l'ascenseur à l'est"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 3
+        },
+        {
+          "flag": "scout-s-exit",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "g-sd-4",
+      "line": 1,
+      "text": {
+        "en": "Leave by the west elevator",
+        "fr": "Sors par l'ascenseur ouest"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "g-h-sell",
+      "line": 1,
+      "text": {
+        "en": "Sell loot to Silvio (east)",
+        "fr": "Vends le butin à droite"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "has-loot",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-h-boss",
+      "line": 1,
+      "text": {
+        "en": "Talk to Giovanni",
+        "fr": "Parle à Giovanni"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "at_least": 3
+        }
+      ]
+    },
+    {
+      "id": "g-h-j1-day",
+      "line": 1,
+      "text": {
+        "en": "Check the map table",
+        "fr": "Va à la table des plans"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 0
+        },
+        {
+          "var": "scout-pewter",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "g-h-pick",
+      "line": 1,
+      "text": {
+        "en": "Pick 3 POKéMON (board/pen)",
+        "fr": "Choisis 3 POKéMON (tableau)"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "team-size",
+          "at_most": 2
+        }
+      ]
+    },
+    {
+      "id": "g-h-j1-go",
+      "line": 1,
+      "text": {
+        "en": "Start Pewter at map table",
+        "fr": "Lance Argenta à la table"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "g-h-j2-day",
+      "line": 1,
+      "text": {
+        "en": "Scout Celadon at map table",
+        "fr": "Repère Céladopole (table)"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 1
+        },
+        {
+          "var": "scout-celadon",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "g-h-j2-go",
+      "line": 1,
+      "text": {
+        "en": "Start Celadon at map table",
+        "fr": "Lance Céladopole (table)"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "g-h-j3-day",
+      "line": 1,
+      "text": {
+        "en": "Scout Silph at map table",
+        "fr": "Repère Sylphe à la table"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 2
+        },
+        {
+          "var": "scout-silph",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "g-h-j3-go",
+      "line": 1,
+      "text": {
+        "en": "Start Silph at map table",
+        "fr": "Lance Sylphe à la table"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        },
+        {
+          "var": "in-day",
+          "equals": 0
+        },
+        {
+          "var": "jobs-done",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "s-night-esc",
+      "line": 2,
+      "text": {
+        "en": "Steps: {VAR:escape-steps}  Alarm: {NAME:alarm}",
+        "fr": "Pas: {VAR:escape-steps}  Alarme: {NAME:alarm}"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        },
+        {
+          "var": "escape-active",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "s-night-stl",
+      "line": 2,
+      "text": {
+        "en": "Alarm: {NAME:alarm}  No loot",
+        "fr": "Alarme : {NAME:alarm}  Vide"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "s-day-p",
+      "line": 2,
+      "text": {
+        "en": "Clues found: {VAR:scout-pewter}/3",
+        "fr": "Indices : {VAR:scout-pewter}/3"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "s-day-c",
+      "line": 2,
+      "text": {
+        "en": "Clues found: {VAR:scout-celadon}/3",
+        "fr": "Indices : {VAR:scout-celadon}/3"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "s-day-s",
+      "line": 2,
+      "text": {
+        "en": "Clues found: {VAR:scout-silph}/3",
+        "fr": "Indices : {VAR:scout-silph}/3"
+      },
+      "when": [
+        {
+          "var": "in-day",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "s-hide-loot",
+      "line": 2,
+      "text": {
+        "en": "Loot: {NAME:loot-held}",
+        "fr": "Butin : {NAME:loot-held}"
+      },
+      "when": [
+        {
+          "var": "has-loot",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "s-hide-base",
+      "line": 2,
+      "text": {
+        "en": "Jobs {VAR:jobs-done}/3  Team {VAR:team-size}/3",
+        "fr": "Coups {VAR:jobs-done}/3  Équipe {VAR:team-size}/3"
+      },
+      "when": [
+        {
+          "var": "in-heist",
+          "equals": 0
+        }
+      ]
+    }
+  ],
+  "hd_look": {
+    "tiles": [
+      {
+        "kind": "lamp",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          17
+        ],
+        "box": [
+          4,
+          14,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          40,
+          44
+        ],
+        "box": [
+          5,
+          0,
+          12,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          38
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          37
+        ],
+        "box": [
+          0,
+          2,
+          13,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          16
+        ],
+        "box": [
+          2,
+          14,
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          36
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          15
+        ],
+        "box": [
+          10,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          130,
+          136
+        ],
+        "box": [
+          0,
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          128
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          114,
+          119
+        ],
+        "box": [
+          0,
+          9,
+          1,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          113
+        ],
+        "box": [
+          0,
+          9,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          126,
+          135
+        ],
+        "box": [
+          15,
+          0,
+          16,
+          7
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/celadon-day",
+        "tiles": [
+          112,
+          118
+        ],
+        "box": [
+          15,
+          9,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          42,
+          46
+        ],
+        "box": [
+          5,
+          0,
+          12,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          40
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          39
+        ],
+        "box": [
+          0,
+          2,
+          13,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          118
+        ],
+        "box": [
+          1,
+          4,
+          14,
+          12
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          92
+        ],
+        "box": [
+          1,
+          6,
+          14,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          16
+        ],
+        "box": [
+          2,
+          14,
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          17,
+          19
+        ],
+        "box": [
+          3,
+          8,
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          38
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/celadon-night",
+        "tiles": [
+          15
+        ],
+        "box": [
+          10,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          26
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          25
+        ],
+        "box": [
+          0,
+          2,
+          13,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          8
+        ],
+        "box": [
+          2,
+          14,
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          17,
+          66
+        ],
+        "box": [
+          3,
+          1,
+          8,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          23
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          62
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          37
+        ],
+        "box": [
+          8,
+          14,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/hideout",
+        "tiles": [
+          7
+        ],
+        "box": [
+          10,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          29
+        ],
+        "box": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          34
+        ],
+        "box": [
+          0,
+          0,
+          1,
+          10
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          25,
+          27,
+          28,
+          33
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          10
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          5,
+          9
+        ],
+        "box": [
+          0,
+          12,
+          1,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          3,
+          4
+        ],
+        "box": [
+          0,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          23
+        ],
+        "box": [
+          15,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          32,
+          38
+        ],
+        "box": [
+          15,
+          0,
+          16,
+          10
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "rocket-heist:tileset/pewter-day",
+        "tiles": [
+          1,
+          8,
+          13
+        ],
+        "box": [
+          15,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          43,
+          234
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          38,
+          133
+        ],
+        "box": [
+          0,
+          2,
+          2,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          184,
+          229,
+          259
+        ],
+        "box": [
+          0,
+          2,
+          12,
+          10
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          42,
+          233
+        ],
+        "box": [
+          0,
+          2,
+          13,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          168,
+          181
+        ],
+        "box": [
+          2,
+          5,
+          14,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          18,
+          217
+        ],
+        "box": [
+          2,
+          14,
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          125,
+          166
+        ],
+        "box": [
+          3,
+          1,
+          8,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          182,
+          228,
+          258
+        ],
+        "box": [
+          5,
+          4,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          41,
+          232
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          64,
+          145,
+          151
+        ],
+        "box": [
+          8,
+          0,
+          13,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          31
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          36,
+          132,
+          136
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          11,
+          117,
+          122
+        ],
+        "box": [
+          8,
+          10,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          6
+        ],
+        "box": [
+          8,
+          14,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-day",
+        "tiles": [
+          17,
+          216
+        ],
+        "box": [
+          10,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          43,
+          348
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          42,
+          347
+        ],
+        "box": [
+          0,
+          2,
+          13,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          331
+        ],
+        "box": [
+          1,
+          4,
+          14,
+          12
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          306
+        ],
+        "box": [
+          1,
+          6,
+          14,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          249,
+          268
+        ],
+        "box": [
+          2,
+          5,
+          14,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          17,
+          322
+        ],
+        "box": [
+          2,
+          14,
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          41,
+          346
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          339
+        ],
+        "box": [
+          9,
+          2,
+          12,
+          5
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "rocket-heist:tileset/silph-night",
+        "tiles": [
+          16,
+          321
+        ],
+        "box": [
+          10,
+          12,
+          16,
+          16
+        ]
+      }
+    ]
+  }
+}

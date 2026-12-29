@@ -1,0 +1,1154 @@
+[
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 0,
+    "species": "caterpie",
+    "min_level": 5,
+    "max_level": 7
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 1,
+    "species": "pidgey",
+    "min_level": 6,
+    "max_level": 8
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 2,
+    "species": "oddish",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 3,
+    "species": "bellsprout",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 4,
+    "species": "weedle",
+    "min_level": 5,
+    "max_level": 7
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 5,
+    "species": "pidgey",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 6,
+    "species": "oddish",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 7,
+    "species": "bellsprout",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 8,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 9,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 10,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-glade",
+    "table": "land",
+    "slot": 11,
+    "species": "nidorino",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 0,
+    "species": "weedle",
+    "min_level": 5,
+    "max_level": 7
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 1,
+    "species": "paras",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 2,
+    "species": "metapod",
+    "min_level": 6,
+    "max_level": 8
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 3,
+    "species": "kakuna",
+    "min_level": 6,
+    "max_level": 8
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 4,
+    "species": "venonat",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 5,
+    "species": "ekans",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 6,
+    "species": "paras",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 7,
+    "species": "venonat",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 8,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 9,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 10,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-hollow",
+    "table": "land",
+    "slot": 11,
+    "species": "fearow",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 0,
+    "species": "poliwag",
+    "min_level": 6,
+    "max_level": 8
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 1,
+    "species": "oddish",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 2,
+    "species": "psyduck",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 3,
+    "species": "bellsprout",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 4,
+    "species": "pidgey",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 5,
+    "species": "poliwag",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 6,
+    "species": "psyduck",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 7,
+    "species": "oddish",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 8,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 9,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 10,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-brook",
+    "table": "land",
+    "slot": 11,
+    "species": "chansey",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 0,
+    "species": "spearow",
+    "min_level": 6,
+    "max_level": 8
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 1,
+    "species": "mankey",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 2,
+    "species": "nidoran-m",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 3,
+    "species": "nidoran-f",
+    "min_level": 7,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 4,
+    "species": "meowth",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 5,
+    "species": "spearow",
+    "min_level": 8,
+    "max_level": 9
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 6,
+    "species": "mankey",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 7,
+    "species": "meowth",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 8,
+    "species": "pikachu",
+    "min_level": 8,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 9,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 10,
+    "species": "pikachu",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/forest-canopy",
+    "table": "land",
+    "slot": 11,
+    "species": "nidorino",
+    "min_level": 9,
+    "max_level": 10
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 0,
+    "species": "zubat",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 1,
+    "species": "geodude",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 2,
+    "species": "diglett",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 3,
+    "species": "sandshrew",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 4,
+    "species": "zubat",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 5,
+    "species": "geodude",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 6,
+    "species": "onix",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 7,
+    "species": "sandshrew",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 8,
+    "species": "machoke",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 9,
+    "species": "machoke",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 10,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-chasm",
+    "table": "land",
+    "slot": 11,
+    "species": "onix",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 0,
+    "species": "zubat",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 1,
+    "species": "geodude",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 2,
+    "species": "clefairy",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 3,
+    "species": "jigglypuff",
+    "min_level": 12,
+    "max_level": 14
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 4,
+    "species": "clefairy",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 5,
+    "species": "parasect",
+    "min_level": 14,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 6,
+    "species": "geodude",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 7,
+    "species": "jigglypuff",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 8,
+    "species": "machoke",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 9,
+    "species": "machoke",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 10,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-craters",
+    "table": "land",
+    "slot": 11,
+    "species": "clefairy",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 0,
+    "species": "diglett",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 1,
+    "species": "geodude",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 2,
+    "species": "cubone",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 3,
+    "species": "sandslash",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 4,
+    "species": "cubone",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 5,
+    "species": "rhyhorn",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 6,
+    "species": "sandslash",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 7,
+    "species": "rhyhorn",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 8,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 9,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 10,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "deep-wilds:map/cave-drift",
+    "table": "land",
+    "slot": 11,
+    "species": "rhyhorn",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 0,
+    "species": "magnemite",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 1,
+    "species": "voltorb",
+    "min_level": 13,
+    "max_level": 15
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 2,
+    "species": "gastly",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 3,
+    "species": "graveler",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 4,
+    "species": "gastly",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 5,
+    "species": "haunter",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 6,
+    "species": "graveler",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 7,
+    "species": "magnemite",
+    "min_level": 14,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 8,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 9,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 16
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 10,
+    "species": "machoke",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "deep-wilds:map/cave-vault",
+    "table": "land",
+    "slot": 11,
+    "species": "haunter",
+    "min_level": 15,
+    "max_level": 17
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 0,
+    "species": "kadabra",
+    "min_level": 21,
+    "max_level": 23
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 1,
+    "species": "haunter",
+    "min_level": 21,
+    "max_level": 23
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 2,
+    "species": "magneton",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 3,
+    "species": "mr-mime",
+    "min_level": 21,
+    "max_level": 23
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 4,
+    "species": "kadabra",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 5,
+    "species": "exeggutor",
+    "min_level": 23,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 6,
+    "species": "haunter",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 7,
+    "species": "magneton",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 8,
+    "species": "lapras",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 9,
+    "species": "lapras",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 10,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-nave",
+    "table": "land",
+    "slot": 11,
+    "species": "exeggutor",
+    "min_level": 24,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 0,
+    "species": "golduck",
+    "min_level": 21,
+    "max_level": 23
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 1,
+    "species": "slowbro",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 2,
+    "species": "starmie",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 3,
+    "species": "omastar",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 4,
+    "species": "kabutops",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 5,
+    "species": "slowbro",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 6,
+    "species": "starmie",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 7,
+    "species": "omastar",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 8,
+    "species": "lapras",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 9,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 10,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-sanctum",
+    "table": "land",
+    "slot": 11,
+    "species": "kabutops",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 0,
+    "species": "hypno",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 1,
+    "species": "weezing",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 2,
+    "species": "electabuzz",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 3,
+    "species": "magmar",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 4,
+    "species": "scyther",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 5,
+    "species": "hypno",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 6,
+    "species": "electabuzz",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 7,
+    "species": "magmar",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 8,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 9,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 10,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-cloister",
+    "table": "land",
+    "slot": 11,
+    "species": "scyther",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 0,
+    "species": "golbat",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 1,
+    "species": "rhydon",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 2,
+    "species": "porygon",
+    "min_level": 22,
+    "max_level": 24
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 3,
+    "species": "aerodactyl",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 4,
+    "species": "dragonair",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 5,
+    "species": "rhydon",
+    "min_level": 23,
+    "max_level": 25
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 6,
+    "species": "aerodactyl",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 7,
+    "species": "dragonair",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 8,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 9,
+    "species": "lapras",
+    "min_level": 24,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 10,
+    "species": "lapras",
+    "min_level": 25,
+    "max_level": 26
+  },
+  {
+    "map": "deep-wilds:map/ruins-spire",
+    "table": "land",
+    "slot": 11,
+    "species": "aerodactyl",
+    "min_level": 25,
+    "max_level": 26
+  }
+]

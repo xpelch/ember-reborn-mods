@@ -1,0 +1,19 @@
+{
+  "id": "security-roster",
+  "source": {
+    "file": "maps/security_roster.tmj",
+    "sha256": "20a8c8d3b86f91338028b294fadf3a206f095e029e0bff48c2acf115a4978e35"
+  },
+  "name": {
+    "en": "SECURITY DISPATCH",
+    "fr": "POSTE SÉCURITÉ"
+  },
+  "primary_tileset": "pokemon:tileset/building",
+  "secondary_tileset": "pokemon:tileset/silph-co-1f",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-silph",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

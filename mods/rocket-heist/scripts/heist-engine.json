@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "heist-bust-penalty",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "in-day",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "call",
+        "script": "clear-night-gear"
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 0
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "party_size",
+        "var": "tmp-val"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "bust_done"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-val",
+        "cmp": "gt",
+        "value": 1,
+        "goto": "seize_last"
+      },
+      {
+        "op": "box_count",
+        "box": 1,
+        "var": "tmp-check"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "emergency_zubat"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "find_box"
+      },
+      {
+        "op": "if_boxed",
+        "box": 1,
+        "position_var": "tmp-check",
+        "goto": "pull_box"
+      },
+      {
+        "op": "add_var",
+        "var": "tmp-check",
+        "value": 1
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-check",
+        "cmp": "le",
+        "value": 8,
+        "goto": "find_box"
+      },
+      {
+        "op": "goto",
+        "label": "emergency_zubat"
+      },
+      {
+        "op": "label",
+        "name": "pull_box"
+      },
+      {
+        "op": "take_pokemon",
+        "box": 1,
+        "position_var": "tmp-check",
+        "if_refused": "emergency_zubat"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-slot",
+        "value": 0
+      },
+      {
+        "op": "goto",
+        "label": "do_seize"
+      },
+      {
+        "op": "label",
+        "name": "emergency_zubat"
+      },
+      {
+        "op": "give_pokemon",
+        "species": "zubat",
+        "level": 20,
+        "moves": [
+          "screech",
+          "wing-attack",
+          "bite",
+          "confuse-ray"
+        ]
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-slot",
+        "value": 0
+      },
+      {
+        "op": "goto",
+        "label": "do_seize"
+      },
+      {
+        "op": "label",
+        "name": "seize_last"
+      },
+      {
+        "op": "copy_var",
+        "var": "tmp-slot",
+        "from": "tmp-val"
+      },
+      {
+        "op": "sub_var",
+        "var": "tmp-slot",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "do_seize"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "remove_pokemon",
+        "slot_var": "tmp-slot",
+        "allow_empty_party": true,
+        "if_refused": "bust_done"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "add_var",
+        "var": "crew-lost",
+        "value": 1
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Caught! {BUFFER1} was taken.\nCash & clues stay. Try again!",
+          "fr": "Pris ! {BUFFER1} est gardé.\nArgent et indices gardés !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "bust_done"
+      },
+      {
+        "op": "party_size",
+        "var": "team-size"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "heist-alarm-up",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "already_max"
+      },
+      {
+        "op": "add_var",
+        "var": "alarm",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": false
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 4
+      },
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "lt",
+        "value": 3,
+        "goto": "warn_only"
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "lock_j1"
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "lock_j2"
+      },
+      {
+        "op": "goto",
+        "label": "lock_j3"
+      },
+      {
+        "op": "label",
+        "name": "lock_j1"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "p-officer-hide"
+      },
+      {
+        "op": "show_object",
+        "target": "rocket-heist:object/p-officer"
+      },
+      {
+        "op": "set_tile",
+        "x": 4,
+        "y": 13,
+        "tile": 368,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 4,
+        "y": 14,
+        "tile": 370,
+        "solid": true
+      },
+      {
+        "op": "goto",
+        "label": "lock_msg"
+      },
+      {
+        "op": "label",
+        "name": "lock_j2"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "c-officer-hide"
+      },
+      {
+        "op": "show_object",
+        "target": "rocket-heist:object/c-officer"
+      },
+      {
+        "op": "set_tile",
+        "x": 24,
+        "y": 12,
+        "tile": 452,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 24,
+        "y": 13,
+        "tile": 454,
+        "solid": true
+      },
+      {
+        "op": "goto",
+        "label": "lock_msg"
+      },
+      {
+        "op": "label",
+        "name": "lock_j3"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "s-officer-hide"
+      },
+      {
+        "op": "show_object",
+        "target": "rocket-heist:object/s-officer"
+      },
+      {
+        "op": "set_tile",
+        "x": 3,
+        "y": 1,
+        "tile": 465,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 3,
+        "y": 2,
+        "tile": 467,
+        "solid": true
+      },
+      {
+        "op": "label",
+        "name": "lock_msg"
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 30
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ALARM LOCKED! Lights on!\nBack exit closes in 30 steps!",
+          "fr": "ALARME MAX ! Lumière !\nSortie arrière : 30 pas !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "warn_only"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Alarm is now {NAME:alarm}!",
+          "fr": "L'alarme passe en {NAME:alarm} !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_max"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Alarm is already at max!",
+          "fr": "L'alarme est déjà au maximum !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "heist-step-tick",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "lt",
+        "value": 3,
+        "goto": "chk_escape"
+      },
+      {
+        "op": "if_var",
+        "var": "back-lock-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "chk_escape"
+      },
+      {
+        "op": "sub_var",
+        "var": "back-lock-steps",
+        "value": 1
+      },
+      {
+        "op": "if_var",
+        "var": "back-lock-steps",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "back_warn"
+      },
+      {
+        "op": "if_var",
+        "var": "back-lock-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "back_seal"
+      },
+      {
+        "op": "goto",
+        "label": "chk_escape"
+      },
+      {
+        "op": "label",
+        "name": "back_warn"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Police near the back exit!\n10 steps before they block!",
+          "fr": "Police près de la sortie !\n10 pas avant le blocage !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "chk_escape"
+      },
+      {
+        "op": "label",
+        "name": "back_seal"
+      },
+      {
+        "op": "set_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": false
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Police blocked the back exit\nFight past them to escape!",
+          "fr": "Sortie arrière bloquée !\nCombats pour t'échapper !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "chk_escape"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "sub_var",
+        "var": "escape-steps",
+        "value": 1
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "esc_warn"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 1
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": true
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 4
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Out of steps! Police ahead!\nFight to leave for half pay.",
+          "fr": "Plus de pas ! Police là !\nCombats pour demi-paie."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "esc_warn"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Hurry! Only 10 steps left!",
+          "fr": "Vite ! Plus que 10 pas !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "heist-extract-success",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "calc_pay"
+      },
+      {
+        "op": "if_flag",
+        "flag": "exit-fought",
+        "is_set": true,
+        "goto": "calc_pay"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "POLICE: Too slow! You won't get\nout without a battle!",
+          "fr": "POLICE : Trop lent ! Tu ne pars\npas sans te battre !"
+        }
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "late_j1"
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "late_j2"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-officer",
+        "allow_loss": true
+      },
+      {
+        "op": "goto",
+        "label": "late_res"
+      },
+      {
+        "op": "label",
+        "name": "late_j1"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/pewter-officer",
+        "allow_loss": true
+      },
+      {
+        "op": "goto",
+        "label": "late_res"
+      },
+      {
+        "op": "label",
+        "name": "late_j2"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/celadon-officer",
+        "allow_loss": true
+      },
+      {
+        "op": "label",
+        "name": "late_res"
+      },
+      {
+        "op": "battle_result",
+        "won": "calc_pay",
+        "lost": "late_lost"
+      },
+      {
+        "op": "label",
+        "name": "late_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "calc_pay"
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "pay_j1"
+      },
+      {
+        "op": "if_var",
+        "var": "active-job",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "pay_j2"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 15000
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "chk_clean3"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 7500
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-done",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 7500
+      },
+      {
+        "op": "goto",
+        "label": "finish_extract"
+      },
+      {
+        "op": "label",
+        "name": "chk_clean3"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-done",
+        "is_set": true,
+        "goto": "c3_bonus"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 15000
+      },
+      {
+        "op": "label",
+        "name": "c3_bonus"
+      },
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-clean",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-clean"
+      },
+      {
+        "op": "add_var",
+        "var": "clean-jobs",
+        "value": 1
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "goto",
+        "label": "finish_extract"
+      },
+      {
+        "op": "label",
+        "name": "pay_j1"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 4000
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "chk_clean1"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-done",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "goto",
+        "label": "finish_extract"
+      },
+      {
+        "op": "label",
+        "name": "chk_clean1"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-done",
+        "is_set": true,
+        "goto": "c1_bonus"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 4000
+      },
+      {
+        "op": "label",
+        "name": "c1_bonus"
+      },
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-clean",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-clean"
+      },
+      {
+        "op": "add_var",
+        "var": "clean-jobs",
+        "value": 1
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "goto",
+        "label": "finish_extract"
+      },
+      {
+        "op": "label",
+        "name": "pay_j2"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 8000
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "chk_clean2"
+      },
+      {
+        "op": "set_var",
+        "var": "payout-pending",
+        "value": 4000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-done",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 4000
+      },
+      {
+        "op": "goto",
+        "label": "finish_extract"
+      },
+      {
+        "op": "label",
+        "name": "chk_clean2"
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-done",
+        "is_set": true,
+        "goto": "c2_bonus"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-done"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 8000
+      },
+      {
+        "op": "label",
+        "name": "c2_bonus"
+      },
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-clean",
+        "is_set": true,
+        "goto": "finish_extract"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-clean"
+      },
+      {
+        "op": "add_var",
+        "var": "clean-jobs",
+        "value": 1
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "label",
+        "name": "finish_extract"
+      },
+      {
+        "op": "call",
+        "script": "calc-extra-pay"
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "call",
+        "script": "clear-night-gear"
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-slots-win",
+        "wait": true
+      },
+      {
+        "op": "if_var",
+        "var": "extra-held",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "ext_extra_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You got away! Worth ${VAR:payout-pending}.\nSell it to Silvio back at base!",
+          "fr": "Échappé ! Valeur : {VAR:payout-pending} P.\nVends-le à Silvio au Repaire !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "ext_warp"
+      },
+      {
+        "op": "label",
+        "name": "ext_extra_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Escaped! +{NAME:extra-held}\nTotal ${VAR:payout-pending} (+${VAR:extra-pay})",
+          "fr": "Fuite ! +{NAME:extra-held}\nTotal {VAR:payout-pending} P (+{VAR:extra-pay} P)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "ext_warp"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "calc-extra-pay",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "extra-held",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "extra-held",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "ep_1"
+      },
+      {
+        "op": "if_var",
+        "var": "extra-held",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "ep_2"
+      },
+      {
+        "op": "label",
+        "name": "ep_3"
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "ep_3_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 7000
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 7000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 7000
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ep_3_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 3500
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 3500
+      },
+      {
+        "op": "if_flag",
+        "flag": "job3-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job3-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 3500
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ep_1"
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "ep_1_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 2000
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ep_1_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 1000
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 1000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job1-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job1-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 1000
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ep_2"
+      },
+      {
+        "op": "if_var",
+        "var": "late-escape",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "ep_2_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 4000
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 4000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 4000
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ep_2_late"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 2000
+      },
+      {
+        "op": "add_var",
+        "var": "payout-pending",
+        "value": 2000
+      },
+      {
+        "op": "if_flag",
+        "flag": "job2-extra-paid",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "job2-extra-paid"
+      },
+      {
+        "op": "add_var",
+        "var": "cash-earned",
+        "value": 2000
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "heist-abort",
+    "commands": [
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Leave without the loot and go\nback to Hideout?",
+          "fr": "Rentrer au Repaire\nsans le butin ?"
+        },
+        "yes": "do_abort",
+        "no": "stay"
+      },
+      {
+        "op": "label",
+        "name": "do_abort"
+      },
+      {
+        "op": "set_var",
+        "var": "in-heist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "alarm",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "back-lock-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "extra-pay",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "back-locked"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "stay"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "side-exit-locked-msg",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bolted shut! Visit by day next\ntime to prop this door open.",
+          "fr": "Verrouillé ! Visite de jour pour\ncaler cette porte ouverte."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

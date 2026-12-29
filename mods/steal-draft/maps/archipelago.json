@@ -1,0 +1,19 @@
+{
+  "id": "archipelago",
+  "source": {
+    "file": "maps/archipelago.tmj",
+    "sha256": "a2e6702d30899557dc47204178a2626e03ba73ba38da1ecb8abda975433f480a"
+  },
+  "name": {
+    "en": "ARCHIPELAGO",
+    "fr": "ARCHIPEL"
+  },
+  "primary_tileset": "steal-draft:tileset/archipelago",
+  "secondary_tileset": "steal-draft:tileset/archipelago",
+  "weather": "sunny",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-123",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

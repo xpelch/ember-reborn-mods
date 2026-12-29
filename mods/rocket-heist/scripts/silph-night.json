@@ -1,0 +1,3149 @@
+[
+  {
+    "id": "silph-night-build",
+    "commands": [
+      {
+        "op": "if_flag",
+        "flag": "scout-s-route",
+        "is_set": false,
+        "goto": "chk_lock"
+      },
+      {
+        "op": "set_tile",
+        "x": 22,
+        "y": 4,
+        "tile": 459,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 6,
+        "y": 11,
+        "tile": 461,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 16,
+        "tile": 463,
+        "solid": false
+      },
+      {
+        "op": "label",
+        "name": "chk_lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-lock-open",
+        "is_set": false,
+        "goto": "chk_laser"
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 13,
+        "tile": 446,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 14,
+        "tile": 448,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 15,
+        "tile": 402,
+        "solid": false
+      },
+      {
+        "op": "label",
+        "name": "chk_laser"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-laser-off",
+        "is_set": false,
+        "goto": "chk_term"
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 9,
+        "tile": 109,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 10,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 11,
+        "tile": 451,
+        "solid": false
+      },
+      {
+        "op": "label",
+        "name": "chk_term"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-terminal-open",
+        "is_set": false,
+        "goto": "chk_exit"
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 4,
+        "tile": 110,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 5,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 6,
+        "tile": 452,
+        "solid": false
+      },
+      {
+        "op": "label",
+        "name": "chk_exit"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": false,
+        "goto": "chk_alarm"
+      },
+      {
+        "op": "set_tile",
+        "x": 23,
+        "y": 1,
+        "tile": 453,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 22,
+        "y": 2,
+        "tile": 454,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 23,
+        "y": 2,
+        "tile": 456,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 24,
+        "y": 2,
+        "tile": 458,
+        "solid": false
+      },
+      {
+        "op": "label",
+        "name": "chk_alarm"
+      },
+      {
+        "op": "if_var",
+        "var": "alarm",
+        "cmp": "lt",
+        "value": 3,
+        "goto": "done"
+      },
+      {
+        "op": "set_tile",
+        "x": 3,
+        "y": 1,
+        "tile": 465,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 3,
+        "y": 2,
+        "tile": 467,
+        "solid": true
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard1-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-guard1-blind",
+        "is_set": true,
+        "goto": "already_out"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "A guard! How do you get past?",
+          "fr": "Un garde ! Comment passer ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Put to sleep (quiet)",
+              "fr": "Endormir (calme)"
+            },
+            "goto": "do_sleep"
+          },
+          {
+            "label": {
+              "en": "Turn away (quiet)",
+              "fr": "Détourner (calme)"
+            },
+            "goto": "do_cry"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "do_fight"
+          },
+          {
+            "label": {
+              "en": "Back off",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_sleep"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "sleep-powder"
+        },
+        "if_missing": "try_hypno"
+      },
+      {
+        "op": "goto",
+        "label": "sleep_ok"
+      },
+      {
+        "op": "label",
+        "name": "try_hypno"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "hypnosis"
+        },
+        "if_missing": "no_sleep"
+      },
+      {
+        "op": "label",
+        "name": "sleep_ok"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-sing",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} put the guard\nto sleep!",
+          "fr": "{BUFFER1} endort le garde\nsans un bruit !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_sleep"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSLEEP POWDER or HYPNOSIS.",
+          "fr": "Il faut un POKéMON en forme avec\nPOUDRE DODO ou HYPNOSE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_cry"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "screech"
+        },
+        "if_missing": "no_cry"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-screech",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "west"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} cried out!\nThe guard looked away.",
+          "fr": "{BUFFER1} a crié fort !\nLe garde se détourne."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_cry"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSCREECH to turn a guard away.",
+          "fr": "Il faut un POKéMON en forme avec\nGRINCEMENT pour le détourner."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_fight"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "fight_won",
+        "lost": "fight_lost"
+      },
+      {
+        "op": "label",
+        "name": "fight_won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard down! Keep moving!",
+          "fr": "Garde battu ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_out"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "This guard won't see you.\nWalk right past.",
+          "fr": "Ce garde ne te voit pas.\nPasse tranquillement."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard1-sight",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "move",
+        "target": "self",
+        "steps": [
+          "emote_exclamation",
+          "delay_16"
+        ],
+        "wait": true
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-smoke",
+        "is_set": false,
+        "goto": "no_smoke"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-smoke"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 2
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-mist",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "west"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Smoke Ball! Guard lost you!\nNo alarm raised.",
+          "fr": "Boule Fumée ! Garde perdu !\nAucune alarme."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_smoke"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "GUARD: Hey! Stop right there!\nAlarm: {NAME:alarm}!",
+          "fr": "GARDE : Hé ! Halte là !\nAlarme : {NAME:alarm} !"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Duck back (safe)",
+              "fr": "Se cacher (sûr)"
+            },
+            "goto": "duck"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "fight"
+          }
+        ],
+        "cancel": "duck"
+      },
+      {
+        "op": "label",
+        "name": "duck"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "duck_zero"
+      },
+      {
+        "op": "sub_var",
+        "var": "escape-steps",
+        "value": 2
+      },
+      {
+        "op": "goto",
+        "label": "duck_msg"
+      },
+      {
+        "op": "label",
+        "name": "duck_zero"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "duck_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You slipped back out of sight!\nWait behind cover to cross.",
+          "fr": "Tu te caches hors de sa vue !\nAttends à couvert pour passer."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "won",
+        "lost": "lost"
+      },
+      {
+        "op": "label",
+        "name": "won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard1-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard knocked out! Hurry!",
+          "fr": "Garde battu ! Vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard2-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-guard2-blind",
+        "is_set": true,
+        "goto": "already_out"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "A guard! How do you get past?",
+          "fr": "Un garde ! Comment passer ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Put to sleep (quiet)",
+              "fr": "Endormir (calme)"
+            },
+            "goto": "do_sleep"
+          },
+          {
+            "label": {
+              "en": "Turn away (quiet)",
+              "fr": "Détourner (calme)"
+            },
+            "goto": "do_cry"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "do_fight"
+          },
+          {
+            "label": {
+              "en": "Back off",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_sleep"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "sleep-powder"
+        },
+        "if_missing": "try_hypno"
+      },
+      {
+        "op": "goto",
+        "label": "sleep_ok"
+      },
+      {
+        "op": "label",
+        "name": "try_hypno"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "hypnosis"
+        },
+        "if_missing": "no_sleep"
+      },
+      {
+        "op": "label",
+        "name": "sleep_ok"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-sing",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} put the guard\nto sleep!",
+          "fr": "{BUFFER1} endort le garde\nsans un bruit !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_sleep"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSLEEP POWDER or HYPNOSIS.",
+          "fr": "Il faut un POKéMON en forme avec\nPOUDRE DODO ou HYPNOSE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_cry"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "screech"
+        },
+        "if_missing": "no_cry"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-screech",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "south"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} cried out!\nThe guard looked away.",
+          "fr": "{BUFFER1} a crié fort !\nLe garde se détourne."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_cry"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSCREECH to turn a guard away.",
+          "fr": "Il faut un POKéMON en forme avec\nGRINCEMENT pour le détourner."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_fight"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "fight_won",
+        "lost": "fight_lost"
+      },
+      {
+        "op": "label",
+        "name": "fight_won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard down! Keep moving!",
+          "fr": "Garde battu ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_out"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "This guard won't see you.\nWalk right past.",
+          "fr": "Ce garde ne te voit pas.\nPasse tranquillement."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard2-sight",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "move",
+        "target": "self",
+        "steps": [
+          "emote_exclamation",
+          "delay_16"
+        ],
+        "wait": true
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-smoke",
+        "is_set": false,
+        "goto": "no_smoke"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-smoke"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 2
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-mist",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "south"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Smoke Ball! Guard lost you!\nNo alarm raised.",
+          "fr": "Boule Fumée ! Garde perdu !\nAucune alarme."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_smoke"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "GUARD: Hey! Stop right there!\nAlarm: {NAME:alarm}!",
+          "fr": "GARDE : Hé ! Halte là !\nAlarme : {NAME:alarm} !"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Duck back (safe)",
+              "fr": "Se cacher (sûr)"
+            },
+            "goto": "duck"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "fight"
+          }
+        ],
+        "cancel": "duck"
+      },
+      {
+        "op": "label",
+        "name": "duck"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "duck_zero"
+      },
+      {
+        "op": "sub_var",
+        "var": "escape-steps",
+        "value": 2
+      },
+      {
+        "op": "goto",
+        "label": "duck_msg"
+      },
+      {
+        "op": "label",
+        "name": "duck_zero"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "duck_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You slipped back out of sight!\nWait behind cover to cross.",
+          "fr": "Tu te caches hors de sa vue !\nAttends à couvert pour passer."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "won",
+        "lost": "lost"
+      },
+      {
+        "op": "label",
+        "name": "won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard2-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard knocked out! Hurry!",
+          "fr": "Garde battu ! Vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard3-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-guard3-blind",
+        "is_set": true,
+        "goto": "already_out"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "A guard! How do you get past?",
+          "fr": "Un garde ! Comment passer ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Put to sleep (quiet)",
+              "fr": "Endormir (calme)"
+            },
+            "goto": "do_sleep"
+          },
+          {
+            "label": {
+              "en": "Turn away (quiet)",
+              "fr": "Détourner (calme)"
+            },
+            "goto": "do_cry"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "do_fight"
+          },
+          {
+            "label": {
+              "en": "Back off",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_sleep"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "sleep-powder"
+        },
+        "if_missing": "try_hypno"
+      },
+      {
+        "op": "goto",
+        "label": "sleep_ok"
+      },
+      {
+        "op": "label",
+        "name": "try_hypno"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "hypnosis"
+        },
+        "if_missing": "no_sleep"
+      },
+      {
+        "op": "label",
+        "name": "sleep_ok"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-sing",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} put the guard\nto sleep!",
+          "fr": "{BUFFER1} endort le garde\nsans un bruit !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_sleep"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSLEEP POWDER or HYPNOSIS.",
+          "fr": "Il faut un POKéMON en forme avec\nPOUDRE DODO ou HYPNOSE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_cry"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "screech"
+        },
+        "if_missing": "no_cry"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-screech",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "north"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-blind"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} cried out!\nThe guard looked away.",
+          "fr": "{BUFFER1} a crié fort !\nLe garde se détourne."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_cry"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You need a healthy POKéMON with\nSCREECH to turn a guard away.",
+          "fr": "Il faut un POKéMON en forme avec\nGRINCEMENT pour le détourner."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_fight"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "fight_won",
+        "lost": "fight_lost"
+      },
+      {
+        "op": "label",
+        "name": "fight_won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard down! Keep moving!",
+          "fr": "Garde battu ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_out"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "This guard won't see you.\nWalk right past.",
+          "fr": "Ce garde ne te voit pas.\nPasse tranquillement."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-guard3-sight",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "move",
+        "target": "self",
+        "steps": [
+          "emote_exclamation",
+          "delay_16"
+        ],
+        "wait": true
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-smoke",
+        "is_set": false,
+        "goto": "no_smoke"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-smoke"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 2
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-mist",
+        "wait": true
+      },
+      {
+        "op": "turn",
+        "target": "self",
+        "facing": "north"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Smoke Ball! Guard lost you!\nNo alarm raised.",
+          "fr": "Boule Fumée ! Garde perdu !\nAucune alarme."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_smoke"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "GUARD: Hey! Stop right there!\nAlarm: {NAME:alarm}!",
+          "fr": "GARDE : Hé ! Halte là !\nAlarme : {NAME:alarm} !"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Duck back (safe)",
+              "fr": "Se cacher (sûr)"
+            },
+            "goto": "duck"
+          },
+          {
+            "label": {
+              "en": "Fight (loud!)",
+              "fr": "Combattre (bruit !)"
+            },
+            "goto": "fight"
+          }
+        ],
+        "cancel": "duck"
+      },
+      {
+        "op": "label",
+        "name": "duck"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "duck_msg"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "duck_zero"
+      },
+      {
+        "op": "sub_var",
+        "var": "escape-steps",
+        "value": 2
+      },
+      {
+        "op": "goto",
+        "label": "duck_msg"
+      },
+      {
+        "op": "label",
+        "name": "duck_zero"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "duck_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You slipped back out of sight!\nWait behind cover to cross.",
+          "fr": "Tu te caches hors de sa vue !\nAttends à couvert pour passer."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "fight"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-guard",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "won",
+        "lost": "lost"
+      },
+      {
+        "op": "label",
+        "name": "won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-blind"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-guard3-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard knocked out! Hurry!",
+          "fr": "Garde battu ! Vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-lock-use",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-lock-open",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Electric blast door! Open it?",
+          "fr": "Porte électrique ! L'ouvrir ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Short it (Electric)",
+              "fr": "Court-circuit (Électrik)"
+            },
+            "goto": "try_a"
+          },
+          {
+            "label": {
+              "en": "Cut wire (CUT)",
+              "fr": "Couper le fil (COUPE)"
+            },
+            "goto": "try_b"
+          },
+          {
+            "label": {
+              "en": "Force it (loud!)",
+              "fr": "Forcer (bruit !)"
+            },
+            "goto": "force"
+          },
+          {
+            "label": {
+              "en": "Step back",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_a"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "type": "electric"
+        },
+        "if_missing": "miss_a"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-thunder-wave",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-lock-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 13,
+        "tile": 446,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 14,
+        "tile": 448,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 15,
+        "tile": 402,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} zapped the lock!\nBlast door opened.",
+          "fr": "{BUFFER1} grille le verrou !\nPorte ouverte."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_a"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a healthy Electric POKéMON.",
+          "fr": "Il faut un POKéMON Électrik."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_b"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "cut"
+        },
+        "if_missing": "miss_b"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-cut",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-lock-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 13,
+        "tile": 446,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 14,
+        "tile": 448,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 15,
+        "tile": 402,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} cut the wire!\nBlast door opened.",
+          "fr": "{BUFFER1} coupe le fil !\nPorte ouverte."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_b"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a healthy POKéMON with CUT.",
+          "fr": "Il faut un POKéMON avec COUPE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-tech-sec",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "force_won",
+        "lost": "force_lost"
+      },
+      {
+        "op": "label",
+        "name": "force_won"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-unlock",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-lock-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 13,
+        "tile": 446,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 14,
+        "tile": 448,
+        "solid": true
+      },
+      {
+        "op": "set_tile",
+        "x": 10,
+        "y": 15,
+        "tile": 402,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard beaten! The way is open.",
+          "fr": "Voie libre ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-laser-use",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-laser-off",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Bright lab laser beams!",
+          "fr": "De puissants faisceaux laser !"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Hide in smoke",
+              "fr": "Cacher (BROUILLARD)"
+            },
+            "goto": "try_a"
+          },
+          {
+            "label": {
+              "en": "Slip past (Ghost)",
+              "fr": "Traverser (Spectre)"
+            },
+            "goto": "try_b"
+          },
+          {
+            "label": {
+              "en": "Run through (loud!)",
+              "fr": "Foncer (bruit !)"
+            },
+            "goto": "force"
+          },
+          {
+            "label": {
+              "en": "Step back",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_a"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "smokescreen"
+        },
+        "if_missing": "miss_a"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-mist",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-laser-off"
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 9,
+        "tile": 109,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 10,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 11,
+        "tile": 451,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} smoked the room!\nLasers went dark.",
+          "fr": "{BUFFER1} enfume la salle !\nLasers éteints."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_a"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a POKéMON with SMOKESCREEN.",
+          "fr": "Il faut un POKéMON BROUILLARD."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_b"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "type": "ghost"
+        },
+        "if_missing": "miss_b"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-nightmare",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-laser-off"
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 9,
+        "tile": 109,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 10,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 11,
+        "tile": 451,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} phased through!\nPower cut cleanly.",
+          "fr": "{BUFFER1} passe le mur !\nCourant coupé."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_b"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a healthy Ghost POKéMON.",
+          "fr": "Il faut un POKéMON Spectre."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-tech-sec",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "force_won",
+        "lost": "force_lost"
+      },
+      {
+        "op": "label",
+        "name": "force_won"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-unlock",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-laser-off"
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 9,
+        "tile": 109,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 10,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 21,
+        "y": 11,
+        "tile": 451,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard beaten! The way is open.",
+          "fr": "Voie libre ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-terminal-use",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-terminal-open",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "The vault keycard door!",
+          "fr": "La porte à badge du coffre !"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Read code (Psychic)",
+              "fr": "Lire le code (Psy)"
+            },
+            "goto": "try_a"
+          },
+          {
+            "label": {
+              "en": "Steal card (THIEF)",
+              "fr": "Voler badge (LARCIN)"
+            },
+            "goto": "try_b"
+          },
+          {
+            "label": {
+              "en": "Force it (loud!)",
+              "fr": "Forcer (bruit !)"
+            },
+            "goto": "force"
+          },
+          {
+            "label": {
+              "en": "Step back",
+              "fr": "Reculer"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_a"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "type": "psychic"
+        },
+        "if_missing": "miss_a"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-psybeam",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-terminal-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 4,
+        "tile": 110,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 5,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 6,
+        "tile": 452,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} read the code!\nVault door opened.",
+          "fr": "{BUFFER1} lit le code !\nCoffre ouvert."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_a"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a healthy Psychic POKéMON.",
+          "fr": "Il faut un POKéMON Psy."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "try_b"
+      },
+      {
+        "op": "find_pokemon",
+        "var": "tmp-slot",
+        "where": {
+          "move": "thief"
+        },
+        "if_missing": "miss_b"
+      },
+      {
+        "op": "name_pokemon",
+        "slot_var": "tmp-slot",
+        "buffer": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-m-bite",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-terminal-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 4,
+        "tile": 110,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 5,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 6,
+        "tile": 452,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "{BUFFER1} stole the card!\nVault door opened.",
+          "fr": "{BUFFER1} vole le badge !\nCoffre ouvert."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "miss_b"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Need a POKéMON with THIEF.",
+          "fr": "Il faut un POKéMON avec LARCIN."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force"
+      },
+      {
+        "op": "call",
+        "script": "heist-alarm-up"
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-tech-sec",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "force_won",
+        "lost": "force_lost"
+      },
+      {
+        "op": "label",
+        "name": "force_won"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-unlock",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-terminal-open"
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 4,
+        "tile": 110,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 5,
+        "tile": 449,
+        "solid": false
+      },
+      {
+        "op": "set_tile",
+        "x": 13,
+        "y": 6,
+        "tile": 452,
+        "solid": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Guard beaten! The way is open.",
+          "fr": "Voie libre ! Avance vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "force_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-loot-take",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-click",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-loot-taken"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "set_var",
+        "var": "loot-held",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "has-loot",
+        "value": 1
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "already_ringing"
+      },
+      {
+        "op": "delay",
+        "frames": 30
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": true
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 5
+      },
+      {
+        "op": "delay",
+        "frames": 15
+      },
+      {
+        "op": "play_music",
+        "cue": "pokemon:sound/mus-encounter-rocket"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 72
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-car",
+        "is_set": false,
+        "goto": "no_car"
+      },
+      {
+        "op": "add_var",
+        "var": "escape-steps",
+        "value": 20
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-car"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 4
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The lights come on! Run!\nCar ready: 92 steps!",
+          "fr": "Les lumières s'allument ! Cours!\nVoiture prête : 92 pas !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_car"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The lights come on! Run!\nGet out in 72 steps!",
+          "fr": "Les lumières s'allument ! Cours!\nSors en 72 pas max !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_ringing"
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 3
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You lifted the Lab Prototype!\nOnly {VAR:escape-steps} steps left - RUN!",
+          "fr": "Tu prends : Prototype !\nPlus que {VAR:escape-steps} pas - COURS !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-officer-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "OFFICER: Front door is locked!\nYou're not leaving past me!",
+          "fr": "OFFICIER : Entrée bloquée !\nTu ne passeras pas !"
+        }
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-officer",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "won",
+        "lost": "lost"
+      },
+      {
+        "op": "label",
+        "name": "won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-officer-hide"
+      },
+      {
+        "op": "set_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Officer beaten! Exit is clear!",
+          "fr": "Officier vaincu ! Sortie libre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-main-exit",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "s-officer-hide",
+        "is_set": true,
+        "goto": "door_ok"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "OFFICER: Hold it! Beat me or\nfind another way out!",
+          "fr": "OFFICIER : Halte ! Bats-moi ou\ntrouve une autre sortie !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "door_ok"
+      },
+      {
+        "op": "if_var",
+        "var": "has-loot",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "extract"
+      },
+      {
+        "op": "call",
+        "script": "heist-abort"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "extract"
+      },
+      {
+        "op": "call",
+        "script": "heist-extract-success"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-side-exit",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_flag",
+        "flag": "scout-s-exit",
+        "is_set": false,
+        "goto": "locked"
+      },
+      {
+        "op": "if_flag",
+        "flag": "back-locked",
+        "is_set": false,
+        "goto": "back_open"
+      },
+      {
+        "op": "if_flag",
+        "flag": "exit-fought",
+        "is_set": true,
+        "goto": "back_open"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "OFFICER: Back exit is blocked!\nYou're not slipping out now!",
+          "fr": "OFFICIER : Sortie bloquée !\nTu ne t'échapperas pas !"
+        }
+      },
+      {
+        "op": "trainer_battle",
+        "trainer": "rocket-heist:object/silph-officer",
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "back_won",
+        "lost": "back_lost"
+      },
+      {
+        "op": "label",
+        "name": "back_won"
+      },
+      {
+        "op": "set_flag",
+        "flag": "exit-fought"
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-officer-hide"
+      },
+      {
+        "op": "hide_object",
+        "target": "rocket-heist:object/s-officer"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Police beaten! Slip out now!",
+          "fr": "Police vaincue ! File vite !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "back_open"
+      },
+      {
+        "op": "label",
+        "name": "back_lost"
+      },
+      {
+        "op": "call",
+        "script": "heist-bust-penalty"
+      },
+      {
+        "op": "warp",
+        "map": "rocket-heist:map/hideout",
+        "spawn": "rocket-heist:spawn/hideout-entry"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "back_open"
+      },
+      {
+        "op": "if_var",
+        "var": "has-loot",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "extract"
+      },
+      {
+        "op": "call",
+        "script": "heist-abort"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "extract"
+      },
+      {
+        "op": "call",
+        "script": "heist-extract-success"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "locked"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bolted shut from outside!",
+          "fr": "Verrouillé de l'extérieur !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "s-extra-take",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_var",
+        "var": "escape-active",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "ask_ringing"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Grab Master Ball (+$7000)?\nBells will ring! (45 steps)",
+          "fr": "Prendre Master Ball (+7000 P) ?\nSirènes ! (45 pas)"
+        },
+        "yes": "take_quiet",
+        "no": "done"
+      },
+      {
+        "op": "label",
+        "name": "ask_ringing"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Grab Master Ball (+$7000)?\nCuts 38 steps off escape!",
+          "fr": "Prendre Master Ball (+7000 P) ?\nRetire 38 pas à ta fuite !"
+        },
+        "yes": "take_ringing",
+        "no": "done"
+      },
+      {
+        "op": "label",
+        "name": "take_quiet"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-click",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-extra-taken"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 3
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": true
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 4
+      },
+      {
+        "op": "play_music",
+        "cue": "pokemon:sound/mus-encounter-rocket"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-active",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 45
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "gear-car",
+        "is_set": false,
+        "goto": "tq_msg"
+      },
+      {
+        "op": "add_var",
+        "var": "escape-steps",
+        "value": 20
+      },
+      {
+        "op": "clear_flag",
+        "flag": "gear-car"
+      },
+      {
+        "op": "sub_var",
+        "var": "gear-mask",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "tq_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The lights come on! Run!\nGet Prototype! ({VAR:escape-steps} left)",
+          "fr": "Les lumières s'allument ! Cours!\nPrends le butin ! ({VAR:escape-steps} pas)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "take_ringing"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-click",
+        "wait": true
+      },
+      {
+        "op": "set_flag",
+        "flag": "s-extra-taken"
+      },
+      {
+        "op": "hide_object",
+        "target": "self"
+      },
+      {
+        "op": "set_var",
+        "var": "extra-held",
+        "value": 3
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-boo",
+        "wait": true
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 4
+      },
+      {
+        "op": "if_var",
+        "var": "escape-steps",
+        "cmp": "le",
+        "value": 38,
+        "goto": "tr_zero"
+      },
+      {
+        "op": "sub_var",
+        "var": "escape-steps",
+        "value": 38
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Took Master Ball! (-38 steps)\nOnly {VAR:escape-steps} steps left - RUN!",
+          "fr": "Pris : Master Ball ! (-38 pas)\nPlus que {VAR:escape-steps} pas - COURS !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "tr_zero"
+      },
+      {
+        "op": "set_var",
+        "var": "escape-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "late-escape",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Took Master Ball! 0 steps left!\nPolice ahead - fight to leave!",
+          "fr": "Pris : Master Ball ! 0 pas !\nPolice là - combats pour fuir !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

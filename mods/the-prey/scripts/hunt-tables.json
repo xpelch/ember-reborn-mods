@@ -1,0 +1,6799 @@
+[
+  {
+    "id": "calc-dist",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "z01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "z02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "z03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "z04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "z05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "z06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "z07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "z08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "z09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "z10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "z11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "z12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z01"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z01"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z02"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z02"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z03"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z03"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z04"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z04"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z05"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z05"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z06"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z06"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z07"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z07"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z08"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z08"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z09"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z09"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z10"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z10"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z11"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z11"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z12"
+      },
+      {
+        "op": "call",
+        "script": "dist-from-z12"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z01",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z02",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z03",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z04",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z05",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z06",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z07",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z08",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z09",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z10",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 6
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z11",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 6
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "dist-from-z12",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "d0"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "d1"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "d2"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "d3"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "d4"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "d5"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "d6"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 99
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d0"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d1"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d2"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d3"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d5"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "d6"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 6
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "z01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "z02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "z03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "z04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "z05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "z06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "z07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "z08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "z09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "z10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "z11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "z12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z01"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z01"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z02"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z02"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z03"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z03"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z04"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z04"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z05"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z05"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z06"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z06"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z07"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z07"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z08"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z08"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z09"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z09"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z10"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z10"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z11"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z11"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z12"
+      },
+      {
+        "op": "call",
+        "script": "step-toward-z12"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z01",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n01"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n02"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z02",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n01"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n02"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z03",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n04"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n02"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n05"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z04",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z05",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n05"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z06",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n07"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n05"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n07"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 7
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z07",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n07"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 7
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n07"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 7
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z08",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z09",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n07"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n11"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n05"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n07"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 7
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z10",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n11"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z11",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-toward-z12",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "n01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "n12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n01"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "n12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "z01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "z02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "z03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "z04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "z05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "z06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "z07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "z08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "z09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "z10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "z11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "z12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z01"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z01"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z02"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z02"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z03"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z03"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z04"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z04"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z05"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z05"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z06"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z06"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z07"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z07"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z08"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z08"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z09"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z09"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z10"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z10"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z11"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z11"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "z12"
+      },
+      {
+        "op": "call",
+        "script": "step-flee-z12"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z01",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f02"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f02"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z02",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f01"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f01"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z03",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z04",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f00"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f00"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f00"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f04"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 4
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z05",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z06",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f03"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z07",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 7
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z08",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f06"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z09",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f05"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z10",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f08"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f11"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z11",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 11
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f09"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f10"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 10
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "step-flee-z12",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "f00"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "f00"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "f12"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "f12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f00"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "f12"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 12
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z01",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z02",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z03",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z04",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 4
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z05",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-misty-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-cut-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z06",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 6
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-tea-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z07",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 7
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-bill-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z08",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 8
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-misty-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-cut-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z09",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 9
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-misty-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-cut-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z10",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 10
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-flute-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z11",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 11
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-flute-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "outdoor-tick-z12",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "call",
+        "script": "hunt-tick"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "check-zone-snared",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "c01"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "c02"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "c03"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "c04"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "c05"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "c06"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "c07"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "c08"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "c09"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "c10"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "c11"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-target",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "c12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c01"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z01",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c02"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z02",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c03"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z03",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c04"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z04",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c05"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z05",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c06"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z06",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c07"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z07",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c08"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z08",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c09"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z09",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c10"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z10",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c11"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z11",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "c12"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z12",
+        "is_set": true,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "yes"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "mark-zone-snared",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m01"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z01"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m02"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z02"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m03"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z03"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m04"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z04"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m05"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z05"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m06"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z06"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m07"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z07"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m08"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z08"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m09"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z09"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m10"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z10"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m11"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z11"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m12"
+      },
+      {
+        "op": "set_flag",
+        "flag": "snared-z12"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  }
+]

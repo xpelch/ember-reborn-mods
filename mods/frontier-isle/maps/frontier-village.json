@@ -1,0 +1,19 @@
+{
+  "id": "frontier-village",
+  "source": {
+    "file": "maps/frontier_village.tmj",
+    "sha256": "f792c0ee2586c18e8e1b6c1b07569887c7388748562ad318290eea2f502af7ac"
+  },
+  "name": {
+    "en": "FRONTIER VILLAGE",
+    "fr": "VILLAGE FRONTIÈRE"
+  },
+  "primary_tileset": "frontier-isle:tileset/frontier-village",
+  "secondary_tileset": "frontier-isle:tileset/frontier-village",
+  "weather": "sunny",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-123",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

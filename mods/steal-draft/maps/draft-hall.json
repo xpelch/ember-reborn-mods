@@ -1,0 +1,19 @@
+{
+  "id": "draft-hall",
+  "source": {
+    "file": "maps/draft_hall.tmj",
+    "sha256": "18321c6ed4780fcb07e1346e195d41d7065de664482ede266364ae15454b4368"
+  },
+  "name": {
+    "en": "DRAFT HALL",
+    "fr": "SALLE DRAFT"
+  },
+  "primary_tileset": "steal-draft:tileset/draft-hall",
+  "secondary_tileset": "steal-draft:tileset/draft-hall",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-oak-lab",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "celadon-night",
+  "source": {
+    "file": "maps/celadon_night.tmj",
+    "sha256": "4d9326a339c9b07b45bec68bf80945b55e5e351026dbd36226d682699c2ffa05"
+  },
+  "name": {
+    "en": "CELADON JEWELS (NIGHT)",
+    "fr": "BIJOUX CÉLADO. (NUIT)"
+  },
+  "primary_tileset": "rocket-heist:tileset/celadon-night",
+  "secondary_tileset": "rocket-heist:tileset/celadon-night",
+  "weather": "shade",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-rocket-hideout",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

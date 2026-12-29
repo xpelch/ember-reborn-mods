@@ -1,0 +1,1952 @@
+{
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "frontier-isle",
+    "version": "0.1.0",
+    "name": {
+      "en": "Frontier Isle (Beta)",
+      "fr": "Île Frontière (Bêta)"
+    },
+    "description": {
+      "en": "Shipwrecked on an empty island, build a six-site village by settling your own Pokémon as workers and defending your stock from wild raids until the ferry comes.",
+      "fr": "Échoué sur une île déserte, bâtis un village de six sites en y installant tes Pokémon comme ouvriers et défends tes stocks contre les raids jusqu'au ferry."
+    },
+    "authors": [
+      "Ember Reborn Studio"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "trainers": [],
+  "flags": [
+    "crate-taken",
+    "wreck-salvaged",
+    "has-spare",
+    "first-raid-done",
+    "cache-woods",
+    "cache-meadow",
+    "cache-quarry",
+    "cache-cape",
+    "built-sawmill",
+    "built-farm",
+    "built-mine",
+    "built-spring",
+    "built-workshop",
+    "built-dock",
+    "dock-complete",
+    "ferry-revealed",
+    "settler-mara",
+    "settler-bram",
+    "settler-tessa",
+    "mara-gift",
+    "tessa-gift",
+    "scav-sawmill",
+    "scav-farm",
+    "scav-mine",
+    "raid-unresolved",
+    "hide-mara",
+    "hide-bram",
+    "hide-tessa",
+    "hide-ferry",
+    "forage-w1",
+    "forage-w2",
+    "forage-w3",
+    "forage-w4",
+    "forage-w5",
+    "forage-m1",
+    "forage-m2",
+    "forage-m3",
+    "forage-m4",
+    "forage-m5",
+    "forage-q1",
+    "forage-q2",
+    "forage-q3",
+    "forage-q4",
+    "forage-c1",
+    "forage-c2",
+    "forage-c3",
+    "forage-c4"
+  ],
+  "variables": [
+    "started",
+    {
+      "id": "wood",
+      "digits": 2
+    },
+    {
+      "id": "stone",
+      "digits": 2
+    },
+    {
+      "id": "food",
+      "digits": 2
+    },
+    {
+      "id": "craft-pts",
+      "digits": 2
+    },
+    "spring-pts",
+    {
+      "id": "dock-pts",
+      "digits": 2
+    },
+    "step-one",
+    "step-ten",
+    "ten-ticks",
+    {
+      "id": "harvest-left",
+      "digits": 3
+    },
+    "last-party",
+    "raid-cycle",
+    "raid-warn",
+    {
+      "id": "raid-target",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Sawmill",
+          "fr": "la Scierie"
+        },
+        {
+          "en": "Farm",
+          "fr": "la Ferme"
+        },
+        {
+          "en": "Mine",
+          "fr": "la Mine"
+        },
+        {
+          "en": "Spring",
+          "fr": "la Source"
+        },
+        {
+          "en": "Workshop",
+          "fr": "l'Atelier"
+        },
+        {
+          "en": "Dock",
+          "fr": "le Quai"
+        }
+      ]
+    },
+    {
+      "id": "raid-steps",
+      "digits": 3
+    },
+    "sites-built",
+    "settlers",
+    "raids-won",
+    "raids-lost",
+    "total-ticks",
+    "total-wood",
+    "total-stone",
+    "total-food",
+    "workers-now",
+    "quarry-open",
+    "cape-open",
+    "saw-r1",
+    "saw-r2",
+    "farm-r1",
+    "farm-r2",
+    "mine-r1",
+    "mine-r2",
+    "spr-r1",
+    "spr-r2",
+    "wrk-r1",
+    "wrk-r2",
+    "dock-r1",
+    "dock-r2",
+    "tmp-slot",
+    "tmp-val",
+    "tmp-pos"
+  ],
+  "gameplay_rules": {
+    "party_only_captures": true
+  },
+  "mode": {
+    "title": {
+      "en": "Frontier Isle (Beta)",
+      "fr": "Île Frontière (Bêta)"
+    },
+    "start": {
+      "map": "frontier-isle:map/frontier-village",
+      "x": 12,
+      "y": 20,
+      "facing": "north",
+      "script": "first-day",
+      "money": 0
+    },
+    "guide": {
+      "label": {
+        "en": "NOTEBOOK",
+        "fr": "CARNET"
+      },
+      "script": "notebook-read"
+    }
+  },
+  "hud": [
+    {
+      "id": "goal-ferry",
+      "line": 1,
+      "text": {
+        "en": "Meet Captain at South Dock",
+        "fr": "Vois le Capitaine au Quai"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "dock-complete"
+        }
+      ]
+    },
+    {
+      "id": "goal-raid",
+      "line": 1,
+      "text": {
+        "en": "Raid! Defend the {NAME:raid-target}",
+        "fr": "Raid ! Défends {NAME:raid-target}"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "var": "raid-warn",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-wreck",
+      "line": 1,
+      "text": {
+        "en": "Search the wrecked boat",
+        "fr": "Fouille l'épave sur la plage"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "wreck-salvaged",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-crate",
+      "line": 1,
+      "text": {
+        "en": "Open the ball on the beach",
+        "fr": "Ouvre la Ball sur la plage"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "crate-taken",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-sawmill",
+      "line": 1,
+      "text": {
+        "en": "Build Sawmill (northwest)",
+        "fr": "Bâtis Scierie (nord-ouest)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-sawmill",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-catch",
+      "line": 1,
+      "text": {
+        "en": "Catch a Pokémon in the woods",
+        "fr": "Capture un Pokémon à l'ouest"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "var": "workers-now",
+          "equals": 0
+        },
+        {
+          "flag": "has-spare",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-staff-sawmill",
+      "line": 1,
+      "text": {
+        "en": "Settle a worker at Sawmill",
+        "fr": "Place un allié à la Scierie"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "var": "workers-now",
+          "equals": 0
+        },
+        {
+          "flag": "has-spare"
+        }
+      ]
+    },
+    {
+      "id": "goal-farm",
+      "line": 1,
+      "text": {
+        "en": "Build the Farm (northeast)",
+        "fr": "Bâtis la Ferme (nord-est)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-farm",
+          "is": false
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-staff-farm",
+      "line": 1,
+      "text": {
+        "en": "Staff the Farm (northeast)",
+        "fr": "Place un allié à la Ferme"
+      },
+      "when": [
+        {
+          "flag": "built-farm"
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        },
+        {
+          "var": "farm-r1",
+          "equals": 0
+        },
+        {
+          "var": "farm-r2",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "goal-mine",
+      "line": 1,
+      "text": {
+        "en": "Build the Mine (southeast)",
+        "fr": "Bâtis la Mine (sud-est)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-mine",
+          "is": false
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-staff-mine",
+      "line": 1,
+      "text": {
+        "en": "Staff the Mine (southeast)",
+        "fr": "Place un allié à la Mine"
+      },
+      "when": [
+        {
+          "flag": "built-mine"
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        },
+        {
+          "var": "mine-r1",
+          "equals": 0
+        },
+        {
+          "var": "mine-r2",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "goal-spring",
+      "line": 1,
+      "text": {
+        "en": "Build the Spring (north)",
+        "fr": "Bâtis la Source (nord)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-spring",
+          "is": false
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-workshop",
+      "line": 1,
+      "text": {
+        "en": "Build Workshop (southwest)",
+        "fr": "Bâtis l'Atelier (sud-ouest)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-workshop",
+          "is": false
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-dock-stone",
+      "line": 1,
+      "text": {
+        "en": "Need stone for Dock (north)",
+        "fr": "Pierre pour le Quai (nord)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        },
+        {
+          "var": "stone",
+          "at_most": 27
+        }
+      ]
+    },
+    {
+      "id": "goal-dock-wood",
+      "line": 1,
+      "text": {
+        "en": "Need wood for Dock (west)",
+        "fr": "Bois pour le Quai (ouest)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        },
+        {
+          "var": "wood",
+          "at_most": 27
+        }
+      ]
+    },
+    {
+      "id": "goal-dock-food",
+      "line": 1,
+      "text": {
+        "en": "Need food for Dock (east)",
+        "fr": "Vivres pour le Quai (est)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        },
+        {
+          "var": "food",
+          "at_most": 21
+        }
+      ]
+    },
+    {
+      "id": "goal-dock-ready",
+      "line": 1,
+      "text": {
+        "en": "Build the Dock (south beach)",
+        "fr": "Bâtis le Quai (plage sud)"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "flag": "built-dock",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-dock-catch",
+      "line": 1,
+      "text": {
+        "en": "Catch Water/Flying at Cape",
+        "fr": "Capture Eau ou Vol au Cap"
+      },
+      "when": [
+        {
+          "flag": "built-dock"
+        },
+        {
+          "var": "dock-r1",
+          "equals": 0
+        },
+        {
+          "var": "dock-r2",
+          "equals": 0
+        },
+        {
+          "flag": "has-spare",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-staff-dock",
+      "line": 1,
+      "text": {
+        "en": "Settle Water/Flying at Dock",
+        "fr": "Place Eau ou Vol au Quai"
+      },
+      "when": [
+        {
+          "flag": "built-dock"
+        },
+        {
+          "var": "dock-r1",
+          "equals": 0
+        },
+        {
+          "var": "dock-r2",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "goal-beacon-2nd",
+      "line": 1,
+      "text": {
+        "en": "Dock {VAR:dock-pts}/20: catch at Cape",
+        "fr": "Quai {VAR:dock-pts}/20 : 2e au Cap"
+      },
+      "when": [
+        {
+          "flag": "built-dock"
+        },
+        {
+          "flag": "dock-complete",
+          "is": false
+        },
+        {
+          "var": "dock-r2",
+          "equals": 0
+        },
+        {
+          "var": "dock-pts",
+          "at_most": 12
+        }
+      ]
+    },
+    {
+      "id": "goal-beacon",
+      "line": 1,
+      "text": {
+        "en": "Dock {VAR:dock-pts}/20: Cape or plaza",
+        "fr": "Quai {VAR:dock-pts}/20 : Cap ou place"
+      },
+      "when": [
+        {
+          "flag": "built-dock"
+        },
+        {
+          "flag": "dock-complete",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "state-raid",
+      "line": 2,
+      "text": {
+        "en": "{NAME:raid-target} raid: {VAR:raid-steps} steps",
+        "fr": "Raid {VAR:raid-steps} pas : {NAME:raid-target}"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "var": "raid-warn",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "state-harvest",
+      "line": 2,
+      "text": {
+        "en": "Harvest in {VAR:harvest-left} steps",
+        "fr": "Récolte dans {VAR:harvest-left} pas"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        },
+        {
+          "var": "workers-now",
+          "at_least": 1
+        },
+        {
+          "var": "harvest-left",
+          "at_most": 45
+        }
+      ]
+    },
+    {
+      "id": "state-stock",
+      "line": 2,
+      "text": {
+        "en": "Wood {VAR:wood}  Stone {VAR:stone}  Food {VAR:food}",
+        "fr": "Bois {VAR:wood} Pierre {VAR:stone} Vivres {VAR:food}"
+      },
+      "when": [
+        {
+          "var": "started",
+          "equals": 1
+        }
+      ]
+    }
+  ],
+  "hd_look": {
+    "tiles": [
+      {
+        "kind": "tree",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          33,
+          35,
+          37,
+          39,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          81,
+          83,
+          85,
+          87,
+          88,
+          89,
+          90,
+          96,
+          97,
+          98,
+          100,
+          101,
+          103,
+          107,
+          108,
+          109,
+          115,
+          117,
+          127,
+          128,
+          186,
+          188,
+          202,
+          204,
+          206,
+          208,
+          212,
+          213,
+          219,
+          230,
+          231,
+          234,
+          242,
+          243,
+          245,
+          246,
+          261,
+          266,
+          285,
+          311,
+          322,
+          323,
+          338,
+          340,
+          342,
+          344,
+          345,
+          346,
+          361,
+          363,
+          365,
+          367,
+          368,
+          369,
+          370,
+          371,
+          380,
+          382,
+          384,
+          386,
+          387,
+          388,
+          389,
+          390,
+          402,
+          404,
+          407,
+          409,
+          410,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          479,
+          480,
+          481,
+          482,
+          483,
+          484,
+          485,
+          487,
+          489,
+          491,
+          493,
+          494,
+          495,
+          496,
+          498,
+          499,
+          500,
+          501,
+          502,
+          503,
+          505
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "frontier-isle:tileset/iron-quarry",
+        "tiles": [
+          52,
+          127,
+          239
+        ],
+        "box": [
+          9,
+          11,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry",
+        "tiles": [
+          77,
+          147,
+          249
+        ],
+        "box": [
+          8,
+          0,
+          13,
+          1
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          43,
+          49,
+          144
+        ],
+        "box": [
+          9,
+          11,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          101
+        ],
+        "box": [
+          0,
+          0,
+          4,
+          10
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          88
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          56,
+          78
+        ],
+        "box": [
+          0,
+          0,
+          7,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          58
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          40
+        ],
+        "box": [
+          0,
+          0,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          99
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          10
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          86
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          38,
+          54,
+          76
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          23
+        ],
+        "box": [
+          0,
+          3,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          65
+        ],
+        "box": [
+          0,
+          11,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          103
+        ],
+        "box": [
+          1,
+          0,
+          6,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          80
+        ],
+        "box": [
+          1,
+          1,
+          6,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          25
+        ],
+        "box": [
+          1,
+          6,
+          10,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          63
+        ],
+        "box": [
+          5,
+          3,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          50,
+          131,
+          146
+        ],
+        "box": [
+          7,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          34
+        ],
+        "box": [
+          7,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          71,
+          151
+        ],
+        "box": [
+          8,
+          0,
+          13,
+          1
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          61
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          52
+        ],
+        "box": [
+          10,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          97
+        ],
+        "box": [
+          12,
+          0,
+          16,
+          13
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          21,
+          36,
+          74
+        ],
+        "box": [
+          12,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          10
+        ],
+        "box": [
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "frontier-isle:tileset/iron-quarry-deep",
+        "tiles": [
+          84
+        ],
+        "box": [
+          14,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          31,
+          33,
+          35,
+          36,
+          38,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          73,
+          93,
+          94,
+          95,
+          96,
+          97,
+          116,
+          117,
+          118,
+          135,
+          159,
+          161,
+          175,
+          177,
+          179,
+          196,
+          200,
+          202,
+          203,
+          211,
+          213,
+          214,
+          220,
+          222,
+          224,
+          226,
+          242,
+          249,
+          250,
+          257,
+          258,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          271,
+          273,
+          277,
+          278,
+          279,
+          280,
+          281,
+          283,
+          285,
+          287,
+          291,
+          294,
+          295,
+          297,
+          298,
+          299,
+          300,
+          306,
+          308,
+          309,
+          310,
+          312,
+          317,
+          319,
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          340,
+          344,
+          345,
+          346,
+          347,
+          351,
+          355,
+          356,
+          358,
+          359
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33,
+          35,
+          37,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          60,
+          62,
+          64,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          107,
+          108,
+          109,
+          116,
+          118,
+          120,
+          128,
+          130,
+          132,
+          134,
+          136,
+          138,
+          140,
+          145,
+          146,
+          152,
+          154,
+          156,
+          158,
+          160,
+          162,
+          164,
+          166,
+          168,
+          170,
+          171,
+          173,
+          175,
+          177,
+          179,
+          181,
+          183,
+          185,
+          187,
+          189,
+          191,
+          193,
+          195,
+          197,
+          199,
+          201,
+          202,
+          204,
+          206,
+          208,
+          210,
+          212,
+          214,
+          216,
+          218,
+          220,
+          222,
+          224,
+          226,
+          227,
+          229,
+          230,
+          232,
+          234,
+          236,
+          238,
+          240,
+          242,
+          244,
+          246,
+          248,
+          254,
+          255,
+          257,
+          259,
+          260,
+          262,
+          264,
+          266,
+          268,
+          270,
+          272,
+          274,
+          282,
+          284,
+          286,
+          288,
+          290,
+          292,
+          294,
+          296,
+          298,
+          305,
+          307,
+          309,
+          311,
+          313,
+          315,
+          317,
+          319,
+          321,
+          330,
+          332,
+          334,
+          336,
+          338,
+          340,
+          342,
+          344,
+          351,
+          366,
+          371,
+          372,
+          373,
+          386,
+          389,
+          390,
+          391,
+          392,
+          394,
+          395,
+          396,
+          397,
+          406,
+          408,
+          410,
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          447,
+          448,
+          449,
+          452,
+          456,
+          459,
+          461,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          483,
+          484,
+          485,
+          486
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          26,
+          28,
+          31,
+          38,
+          39,
+          40,
+          50,
+          52,
+          54,
+          62,
+          63,
+          72,
+          74,
+          76,
+          82,
+          83,
+          84,
+          89,
+          91,
+          95,
+          99,
+          101,
+          105,
+          106,
+          109,
+          111,
+          113,
+          115,
+          116,
+          132,
+          134,
+          136,
+          138,
+          153,
+          155,
+          157,
+          159,
+          168,
+          174,
+          175,
+          176,
+          177,
+          179,
+          181,
+          190,
+          192,
+          193,
+          196,
+          197,
+          198,
+          199,
+          201,
+          209,
+          211,
+          212,
+          216,
+          217,
+          218,
+          228,
+          230,
+          231,
+          232,
+          249
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          65,
+          75
+        ],
+        "box": [
+          2,
+          8,
+          11,
+          14
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          56,
+          59,
+          61,
+          85,
+          87,
+          89,
+          108,
+          110,
+          112,
+          133,
+          135,
+          188,
+          189,
+          190,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          204,
+          205,
+          206,
+          210,
+          211,
+          212,
+          215,
+          216,
+          217,
+          222,
+          223,
+          227
+        ]
+      }
+    ],
+    "building_lights": [
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          760
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          541
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          647,
+          649,
+          651,
+          653
+        ],
+        "box": [
+          0,
+          0,
+          13,
+          2
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          637,
+          639,
+          643
+        ],
+        "box": [
+          0,
+          0,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          641
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          631
+        ],
+        "box": [
+          0,
+          5,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          629,
+          633
+        ],
+        "box": [
+          0,
+          5,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          742
+        ],
+        "box": [
+          0,
+          12,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          531
+        ],
+        "box": [
+          1,
+          14,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          645
+        ],
+        "box": [
+          2,
+          0,
+          13,
+          2
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          635
+        ],
+        "box": [
+          2,
+          0,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          625
+        ],
+        "box": [
+          2,
+          14,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          627
+        ],
+        "box": [
+          3,
+          5,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          537
+        ],
+        "box": [
+          6,
+          0,
+          10,
+          4
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          764
+        ],
+        "box": [
+          6,
+          0,
+          11,
+          5
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          746
+        ],
+        "box": [
+          6,
+          13,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          758
+        ],
+        "box": [
+          7,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          740
+        ],
+        "box": [
+          7,
+          12,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          539
+        ],
+        "box": [
+          8,
+          0,
+          16,
+          6
+        ]
+      },
+      {
+        "kind": "window",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          529
+        ],
+        "box": [
+          10,
+          14,
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          349
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          351
+        ],
+        "box": [
+          0,
+          10,
+          2,
+          14
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          347
+        ],
+        "box": [
+          14,
+          10,
+          16,
+          14
+        ]
+      }
+    ]
+  }
+}

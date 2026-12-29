@@ -1,0 +1,19 @@
+{
+  "id": "windy-cape-head",
+  "source": {
+    "file": "maps/windy_cape_head.tmj",
+    "sha256": "3506b9747765689cc3b74f2fd16f81b321d406996e46744adeafd38c8bee3444"
+  },
+  "name": {
+    "en": "CAPE HEADLAND",
+    "fr": "POINTE DU CAP"
+  },
+  "primary_tileset": "frontier-isle:tileset/windy-cape-head",
+  "secondary_tileset": "frontier-isle:tileset/windy-cape-head",
+  "weather": "sunny",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-route",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

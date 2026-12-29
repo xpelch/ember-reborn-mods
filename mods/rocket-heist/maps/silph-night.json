@@ -1,0 +1,19 @@
+{
+  "id": "silph-night",
+  "source": {
+    "file": "maps/silph_night.tmj",
+    "sha256": "d24ff10f0f8a5eb3f009e5e4a87037f01f313d419e70605f18bbc3f3530e56f5"
+  },
+  "name": {
+    "en": "SILPH LAB (NIGHT)",
+    "fr": "LABO SYLPHE (NUIT)"
+  },
+  "primary_tileset": "rocket-heist:tileset/silph-night",
+  "secondary_tileset": "rocket-heist:tileset/silph-night",
+  "weather": "shade",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-rocket-hideout",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stadium-arena",
+  "source": {
+    "file": "maps/stadium_arena.tmj",
+    "sha256": "54c10fda4cf473a25419edc008c816c8ab11eb665c00c2edf68cffb9b53a6360"
+  },
+  "name": {
+    "en": "STADIUM ARENA",
+    "fr": "ARENE STADE"
+  },
+  "primary_tileset": "steal-draft:tileset/stadium-arena",
+  "secondary_tileset": "steal-draft:tileset/stadium-arena",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-gym",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

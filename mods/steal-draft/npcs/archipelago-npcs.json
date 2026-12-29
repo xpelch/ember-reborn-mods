@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "draft-ball-1",
+    "map": "steal-draft:map/draft-hall",
+    "x": 2,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-1",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "charizard",
+        "blastoise",
+        "blaziken",
+        "ninetales"
+      ]
+    },
+    "script": "draft-ball-1"
+  },
+  {
+    "id": "draft-ball-2",
+    "map": "steal-draft:map/draft-hall",
+    "x": 4,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-2",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "jolteon",
+        "venusaur",
+        "gardevoir",
+        "rhydon"
+      ]
+    },
+    "script": "draft-ball-2"
+  },
+  {
+    "id": "draft-ball-3",
+    "map": "steal-draft:map/draft-hall",
+    "x": 2,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-3",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "alakazam",
+        "machamp",
+        "swampert",
+        "hariyama"
+      ]
+    },
+    "script": "draft-ball-3"
+  },
+  {
+    "id": "draft-ball-4",
+    "map": "steal-draft:map/draft-hall",
+    "x": 4,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-4",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "gengar",
+        "steelix",
+        "raichu",
+        "slowking"
+      ]
+    },
+    "script": "draft-ball-4"
+  },
+  {
+    "id": "draft-ball-5",
+    "map": "steal-draft:map/draft-hall",
+    "x": 12,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-5",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "dugtrio",
+        "umbreon",
+        "scizor",
+        "miltank"
+      ]
+    },
+    "script": "draft-ball-5"
+  },
+  {
+    "id": "draft-ball-6",
+    "map": "steal-draft:map/draft-hall",
+    "x": 14,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-6",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "sharpedo",
+        "muk",
+        "hypno",
+        "absol"
+      ]
+    },
+    "script": "draft-ball-6"
+  },
+  {
+    "id": "draft-ball-7",
+    "map": "steal-draft:map/draft-hall",
+    "x": 12,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-7",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "tauros",
+        "porygon2",
+        "ursaring",
+        "altaria"
+      ]
+    },
+    "script": "draft-ball-7"
+  },
+  {
+    "id": "draft-ball-8",
+    "map": "steal-draft:map/draft-hall",
+    "x": 14,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-ball-8",
+    "pokemon": {
+      "var": "draft-table",
+      "species": [
+        "sceptile",
+        "donphan",
+        "magcargo",
+        "medicham"
+      ]
+    },
+    "script": "draft-ball-8"
+  },
+  {
+    "id": "draft-rival",
+    "map": "steal-draft:map/draft-hall",
+    "x": 8,
+    "y": 6,
+    "facing": "north",
+    "appearance": "pokemon:appearance/blue",
+    "solid": true,
+    "visibility_flag": "draft-rival-hide",
+    "script": "draft-rival-talk"
+  },
+  {
+    "id": "draft-rival-mon-1",
+    "map": "steal-draft:map/draft-hall",
+    "x": 6,
+    "y": 9,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-rival-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 1
+    },
+    "script": "draft-rival-mon-talk"
+  },
+  {
+    "id": "draft-rival-mon-2",
+    "map": "steal-draft:map/draft-hall",
+    "x": 8,
+    "y": 9,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-rival-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 2
+    },
+    "script": "draft-rival-mon-talk"
+  },
+  {
+    "id": "draft-rival-mon-3",
+    "map": "steal-draft:map/draft-hall",
+    "x": 10,
+    "y": 9,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "draft-rival-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 3
+    },
+    "script": "draft-rival-mon-talk"
+  },
+  {
+    "id": "draft-marshal",
+    "map": "steal-draft:map/draft-hall",
+    "x": 5,
+    "y": 10,
+    "facing": "east",
+    "appearance": "pokemon:appearance/prof-oak",
+    "solid": true,
+    "script": "draft-marshal"
+  },
+  {
+    "id": "scout-opp-01",
+    "map": "steal-draft:map/archipelago",
+    "x": 20,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/blaine",
+    "solid": true,
+    "visibility_flag": "opp-01-hide",
+    "script": "scout-opp-01"
+  },
+  {
+    "id": "scout-opp-02",
+    "map": "steal-draft:map/archipelago",
+    "x": 38,
+    "y": 17,
+    "facing": "west",
+    "appearance": "pokemon:appearance/swimmer-f-land",
+    "solid": true,
+    "visibility_flag": "opp-02-hide",
+    "script": "scout-opp-02"
+  },
+  {
+    "id": "scout-opp-03",
+    "map": "steal-draft:map/archipelago",
+    "x": 20,
+    "y": 34,
+    "facing": "north",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "opp-03-hide",
+    "script": "scout-opp-03"
+  },
+  {
+    "id": "scout-opp-04",
+    "map": "steal-draft:map/archipelago",
+    "x": 6,
+    "y": 17,
+    "facing": "east",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "opp-04-hide",
+    "script": "scout-opp-04"
+  },
+  {
+    "id": "scout-opp-05",
+    "map": "steal-draft:map/archipelago",
+    "x": 22,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rocker",
+    "solid": true,
+    "visibility_flag": "opp-05-hide",
+    "script": "scout-opp-05"
+  },
+  {
+    "id": "scout-opp-06",
+    "map": "steal-draft:map/archipelago",
+    "x": 40,
+    "y": 17,
+    "facing": "west",
+    "appearance": "pokemon:appearance/cooltrainer-f",
+    "solid": true,
+    "visibility_flag": "opp-06-hide",
+    "script": "scout-opp-06"
+  },
+  {
+    "id": "scout-opp-07",
+    "map": "steal-draft:map/archipelago",
+    "x": 22,
+    "y": 34,
+    "facing": "north",
+    "appearance": "pokemon:appearance/channeler",
+    "solid": true,
+    "visibility_flag": "opp-07-hide",
+    "script": "scout-opp-07"
+  },
+  {
+    "id": "scout-opp-08",
+    "map": "steal-draft:map/archipelago",
+    "x": 8,
+    "y": 17,
+    "facing": "east",
+    "appearance": "pokemon:appearance/biker",
+    "solid": true,
+    "visibility_flag": "opp-08-hide",
+    "script": "scout-opp-08"
+  },
+  {
+    "id": "scout-opp-09",
+    "map": "steal-draft:map/archipelago",
+    "x": 25,
+    "y": 34,
+    "facing": "north",
+    "appearance": "pokemon:appearance/beauty",
+    "solid": true,
+    "visibility_flag": "opp-09-hide",
+    "script": "scout-opp-09"
+  },
+  {
+    "id": "scout-opp-10",
+    "map": "steal-draft:map/archipelago",
+    "x": 6,
+    "y": 19,
+    "facing": "east",
+    "appearance": "pokemon:appearance/black-belt",
+    "solid": true,
+    "visibility_flag": "opp-10-hide",
+    "script": "scout-opp-10"
+  },
+  {
+    "id": "scout-opp-11",
+    "map": "steal-draft:map/archipelago",
+    "x": 25,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cooltrainer-m",
+    "solid": true,
+    "visibility_flag": "opp-11-hide",
+    "script": "scout-opp-11"
+  },
+  {
+    "id": "scout-opp-12",
+    "map": "steal-draft:map/archipelago",
+    "x": 38,
+    "y": 19,
+    "facing": "west",
+    "appearance": "pokemon:appearance/lorelei",
+    "solid": true,
+    "visibility_flag": "opp-12-hide",
+    "script": "scout-opp-12"
+  },
+  {
+    "id": "scout-opp-13",
+    "map": "steal-draft:map/archipelago",
+    "x": 27,
+    "y": 34,
+    "facing": "north",
+    "appearance": "pokemon:appearance/lance",
+    "solid": true,
+    "visibility_flag": "opp-13-hide",
+    "script": "scout-opp-13"
+  },
+  {
+    "id": "scout-opp-14",
+    "map": "steal-draft:map/archipelago",
+    "x": 8,
+    "y": 19,
+    "facing": "east",
+    "appearance": "pokemon:appearance/agatha",
+    "solid": true,
+    "visibility_flag": "opp-14-hide",
+    "script": "scout-opp-14"
+  },
+  {
+    "id": "scout-opp-15",
+    "map": "steal-draft:map/archipelago",
+    "x": 27,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/koga",
+    "solid": true,
+    "visibility_flag": "opp-15-hide",
+    "script": "scout-opp-15"
+  },
+  {
+    "id": "scout-opp-16",
+    "map": "steal-draft:map/archipelago",
+    "x": 40,
+    "y": 19,
+    "facing": "west",
+    "appearance": "pokemon:appearance/misty",
+    "solid": true,
+    "visibility_flag": "opp-16-hide",
+    "script": "scout-opp-16"
+  },
+  {
+    "id": "island-mon-north-1",
+    "map": "steal-draft:map/archipelago",
+    "x": 21,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "north-star",
+      "species": [
+        "arcanine",
+        "magneton",
+        "aerodactyl",
+        "metagross"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-north-2",
+    "map": "steal-draft:map/archipelago",
+    "x": 23,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "north-star",
+      "species": [
+        "camerupt",
+        "electabuzz",
+        "houndoom",
+        "flygon"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-north-3",
+    "map": "steal-draft:map/archipelago",
+    "x": 25,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "north-star",
+      "species": [
+        "rapidash",
+        "electrode",
+        "persian",
+        "pinsir"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-east-1",
+    "map": "steal-draft:map/archipelago",
+    "x": 38,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "east-star",
+      "species": [
+        "vaporeon",
+        "dodrio",
+        "jynx",
+        "kingdra"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-east-2",
+    "map": "steal-draft:map/archipelago",
+    "x": 40,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "east-star",
+      "species": [
+        "lanturn",
+        "crobat",
+        "cloyster",
+        "ampharos"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-east-3",
+    "map": "steal-draft:map/archipelago",
+    "x": 42,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "east-star",
+      "species": [
+        "seaking",
+        "pidgeot",
+        "dewgong",
+        "poliwrath"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-south-1",
+    "map": "steal-draft:map/archipelago",
+    "x": 21,
+    "y": 35,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "south-star",
+      "species": [
+        "exeggutor",
+        "slowbro",
+        "starmie",
+        "dragonite"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-south-2",
+    "map": "steal-draft:map/archipelago",
+    "x": 23,
+    "y": 35,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "south-star",
+      "species": [
+        "breloom",
+        "espeon",
+        "lapras",
+        "gyarados"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-south-3",
+    "map": "steal-draft:map/archipelago",
+    "x": 25,
+    "y": 35,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "south-star",
+      "species": [
+        "parasect",
+        "mr-mime",
+        "golduck",
+        "kabutops"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-west-1",
+    "map": "steal-draft:map/archipelago",
+    "x": 5,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "west-star",
+      "species": [
+        "marowak",
+        "nidoking",
+        "heracross",
+        "snorlax"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-west-2",
+    "map": "steal-draft:map/archipelago",
+    "x": 7,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "west-star",
+      "species": [
+        "skarmory",
+        "weezing",
+        "kangaskhan",
+        "milotic"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "island-mon-west-3",
+    "map": "steal-draft:map/archipelago",
+    "x": 9,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "var": "west-star",
+      "species": [
+        "onix",
+        "arbok",
+        "hitmonchan",
+        "lickitung"
+      ]
+    },
+    "script": "island-star-talk"
+  },
+  {
+    "id": "revenge-mon-north",
+    "map": "steal-draft:map/archipelago",
+    "x": 27,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "revenge-north-hide",
+    "pokemon": {
+      "box": 3,
+      "position": 1
+    },
+    "script": "revenge-mon-talk"
+  },
+  {
+    "id": "revenge-mon-east",
+    "map": "steal-draft:map/archipelago",
+    "x": 42,
+    "y": 20,
+    "facing": "west",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "revenge-east-hide",
+    "pokemon": {
+      "box": 3,
+      "position": 1
+    },
+    "script": "revenge-mon-talk"
+  },
+  {
+    "id": "revenge-mon-south",
+    "map": "steal-draft:map/archipelago",
+    "x": 27,
+    "y": 35,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "revenge-south-hide",
+    "pokemon": {
+      "box": 3,
+      "position": 1
+    },
+    "script": "revenge-mon-talk"
+  },
+  {
+    "id": "revenge-mon-west",
+    "map": "steal-draft:map/archipelago",
+    "x": 5,
+    "y": 20,
+    "facing": "east",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "revenge-west-hide",
+    "pokemon": {
+      "box": 3,
+      "position": 1
+    },
+    "script": "revenge-mon-talk"
+  },
+  {
+    "id": "plaza-gossip-1",
+    "map": "steal-draft:map/archipelago",
+    "x": 21,
+    "y": 21,
+    "facing": "east",
+    "appearance": "pokemon:appearance/lass",
+    "solid": true,
+    "script": "gossip-rival-steal"
+  },
+  {
+    "id": "plaza-gossip-2",
+    "map": "steal-draft:map/archipelago",
+    "x": 27,
+    "y": 22,
+    "facing": "west",
+    "appearance": "pokemon:appearance/youngster",
+    "solid": true,
+    "script": "gossip-bracket-talk"
+  },
+  {
+    "id": "plaza-guide",
+    "map": "steal-draft:map/archipelago",
+    "x": 19,
+    "y": 24,
+    "facing": "south",
+    "appearance": "pokemon:appearance/gym-guy",
+    "solid": true,
+    "script": "plaza-guide-talk"
+  },
+  {
+    "id": "lobby-nurse",
+    "map": "steal-draft:map/stadium-lobby",
+    "x": 3,
+    "y": 5,
+    "facing": "east",
+    "appearance": "pokemon:appearance/nurse",
+    "solid": true,
+    "script": "lobby-nurse-heal"
+  },
+  {
+    "id": "lobby-reception",
+    "map": "steal-draft:map/stadium-lobby",
+    "x": 11,
+    "y": 6,
+    "facing": "west",
+    "appearance": "pokemon:appearance/union-room-receptionist",
+    "solid": true,
+    "script": "lobby-reception-talk"
+  },
+  {
+    "id": "lobby-steward",
+    "map": "steal-draft:map/stadium-lobby",
+    "x": 13,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/gentleman",
+    "solid": true,
+    "script": "lobby-steward-loan"
+  },
+  {
+    "id": "lobby-gossip-1",
+    "map": "steal-draft:map/stadium-lobby",
+    "x": 3,
+    "y": 8,
+    "facing": "east",
+    "appearance": "pokemon:appearance/woman-1",
+    "solid": true,
+    "script": "gossip-rival-steal"
+  },
+  {
+    "id": "lobby-gossip-2",
+    "map": "steal-draft:map/stadium-lobby",
+    "x": 11,
+    "y": 8,
+    "facing": "west",
+    "appearance": "pokemon:appearance/man",
+    "solid": true,
+    "script": "gossip-bracket-talk"
+  },
+  {
+    "id": "arena-referee",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 4,
+    "y": 10,
+    "facing": "east",
+    "appearance": "pokemon:appearance/gym-guy",
+    "solid": true,
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-01",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/blaine",
+    "solid": true,
+    "visibility_flag": "arena-opp-01-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-02",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/swimmer-f-land",
+    "solid": true,
+    "visibility_flag": "arena-opp-02-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-03",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "arena-opp-03-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-04",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "arena-opp-04-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-05",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rocker",
+    "solid": true,
+    "visibility_flag": "arena-opp-05-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-06",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cooltrainer-f",
+    "solid": true,
+    "visibility_flag": "arena-opp-06-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-07",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/channeler",
+    "solid": true,
+    "visibility_flag": "arena-opp-07-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-08",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/biker",
+    "solid": true,
+    "visibility_flag": "arena-opp-08-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-09",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/beauty",
+    "solid": true,
+    "visibility_flag": "arena-opp-09-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-10",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/black-belt",
+    "solid": true,
+    "visibility_flag": "arena-opp-10-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-11",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cooltrainer-m",
+    "solid": true,
+    "visibility_flag": "arena-opp-11-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-12",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lorelei",
+    "solid": true,
+    "visibility_flag": "arena-opp-12-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-13",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lance",
+    "solid": true,
+    "visibility_flag": "arena-opp-13-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-14",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/agatha",
+    "solid": true,
+    "visibility_flag": "arena-opp-14-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-15",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/koga",
+    "solid": true,
+    "visibility_flag": "arena-opp-15-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-opp-16",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 9,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/misty",
+    "solid": true,
+    "visibility_flag": "arena-opp-16-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "arena-rival-standin",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 14,
+    "y": 9,
+    "facing": "west",
+    "appearance": "pokemon:appearance/blue",
+    "solid": true,
+    "visibility_flag": "rival-arena-hide",
+    "script": "arena-start-match"
+  },
+  {
+    "id": "rival-mon-1",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 6,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-1-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 1
+    },
+    "script": "rival-court-mon-1"
+  },
+  {
+    "id": "rival-mon-2",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 8,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-2-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 2
+    },
+    "script": "rival-court-mon-2"
+  },
+  {
+    "id": "rival-mon-3",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 10,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-3-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 3
+    },
+    "script": "rival-court-mon-3"
+  },
+  {
+    "id": "rival-mon-4",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 12,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-4-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 4
+    },
+    "script": "rival-court-mon-4"
+  },
+  {
+    "id": "rival-mon-5",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 7,
+    "y": 13,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-5-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 5
+    },
+    "script": "rival-court-mon-5"
+  },
+  {
+    "id": "rival-mon-6",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 11,
+    "y": 13,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "rival-mon-6-hide",
+    "pokemon": {
+      "box": 1,
+      "position": 6
+    },
+    "script": "rival-court-mon-6"
+  },
+  {
+    "id": "steal-ball-1",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 8,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "steal-ball-1",
+    "pokemon": {
+      "var": "court-opp",
+      "species": [
+        "arcanine",
+        "vaporeon",
+        "exeggutor",
+        "marowak",
+        "magneton",
+        "dodrio",
+        "slowbro",
+        "nidoking",
+        "starmie",
+        "heracross",
+        "aerodactyl",
+        "jynx",
+        "dragonite",
+        "snorlax",
+        "metagross",
+        "kingdra"
+      ]
+    },
+    "script": "court-ball-1"
+  },
+  {
+    "id": "steal-ball-2",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 10,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "steal-ball-2",
+    "pokemon": {
+      "var": "court-opp",
+      "species": [
+        "camerupt",
+        "lanturn",
+        "breloom",
+        "skarmory",
+        "electabuzz",
+        "crobat",
+        "espeon",
+        "weezing",
+        "lapras",
+        "kangaskhan",
+        "houndoom",
+        "cloyster",
+        "gyarados",
+        "milotic",
+        "flygon",
+        "ampharos"
+      ]
+    },
+    "script": "court-ball-2"
+  },
+  {
+    "id": "steal-ball-3",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 12,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "steal-ball-3",
+    "pokemon": {
+      "var": "court-opp",
+      "species": [
+        "rapidash",
+        "seaking",
+        "parasect",
+        "onix",
+        "electrode",
+        "pidgeot",
+        "mr-mime",
+        "arbok",
+        "golduck",
+        "hitmonchan",
+        "persian",
+        "dewgong",
+        "kabutops",
+        "lickitung",
+        "pinsir",
+        "poliwrath"
+      ]
+    },
+    "script": "court-ball-3"
+  },
+  {
+    "id": "revenge-court-mon",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 6,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "revenge-court-hide",
+    "pokemon": {
+      "box": 3,
+      "position": 1
+    },
+    "script": "revenge-court-steal"
+  },
+  {
+    "id": "champ-mon-1",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 6,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 1
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "champ-mon-2",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 8,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 2
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "champ-mon-3",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 10,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 3
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "champ-mon-4",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 12,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 4
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "champ-mon-5",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 7,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 5
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "champ-mon-6",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 11,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "pokemon": {
+      "box": 2,
+      "position": 6
+    },
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "arena-fan-1",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 3,
+    "y": 8,
+    "facing": "east",
+    "appearance": "pokemon:appearance/boy",
+    "solid": true,
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "arena-fan-2",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 3,
+    "y": 11,
+    "facing": "east",
+    "appearance": "pokemon:appearance/little-girl",
+    "solid": true,
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "arena-fan-3",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 15,
+    "y": 8,
+    "facing": "west",
+    "appearance": "pokemon:appearance/lass",
+    "solid": true,
+    "script": "arena-fan-cheer"
+  },
+  {
+    "id": "arena-fan-4",
+    "map": "steal-draft:map/stadium-arena",
+    "x": 15,
+    "y": 11,
+    "facing": "west",
+    "appearance": "pokemon:appearance/youngster",
+    "solid": true,
+    "script": "arena-fan-cheer"
+  }
+]

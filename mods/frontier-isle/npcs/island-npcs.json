@@ -1,0 +1,517 @@
+[
+  {
+    "id": "supply-crate",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 13,
+    "y": 21,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "script": "beach-crate"
+  },
+  {
+    "id": "island-notebook",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 15,
+    "y": 20,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clipboard",
+    "solid": true,
+    "script": "notebook-read"
+  },
+  {
+    "id": "plaza-notebook",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 15,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clipboard",
+    "solid": true,
+    "script": "notebook-read"
+  },
+  {
+    "id": "wreck-sign",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 7,
+    "y": 21,
+    "facing": "south",
+    "appearance": "pokemon:appearance/leftover-sign",
+    "solid": true,
+    "script": "wrecked-boat"
+  },
+  {
+    "id": "dock-sign",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 20,
+    "y": 22,
+    "facing": "south",
+    "appearance": "pokemon:appearance/leftover-sign",
+    "solid": true,
+    "script": "site-dock"
+  },
+  {
+    "id": "settler-mara",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 15,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/picnicker",
+    "solid": true,
+    "visibility_flag": "hide-mara",
+    "script": "talk-mara"
+  },
+  {
+    "id": "settler-bram",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 20,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/worker-m",
+    "solid": true,
+    "visibility_flag": "hide-bram",
+    "script": "talk-bram"
+  },
+  {
+    "id": "settler-tessa",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 20,
+    "y": 13,
+    "facing": "north",
+    "appearance": "pokemon:appearance/cooltrainer-f",
+    "solid": true,
+    "visibility_flag": "hide-tessa",
+    "script": "talk-tessa"
+  },
+  {
+    "id": "ferry-captain",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 18,
+    "y": 22,
+    "facing": "north",
+    "appearance": "pokemon:appearance/captain",
+    "solid": true,
+    "visibility_flag": "hide-ferry",
+    "script": "ferry-captain-talk"
+  },
+  {
+    "id": "ferry-ship",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 16,
+    "y": 22,
+    "facing": "north",
+    "appearance": "pokemon:appearance/seagallop",
+    "solid": true,
+    "visibility_flag": "hide-ferry",
+    "script": "ferry-ship-talk"
+  },
+  {
+    "id": "worker-sawmill-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 5,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machop",
+    "solid": true,
+    "script": "talk-sawmill-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 1
+    }
+  },
+  {
+    "id": "worker-sawmill-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 10,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machop",
+    "solid": true,
+    "script": "talk-sawmill-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 2
+    }
+  },
+  {
+    "id": "worker-farm-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 29,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/psyduck",
+    "solid": true,
+    "script": "talk-farm-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 3
+    }
+  },
+  {
+    "id": "worker-farm-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 23,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/psyduck",
+    "solid": true,
+    "script": "talk-farm-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 4
+    }
+  },
+  {
+    "id": "worker-mine-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 29,
+    "y": 17,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "script": "talk-mine-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 5
+    }
+  },
+  {
+    "id": "worker-mine-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 24,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "script": "talk-mine-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 6
+    }
+  },
+  {
+    "id": "worker-spring-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 16,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowpoke",
+    "solid": true,
+    "script": "talk-spring-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 7
+    }
+  },
+  {
+    "id": "worker-spring-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 20,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowpoke",
+    "solid": true,
+    "script": "talk-spring-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 8
+    }
+  },
+  {
+    "id": "worker-workshop-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 6,
+    "y": 18,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "script": "talk-workshop-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 9
+    }
+  },
+  {
+    "id": "worker-workshop-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 10,
+    "y": 17,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "script": "talk-workshop-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 10
+    }
+  },
+  {
+    "id": "worker-dock-1",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 19,
+    "y": 21,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pidgeot",
+    "solid": true,
+    "script": "talk-dock-w1",
+    "pokemon": {
+      "box": 14,
+      "position": 11
+    }
+  },
+  {
+    "id": "worker-dock-2",
+    "map": "frontier-isle:map/frontier-village",
+    "x": 21,
+    "y": 21,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pidgeot",
+    "solid": true,
+    "script": "talk-dock-w2",
+    "pokemon": {
+      "box": 14,
+      "position": 12
+    }
+  },
+  {
+    "id": "stash-woods",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 6,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "cache-woods",
+    "script": "cache-woods"
+  },
+  {
+    "id": "stash-meadow",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 18,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "cache-meadow",
+    "script": "cache-meadow"
+  },
+  {
+    "id": "stash-quarry",
+    "map": "frontier-isle:map/iron-quarry-deep",
+    "x": 10,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "cache-quarry",
+    "script": "cache-quarry"
+  },
+  {
+    "id": "stash-cape",
+    "map": "frontier-isle:map/windy-cape-head",
+    "x": 6,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "cache-cape",
+    "script": "cache-cape"
+  },
+  {
+    "id": "forage-w1",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 24,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-w1",
+    "script": "forage-w1"
+  },
+  {
+    "id": "forage-w2",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 20,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-w2",
+    "script": "forage-w2"
+  },
+  {
+    "id": "forage-w3",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 11,
+    "y": 18,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-w3",
+    "script": "forage-w3"
+  },
+  {
+    "id": "forage-w4",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 14,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-w4",
+    "script": "forage-w4"
+  },
+  {
+    "id": "forage-w5",
+    "map": "frontier-isle:map/timber-woods",
+    "x": 5,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-w5",
+    "script": "forage-w5"
+  },
+  {
+    "id": "forage-m1",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 6,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-m1",
+    "script": "forage-m1"
+  },
+  {
+    "id": "forage-m2",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 14,
+    "y": 19,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-m2",
+    "script": "forage-m2"
+  },
+  {
+    "id": "forage-m3",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 19,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-m3",
+    "script": "forage-m3"
+  },
+  {
+    "id": "forage-m4",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 14,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-m4",
+    "script": "forage-m4"
+  },
+  {
+    "id": "forage-m5",
+    "map": "frontier-isle:map/sunlit-meadow",
+    "x": 5,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-m5",
+    "script": "forage-m5"
+  },
+  {
+    "id": "forage-q1",
+    "map": "frontier-isle:map/iron-quarry",
+    "x": 9,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rock-smash-rock",
+    "solid": true,
+    "visibility_flag": "forage-q1",
+    "script": "forage-q1"
+  },
+  {
+    "id": "forage-q2",
+    "map": "frontier-isle:map/iron-quarry",
+    "x": 17,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rock-smash-rock",
+    "solid": true,
+    "visibility_flag": "forage-q2",
+    "script": "forage-q2"
+  },
+  {
+    "id": "forage-q3",
+    "map": "frontier-isle:map/iron-quarry-deep",
+    "x": 5,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rock-smash-rock",
+    "solid": true,
+    "visibility_flag": "forage-q3",
+    "script": "forage-q3"
+  },
+  {
+    "id": "forage-q4",
+    "map": "frontier-isle:map/iron-quarry-deep",
+    "x": 10,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rock-smash-rock",
+    "solid": true,
+    "visibility_flag": "forage-q4",
+    "script": "forage-q4"
+  },
+  {
+    "id": "forage-c1",
+    "map": "frontier-isle:map/windy-cape",
+    "x": 21,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-c1",
+    "script": "forage-c1"
+  },
+  {
+    "id": "forage-c2",
+    "map": "frontier-isle:map/windy-cape",
+    "x": 16,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rock-smash-rock",
+    "solid": true,
+    "visibility_flag": "forage-c2",
+    "script": "forage-c2"
+  },
+  {
+    "id": "forage-c3",
+    "map": "frontier-isle:map/windy-cape-head",
+    "x": 12,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-c3",
+    "script": "forage-c3"
+  },
+  {
+    "id": "forage-c4",
+    "map": "frontier-isle:map/windy-cape-head",
+    "x": 8,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cut-tree",
+    "solid": true,
+    "visibility_flag": "forage-c4",
+    "script": "forage-c4"
+  }
+]

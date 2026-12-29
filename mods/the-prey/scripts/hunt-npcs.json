@@ -1,0 +1,2285 @@
+[
+  {
+    "id": "fallen-hunter-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "after_win"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Stay ahead of ENTEI! See the\ntrapper outside VIRIDIAN CENTER.",
+          "fr": "Garde l'avance sur ENTEI ! Vois\nle trappeur au CENTRE JADIELLE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "after_win"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You caught ENTEI! My team can\nfinally rest easy now.",
+          "fr": "Tu as capturé ENTEI ! Mon équipe\npeut enfin dormir en paix."
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "trapper-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "check_caught"
+      },
+      {
+        "op": "set_var",
+        "var": "hunt-active",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "flee-goal",
+        "value": 4
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 100
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "check_caught"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "after_victory"
+      },
+      {
+        "op": "if_flag",
+        "flag": "trapper-met",
+        "is_set": true,
+        "goto": "menu"
+      },
+      {
+        "op": "set_flag",
+        "flag": "trapper-met"
+      },
+      {
+        "op": "add_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-obtain-item",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Heard that roar? ENTEI hunts\nKANTO. Take a free SNARE TRAP!",
+          "fr": "Entendu ce cri ? ENTEI traque\nKANTO. Prends ce PIÈGE cadeau !"
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Set it on the stake beside me.\nOpen JOURNAL via START anytime.",
+          "fr": "Pose-le sur le piquet à côté.\nOuvre le CARNET via START."
+        }
+      },
+      {
+        "op": "label",
+        "name": "menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Traps({VAR:traps-carried}): hurt ENTEI.\nBait({VAR:bait-carried}): lures it in.",
+          "fr": "Pièges({VAR:traps-carried}): blessent.\nAppât({VAR:bait-carried}): attire ENTEI."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Partir"
+            },
+            "goto": "done"
+          },
+          {
+            "label": {
+              "en": "Snare Trap (300)",
+              "fr": "Piège (300)"
+            },
+            "goto": "buy_trap"
+          },
+          {
+            "label": {
+              "en": "Ember Bait (150)",
+              "fr": "Appât (150)"
+            },
+            "goto": "buy_bait"
+          },
+          {
+            "label": {
+              "en": "Open Journal",
+              "fr": "Ouvrir Carnet"
+            },
+            "goto": "open_journal"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "buy_trap"
+      },
+      {
+        "op": "take_money",
+        "amount": 300,
+        "if_missing": "no_money"
+      },
+      {
+        "op": "add_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-select",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bought a SNARE TRAP! Each new\nplace slows ENTEI & cuts HP.",
+          "fr": "PIÈGE acheté ! Chaque nouveau\nlieu ralentit ENTEI."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "buy_bait"
+      },
+      {
+        "op": "take_money",
+        "amount": 150,
+        "if_missing": "no_money"
+      },
+      {
+        "op": "add_var",
+        "var": "bait-carried",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-select",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bought EMBER BAIT! Pulls ENTEI\nto your snare in ~20 steps.",
+          "fr": "Appât acheté ! Attire ENTEI\nsur ton piège en ~20 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "no_money"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Not enough money! Fight trainers\nand come back to restock.",
+          "fr": "Pas assez d'argent ! Combats\ndes dresseurs et reviens."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "open_journal"
+      },
+      {
+        "op": "call",
+        "script": "journal-pages"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "after_victory"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You turned the hunt around\nand caught ENTEI! Legend!",
+          "fr": "Tu as renversé la chasse et\ncapturé ENTEI ! Quelle légende !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "apprentice-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "after_victory"
+      },
+      {
+        "op": "if_flag",
+        "flag": "trapper-met",
+        "is_set": true,
+        "goto": "menu"
+      },
+      {
+        "op": "set_flag",
+        "flag": "trapper-met"
+      },
+      {
+        "op": "add_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-obtain-item",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "I'm the trapper's apprentice!\nTake a free SNARE TRAP!",
+          "fr": "Je suis l'apprenti trappeur !\nPrends ce PIÈGE gratuit !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "menu"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Traps({VAR:traps-carried}): hurt ENTEI.\nBait({VAR:bait-carried}): lures it in.",
+          "fr": "Pièges({VAR:traps-carried}): blessent.\nAppât({VAR:bait-carried}): attire ENTEI."
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Partir"
+            },
+            "goto": "done"
+          },
+          {
+            "label": {
+              "en": "Snare Trap (300)",
+              "fr": "Piège (300)"
+            },
+            "goto": "buy_trap"
+          },
+          {
+            "label": {
+              "en": "Ember Bait (150)",
+              "fr": "Appât (150)"
+            },
+            "goto": "buy_bait"
+          },
+          {
+            "label": {
+              "en": "Open Journal",
+              "fr": "Ouvrir Carnet"
+            },
+            "goto": "open_journal"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "buy_trap"
+      },
+      {
+        "op": "take_money",
+        "amount": 300,
+        "if_missing": "no_money"
+      },
+      {
+        "op": "add_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-select",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bought a SNARE TRAP! Each new\nplace slows ENTEI & cuts HP.",
+          "fr": "PIÈGE acheté ! Chaque nouveau\nlieu ralentit ENTEI."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "buy_bait"
+      },
+      {
+        "op": "take_money",
+        "amount": 150,
+        "if_missing": "no_money"
+      },
+      {
+        "op": "add_var",
+        "var": "bait-carried",
+        "value": 1
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-select",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bought EMBER BAIT! Pulls ENTEI\nto your snare in ~20 steps.",
+          "fr": "Appât acheté ! Attire ENTEI\nsur ton piège en ~20 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "no_money"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Not enough money! Fight trainers\nand come back to restock.",
+          "fr": "Pas assez d'argent ! Combats\ndes dresseurs et reviens."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "open_journal"
+      },
+      {
+        "op": "call",
+        "script": "journal-pages"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "menu"
+      },
+      {
+        "op": "label",
+        "name": "after_victory"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Word reached me - you caught\nENTEI! Master will be proud!",
+          "fr": "La nouvelle court : tu as pris\nENTEI ! Le maître sera fier !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "journal-menu",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "not_started"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "finished"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "call",
+        "script": "journal-pages"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "not_started"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HUNTER'S JOURNAL\nGet a POKÉMON, then go north!",
+          "fr": "CARNET DE CHASSE\nPrends un POKÉMON, va au nord !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "finished"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HUNT COMPLETE!\nCaught ENTEI in {VAR:traps-sprung} snares.",
+          "fr": "CHASSE TERMINÉE !\nENTEI pris en {VAR:traps-sprung} pièges."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "journal-pages",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "top"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "HUNTER'S JOURNAL (B: Close)",
+          "fr": "CARNET DE CHASSE (B: Fermer)"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Where it is",
+              "fr": "Où il est"
+            },
+            "goto": "pg_where"
+          },
+          {
+            "label": {
+              "en": "What I know",
+              "fr": "Ce que je sais"
+            },
+            "goto": "pg_know"
+          },
+          {
+            "label": {
+              "en": "My traps",
+              "fr": "Mes pièges"
+            },
+            "goto": "pg_traps"
+          },
+          {
+            "label": {
+              "en": "Close",
+              "fr": "Fermer"
+            },
+            "goto": "close_all"
+          }
+        ],
+        "cancel": "close_all"
+      },
+      {
+        "op": "label",
+        "name": "pg_where"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "w_flee"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "w_rest"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Range: {NAME:entei-nearness}  HP: {VAR:entei-hp}%\nSnares:{VAR:traps-sprung}/9 Escapes:{VAR:escapes-count}",
+          "fr": "Distance:{NAME:entei-nearness} PV:{VAR:entei-hp}%\nPièges:{VAR:traps-sprung}/9 Fuites:{VAR:escapes-count}"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "top"
+      },
+      {
+        "op": "label",
+        "name": "w_rest"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Quiet ({VAR:rest-steps} steps left).\nHP:{VAR:entei-hp}%  Snares:{VAR:traps-sprung}/9",
+          "fr": "Calme ({VAR:rest-steps} pas restants).\nPV:{VAR:entei-hp}%  Pièges:{VAR:traps-sprung}/9"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "top"
+      },
+      {
+        "op": "label",
+        "name": "w_flee"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Fled: {NAME:entei-zone} ({VAR:entei-hp}% HP)!\nDrive it to {NAME:flee-goal}!",
+          "fr": "Fuit : {NAME:entei-zone} ({VAR:entei-hp}%)\nAccule-le à {NAME:flee-goal} !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "top"
+      },
+      {
+        "op": "label",
+        "name": "pg_know"
+      },
+      {
+        "op": "call",
+        "script": "journal-habits"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "top"
+      },
+      {
+        "op": "label",
+        "name": "pg_traps"
+      },
+      {
+        "op": "call",
+        "script": "journal-stakes"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "top"
+      },
+      {
+        "op": "label",
+        "name": "close_all"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "journal-stakes",
+    "commands": [
+      {
+        "op": "label",
+        "name": "st_top"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Bag: {VAR:traps-carried} trap, {VAR:bait-carried} bait\nNext: {NAME:next-stake} (B: Close)",
+          "fr": "Sac:{VAR:traps-carried} piège {VAR:bait-carried} appât\nSuiv.: {NAME:next-stake} (B: Quit)"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Early (Vir-Cape)",
+              "fr": "Début (Jad-Cap)"
+            },
+            "goto": "grp_early"
+          },
+          {
+            "label": {
+              "en": "Mid (Verm-Saff)",
+              "fr": "Milieu (Car-Saf)"
+            },
+            "goto": "grp_mid"
+          },
+          {
+            "label": {
+              "en": "Late (R12-Indigo)",
+              "fr": "Fin (R12-Indigo)"
+            },
+            "goto": "grp_late"
+          },
+          {
+            "label": {
+              "en": "Armed trap/bait",
+              "fr": "Piège et appât"
+            },
+            "goto": "grp_armed"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "st_back"
+          }
+        ],
+        "cancel": "st_close_all"
+      },
+      {
+        "op": "label",
+        "name": "grp_early"
+      },
+      {
+        "op": "label",
+        "name": "p_e1"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z01",
+        "is_set": true,
+        "goto": "e1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z02",
+        "is_set": true,
+        "goto": "e1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Viridian (Center): free\nPewter (Museum): free",
+          "fr": "Jadielle (Centre) : libre\nArgenta (Musée) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_e2"
+      },
+      {
+        "op": "label",
+        "name": "e1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Viridian (Center): free\nPewter (Museum): snapped",
+          "fr": "Jadielle (Centre) : libre\nArgenta (Musée) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_e2"
+      },
+      {
+        "op": "label",
+        "name": "e1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z02",
+        "is_set": true,
+        "goto": "e1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Viridian (Center): snapped\nPewter (Museum): free",
+          "fr": "Jadielle (Centre) : pris\nArgenta (Musée) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_e2"
+      },
+      {
+        "op": "label",
+        "name": "e1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Viridian (Center): snapped\nPewter (Museum): snapped",
+          "fr": "Jadielle (Centre) : pris\nArgenta (Musée) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_e2"
+      },
+      {
+        "op": "label",
+        "name": "p_e2"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z03",
+        "is_set": true,
+        "goto": "e2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z04",
+        "is_set": true,
+        "goto": "e2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Cerulean (NE house): free\nCape (Bridge): free",
+          "fr": "Azuria (NE) : libre\nCap (Pont) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "e2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Cerulean (NE house): free\nCape (Bridge): snapped",
+          "fr": "Azuria (NE) : libre\nCap (Pont) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "e2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z04",
+        "is_set": true,
+        "goto": "e2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Cerulean (NE house): snapped\nCape (Bridge): free",
+          "fr": "Azuria (NE) : pris\nCap (Pont) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "e2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Cerulean (NE house): snapped\nCape (Bridge): snapped",
+          "fr": "Azuria (NE) : pris\nCap (Pont) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "grp_mid"
+      },
+      {
+        "op": "label",
+        "name": "p_m1"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z07",
+        "is_set": true,
+        "goto": "m1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z05",
+        "is_set": true,
+        "goto": "m1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Vermilion (Center): free\nLavender (Tower): free",
+          "fr": "Carmin (Centre) : libre\nLavanville (Tour) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_m2"
+      },
+      {
+        "op": "label",
+        "name": "m1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Vermilion (Center): free\nLavender (Tower): snapped",
+          "fr": "Carmin (Centre) : libre\nLavanville (Tour) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_m2"
+      },
+      {
+        "op": "label",
+        "name": "m1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z05",
+        "is_set": true,
+        "goto": "m1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Vermilion (Center): snapped\nLavender (Tower): free",
+          "fr": "Carmin (Centre) : pris\nLavanville (Tour) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_m2"
+      },
+      {
+        "op": "label",
+        "name": "m1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Vermilion (Center): snapped\nLavender (Tower): snapped",
+          "fr": "Carmin (Centre) : pris\nLavanville (Tour) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_m2"
+      },
+      {
+        "op": "label",
+        "name": "p_m2"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z08",
+        "is_set": true,
+        "goto": "m2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z06",
+        "is_set": true,
+        "goto": "m2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Celadon (Pond): free\nSaffron (Silph): free",
+          "fr": "Céladopole (Lac) : libre\nSafrania (Sylphe) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "m2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Celadon (Pond): free\nSaffron (Silph): snapped",
+          "fr": "Céladopole (Lac) : libre\nSafrania (Sylphe) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "m2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z06",
+        "is_set": true,
+        "goto": "m2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Celadon (Pond): snapped\nSaffron (Silph): free",
+          "fr": "Céladopole (Lac) : pris\nSafrania (Sylphe) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "m2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Celadon (Pond): snapped\nSaffron (Silph): snapped",
+          "fr": "Céladopole (Lac) : pris\nSafrania (Sylphe) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "grp_late"
+      },
+      {
+        "op": "label",
+        "name": "p_l1"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z09",
+        "is_set": true,
+        "goto": "l1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z11",
+        "is_set": true,
+        "goto": "l1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 12 (north pier): free\nFuchsia (Safari): free",
+          "fr": "Rte 12 (quai nord) : libre\nParmanie (Safari) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_l2"
+      },
+      {
+        "op": "label",
+        "name": "l1_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 12 (north pier): free\nFuchsia (Safari): snapped",
+          "fr": "Rte 12 (quai nord) : libre\nParmanie (Safari) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_l2"
+      },
+      {
+        "op": "label",
+        "name": "l1_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z11",
+        "is_set": true,
+        "goto": "l1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 12 (north pier): snapped\nFuchsia (Safari): free",
+          "fr": "Rte 12 (quai nord) : pris\nParmanie (Safari) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_l2"
+      },
+      {
+        "op": "label",
+        "name": "l1_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 12 (north pier): snapped\nFuchsia (Safari): snapped",
+          "fr": "Rte 12 (quai nord) : pris\nParmanie (Safari) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "p_l2"
+      },
+      {
+        "op": "label",
+        "name": "p_l2"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z10",
+        "is_set": true,
+        "goto": "l2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z12",
+        "is_set": true,
+        "goto": "l2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 18 (East Gate): free\nIndigo (Center): free",
+          "fr": "Rte 18 (Porte Est) : libre\nIndigo (Centre) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "l2_ny"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 18 (East Gate): free\nIndigo (Center): snapped",
+          "fr": "Rte 18 (Porte Est) : libre\nIndigo (Centre) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "l2_1y"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z12",
+        "is_set": true,
+        "goto": "l2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 18 (East Gate): snapped\nIndigo (Center): free",
+          "fr": "Rte 18 (Porte Est) : pris\nIndigo (Centre) : libre"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "l2_yy"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Rte 18 (East Gate): snapped\nIndigo (Center): snapped",
+          "fr": "Rte 18 (Porte Est) : pris\nIndigo (Centre) : pris"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "grp_armed"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Armed: {NAME:trap-zone}\nBait: {NAME:bait-zone}",
+          "fr": "Armé : {NAME:trap-zone}\nAppât : {NAME:bait-zone}"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "st_top"
+      },
+      {
+        "op": "label",
+        "name": "st_back"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "st_close_all"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "journal-habits",
+    "commands": [
+      {
+        "op": "label",
+        "name": "h_top"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Habits: {VAR:habits-known}/4 (B: Close)",
+          "fr": "Habitudes : {VAR:habits-known}/4 (B: Quit)"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Water",
+              "fr": "Eau"
+            },
+            "goto": "h_water"
+          },
+          {
+            "label": {
+              "en": "Buildings",
+              "fr": "Bâtiments"
+            },
+            "goto": "h_bldg"
+          },
+          {
+            "label": {
+              "en": "After a fight",
+              "fr": "Après combat"
+            },
+            "goto": "h_rest"
+          },
+          {
+            "label": {
+              "en": "Ember Bait",
+              "fr": "Appât Braise"
+            },
+            "goto": "h_bait"
+          },
+          {
+            "label": {
+              "en": "Back",
+              "fr": "Retour"
+            },
+            "goto": "h_back"
+          }
+        ],
+        "cancel": "h_close_all"
+      },
+      {
+        "op": "label",
+        "name": "h_water"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-water",
+        "is_set": false,
+        "goto": "h_water_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KNOWN: Never crosses water.\nSea routes & Cinnabar are safe.",
+          "fr": "CONNU : Jamais sur l'eau.\nMer et Cramois'île sont sûres."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_water_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Unknown. Test if ENTEI can\nfollow you out onto the sea.",
+          "fr": "Inconnu. Teste si ENTEI peut\nte suivre sur la mer."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_bldg"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": false,
+        "goto": "h_bldg_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KNOWN: Won't enter buildings.\nHeal or walk 40 steps inside.",
+          "fr": "CONNU : N'entre jamais.\nSoigne-toi ou marche 40 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_bldg_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Unknown. Enter any building\nwhile ENTEI is in your area.",
+          "fr": "Inconnu. Entre dans un bâtiment\nquand ENTEI est dans ta zone."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_rest"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-rests",
+        "is_set": false,
+        "goto": "h_rest_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KNOWN: Burns 1 carried trap and\nrests 150 steps after a win.",
+          "fr": "CONNU : Brûle 1 piège sur toi et\nse repose 150 pas après un KO."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_rest_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Unknown. Watch what ENTEI does\nif it ever beats your team.",
+          "fr": "Inconnu. Observe ENTEI s'il\nparvient à vaincre ton équipe."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_bait"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-bait",
+        "is_set": false,
+        "goto": "h_bait_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "KNOWN: Sprints straight to\nEmber Bait from anywhere.",
+          "fr": "CONNU : Fonce droit sur l'Appât\nBraise depuis tout KANTO."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_bait_no"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Unknown. Drop Ember Bait at a\nstake and watch how it reacts.",
+          "fr": "Inconnu. Pose un Appât sur un\npiquet pour voir sa réaction."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "h_top"
+      },
+      {
+        "op": "label",
+        "name": "h_back"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "h_close_all"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "stake-menu",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "not_started"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "already_caught"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "{NAME:tmp-target} Trail Stake\nTraps: {VAR:traps-carried}  Bait: {VAR:bait-carried}",
+          "fr": "Piquet : {NAME:tmp-target}\nPièges:{VAR:traps-carried}  Appâts:{VAR:bait-carried}"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "Set Snare Trap",
+              "fr": "Poser un piège"
+            },
+            "goto": "set_trap"
+          },
+          {
+            "label": {
+              "en": "Drop Ember Bait",
+              "fr": "Poser un appât"
+            },
+            "goto": "drop_bait"
+          },
+          {
+            "label": {
+              "en": "Open Journal",
+              "fr": "Ouvrir Carnet"
+            },
+            "goto": "journal"
+          },
+          {
+            "label": {
+              "en": "Leave",
+              "fr": "Partir"
+            },
+            "goto": "done"
+          }
+        ],
+        "cancel": "done"
+      },
+      {
+        "op": "label",
+        "name": "set_trap"
+      },
+      {
+        "op": "call",
+        "script": "check-zone-snared"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_existing"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Already snared {NAME:tmp-target}!\nA 2nd will fail. Set anyway?",
+          "fr": "Déjà piégé à {NAME:tmp-target} !\nUn 2e échouera. Poser ?"
+        },
+        "yes": "check_existing",
+        "no": "done"
+      },
+      {
+        "op": "label",
+        "name": "check_existing"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "ask_move_trap"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-carried",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_traps"
+      },
+      {
+        "op": "sub_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "copy_var",
+        "var": "trap-zone",
+        "from": "tmp-target"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "check-zone-snared"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "trap_set_msg"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "trap_set_msg"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Snare armed in {NAME:trap-zone}!\nWalk ~30 steps or drop Bait.",
+          "fr": "Piège armé à {NAME:trap-zone} !\nMarche ~30 pas ou mets l'Appât."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "ask_move_trap"
+      },
+      {
+        "op": "yes_no",
+        "text": {
+          "en": "Trap is armed in {NAME:trap-zone}.\nMove it to {NAME:tmp-target}?",
+          "fr": "Piège armé à {NAME:trap-zone}.\nDéplacer à {NAME:tmp-target} ?"
+        },
+        "yes": "do_move_trap",
+        "no": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_move_trap"
+      },
+      {
+        "op": "copy_var",
+        "var": "trap-zone",
+        "from": "tmp-target"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "check-zone-snared"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "trap_moved_msg"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "trap_moved_msg"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Moved your snare to {NAME:trap-zone}!",
+          "fr": "Piège déplacé à {NAME:trap-zone} !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_traps"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "No traps left! Restock in\nVIRIDIAN, CERULEAN, or LAVENDER.",
+          "fr": "Plus de pièges ! Achète-en à\nJADIELLE, AZURIA ou LAVANVILLE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "drop_bait"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-carried",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_bait"
+      },
+      {
+        "op": "sub_var",
+        "var": "bait-carried",
+        "value": 1
+      },
+      {
+        "op": "copy_var",
+        "var": "bait-zone",
+        "from": "tmp-target"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "step-tick",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-select",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Bait set in {NAME:bait-zone}!\nENTEI will charge in ~20 steps.",
+          "fr": "Appât posé à {NAME:bait-zone} !\nENTEI arrive en ~20 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "no_bait"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "No Bait left! Restock in\nVIRIDIAN, CERULEAN, or LAVENDER.",
+          "fr": "Plus d'appât ! Achète-en à\nJADIELLE, AZURIA ou LAVANVILLE."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "journal"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "call",
+        "script": "journal-pages"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "not_started"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "A hunter's trail stake.\nNothing stirs on the wind yet.",
+          "fr": "Un piquet de piste.\nRien ne rôde encore par ici."
+        },
+        "sign": true
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "already_caught"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "A trail stake. The hunt is\nover - ENTEI walks with you.",
+          "fr": "Un piquet de piste. La chasse\nest finie : ENTEI est avec toi."
+        },
+        "sign": true
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z01",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z02",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z03",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z04",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 4
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 4
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z05",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z06",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 6
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 6
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z07",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 7
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 7
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z08",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 8
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 8
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z09",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 9
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 9
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z10",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 10
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 10
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z11",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 11
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 11
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "stake-z12",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "stake-menu"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

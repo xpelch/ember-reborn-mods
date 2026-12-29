@@ -1,0 +1,2375 @@
+{
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "the-prey",
+    "version": "0.1.0",
+    "name": {
+      "en": "The Prey (Beta)",
+      "fr": "La Proie (Bêta)"
+    },
+    "description": {
+      "en": "One legendary Pokémon hunts you across Kanto. Read the signs, learn its habits, lay traps across the region, and turn the hunt around.",
+      "fr": "Un Pokémon légendaire te traque à travers Kanto. Lis les signes, apprends ses habitudes, piège-le à travers la région et retourne la chasse."
+    },
+    "authors": [
+      "Ember Reborn Studio"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "flags": [
+    "opening-chase",
+    "first-retreat-done",
+    "hunt-intro-seen",
+    "trapper-met",
+    "habit-water",
+    "habit-buildings",
+    "habit-rests",
+    "habit-bait",
+    "habit-repeat-trap",
+    "turn-announced",
+    "ash-active",
+    "in-building",
+    "in-cover",
+    "in-safe-area",
+    "ambush-at-exit",
+    "gate-brock-done",
+    "gate-bill-done",
+    "gate-misty-done",
+    "gate-cut-done",
+    "gate-tea-done",
+    "gate-flute-done",
+    "entei-battle-pending",
+    "pinned-now",
+    "seen-roar-once",
+    "seen-ash-once",
+    "seen-route3-glimpse",
+    "hide-entei-route1",
+    "hide-entei-viridian",
+    "hide-entei-route3",
+    "hide-entei-cerulean",
+    "hide-entei-cape",
+    "hide-entei-indigo",
+    "hide-entei-den",
+    "in-den",
+    "snared-z01",
+    "snared-z02",
+    "snared-z03",
+    "snared-z04",
+    "snared-z05",
+    "snared-z06",
+    "snared-z07",
+    "snared-z08",
+    "snared-z09",
+    "snared-z10",
+    "snared-z11",
+    "snared-z12"
+  ],
+  "variables": [
+    "hunt-active",
+    "player-zone",
+    "prev-player-zone",
+    "entei-mode",
+    "entei-dist",
+    "next-gate",
+    "last-center",
+    "step-tick",
+    "global-tick",
+    "chase-tick",
+    "outdoor-seen",
+    "move-steps",
+    "same-zone-steps",
+    "warn-stage",
+    "waiting-outside",
+    "grace-steps",
+    "sign-steps",
+    "sign-roll",
+    "tmp-result",
+    {
+      "id": "entei-hp",
+      "digits": 3
+    },
+    {
+      "id": "same-zone-left",
+      "digits": 2
+    },
+    {
+      "id": "wait-steps",
+      "digits": 2
+    },
+    {
+      "id": "rest-steps",
+      "digits": 3
+    },
+    {
+      "id": "traps-sprung",
+      "digits": 2
+    },
+    {
+      "id": "habits-known",
+      "digits": 1
+    },
+    {
+      "id": "traps-carried",
+      "digits": 2
+    },
+    {
+      "id": "bait-carried",
+      "digits": 2
+    },
+    {
+      "id": "encounters-count",
+      "digits": 2
+    },
+    {
+      "id": "escapes-count",
+      "digits": 2
+    },
+    {
+      "id": "entei-zone",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "trap-zone",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "bait-zone",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "tmp-target",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "flee-goal",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "next-stake",
+      "labels": [
+        {
+          "en": "None",
+          "fr": "Aucun"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Pewter",
+          "fr": "Argenta"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Cerulean Cape",
+          "fr": "Cap Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        },
+        {
+          "en": "Saffron",
+          "fr": "Safrania"
+        },
+        {
+          "en": "Vermilion",
+          "fr": "Carmin"
+        },
+        {
+          "en": "Celadon",
+          "fr": "Céladopole"
+        },
+        {
+          "en": "Silence Coast",
+          "fr": "Côte Silence"
+        },
+        {
+          "en": "Cycling Road",
+          "fr": "Piste Cyclable"
+        },
+        {
+          "en": "Fuchsia",
+          "fr": "Parmanie"
+        },
+        {
+          "en": "Indigo Crest",
+          "fr": "Crête Indigo"
+        }
+      ]
+    },
+    {
+      "id": "entei-nearness",
+      "labels": [
+        {
+          "en": "Quiet",
+          "fr": "Calme"
+        },
+        {
+          "en": "Far",
+          "fr": "Loin"
+        },
+        {
+          "en": "Close",
+          "fr": "Proche"
+        },
+        {
+          "en": "Very close",
+          "fr": "Tout près"
+        },
+        {
+          "en": "HERE!",
+          "fr": "ICI !"
+        }
+      ]
+    },
+    {
+      "id": "nearest-shop",
+      "labels": [
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Viridian",
+          "fr": "Jadielle"
+        },
+        {
+          "en": "Cerulean",
+          "fr": "Azuria"
+        },
+        {
+          "en": "Lavender",
+          "fr": "Lavanville"
+        }
+      ]
+    }
+  ],
+  "mode": {
+    "title": {
+      "en": "The Prey (Beta)",
+      "fr": "La Proie (Bêta)"
+    },
+    "start": {
+      "map": "pokemon:map/route-1",
+      "x": 12,
+      "y": 1,
+      "facing": "south",
+      "script": "opening-scene",
+      "money": 2700
+    },
+    "guide": {
+      "label": {
+        "en": "JOURNAL",
+        "fr": "CARNET"
+      },
+      "script": "journal-menu"
+    }
+  },
+  "hud": [
+    {
+      "id": "goal-climb-den",
+      "line": 1,
+      "text": {
+        "en": "Climb to ENTEI, BALLS ready!",
+        "fr": "Grimpe ! Prépare tes BALLS"
+      },
+      "when": [
+        {
+          "flag": "in-den"
+        }
+      ]
+    },
+    {
+      "id": "goal-run-opening",
+      "line": 1,
+      "text": {
+        "en": "Run! Hide in a building",
+        "fr": "Fuis ! Entre dans un abri"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "warn-stage",
+          "equals": 3
+        },
+        {
+          "flag": "opening-chase"
+        }
+      ]
+    },
+    {
+      "id": "goal-hide",
+      "line": 1,
+      "text": {
+        "en": "Hide indoors or leave area!",
+        "fr": "Cache-toi ou change de zone!"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "warn-stage",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-wait-indoors",
+      "line": 1,
+      "text": {
+        "en": "Heal or walk 40 steps inside",
+        "fr": "Soigne-toi ou marche 40 pas"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "wait-steps",
+          "at_least": 1
+        },
+        {
+          "flag": "in-building"
+        }
+      ]
+    },
+    {
+      "id": "goal-meet-trapper",
+      "line": 1,
+      "text": {
+        "en": "Meet the trapper in Viridian",
+        "fr": "Vois le trappeur à Jadielle"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "flag": "trapper-met",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-den-cape",
+      "line": 1,
+      "text": {
+        "en": "Its den: east end, Route 25",
+        "fr": "Son antre : est, Route 25"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 1
+        },
+        {
+          "var": "entei-zone",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-den-indigo",
+      "line": 1,
+      "text": {
+        "en": "Its den: Indigo Plateau",
+        "fr": "Son antre : Plateau Indigo"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 1
+        },
+        {
+          "var": "entei-zone",
+          "equals": 12
+        }
+      ]
+    },
+    {
+      "id": "goal-drive-cape",
+      "line": 1,
+      "text": {
+        "en": "Drive it to Cerulean Cape",
+        "fr": "Pousse-le au Cap Azuria"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 1
+        },
+        {
+          "var": "flee-goal",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-drive-indigo",
+      "line": 1,
+      "text": {
+        "en": "Drive it to Indigo Crest",
+        "fr": "Pousse-le à Crête Indigo"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 1
+        },
+        {
+          "var": "flee-goal",
+          "equals": 12
+        }
+      ]
+    },
+    {
+      "id": "goal-learn-habits",
+      "line": 1,
+      "text": {
+        "en": "Learn 3 habits ({VAR:habits-known}/3 now)",
+        "fr": "Note 3 habitudes ({VAR:habits-known}/3)"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "entei-hp",
+          "at_most": 49
+        },
+        {
+          "var": "habits-known",
+          "at_most": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-bait-armed",
+      "line": 1,
+      "text": {
+        "en": "Bait set: {NAME:bait-zone}",
+        "fr": "Appât : {NAME:bait-zone}"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "at_least": 1
+        },
+        {
+          "var": "bait-zone",
+          "at_least": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-drop-bait",
+      "line": 1,
+      "text": {
+        "en": "Drop bait at {NAME:trap-zone}",
+        "fr": "Pose l'appât: {NAME:trap-zone}"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "at_least": 1
+        },
+        {
+          "var": "bait-carried",
+          "at_least": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-lure-trap",
+      "line": 1,
+      "text": {
+        "en": "Wait or bait: {NAME:trap-zone}",
+        "fr": "Piège armé : {NAME:trap-zone}"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "at_least": 1
+        },
+        {
+          "var": "bait-zone",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-brock",
+      "line": 1,
+      "text": {
+        "en": "Beat BROCK: road east",
+        "fr": "Bats Pierre : route est"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-bill",
+      "line": 1,
+      "text": {
+        "en": "Visit BILL at Cerulean Cape",
+        "fr": "Vois Léo au Cap Azuria"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-misty",
+      "line": 1,
+      "text": {
+        "en": "Beat MISTY for Cut",
+        "fr": "Bats Ondine pour Coupe"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-cut",
+      "line": 1,
+      "text": {
+        "en": "Get CUT on S.S. Anne",
+        "fr": "Prends Coupe : Océane"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-tea",
+      "line": 1,
+      "text": {
+        "en": "Get TEA in Celadon",
+        "fr": "Prends Thé à Céladopole"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-gate-flute",
+      "line": 1,
+      "text": {
+        "en": "Get FLUTE in Lav. Tower",
+        "fr": "Prends Flûte : Lavanville"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-gate",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "goal-buy-trap",
+      "line": 1,
+      "text": {
+        "en": "Buy a trap in {NAME:nearest-shop}",
+        "fr": "Piège à {NAME:nearest-shop}"
+      },
+      "when": [
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "traps-carried",
+          "equals": 0
+        },
+        {
+          "flag": "pinned-now",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z01",
+      "line": 1,
+      "text": {
+        "en": "Viridian: by the Center",
+        "fr": "Jadielle : près du Centre"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z02",
+      "line": 1,
+      "text": {
+        "en": "Pewter: by the Museum",
+        "fr": "Argenta : près du Musée"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z03",
+      "line": 1,
+      "text": {
+        "en": "Cerulean: by NE house",
+        "fr": "Azuria : maison nord-est"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z04",
+      "line": 1,
+      "text": {
+        "en": "Cape: on Nugget Bridge",
+        "fr": "Cap : sur le Pont Pépite"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z07",
+      "line": 1,
+      "text": {
+        "en": "Vermilion: by the Center",
+        "fr": "Carmin : près du Centre"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 7
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z05",
+      "line": 1,
+      "text": {
+        "en": "Lavender: by the Tower",
+        "fr": "Lavanville : près Tour"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z08",
+      "line": 1,
+      "text": {
+        "en": "Celadon: by the Pond",
+        "fr": "Céladopole : près du lac"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 8
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z06",
+      "line": 1,
+      "text": {
+        "en": "Saffron: by Silph Co.",
+        "fr": "Safrania : près Sylphe"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z09",
+      "line": 1,
+      "text": {
+        "en": "Route 12: north pier",
+        "fr": "Route 12 : quai nord"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 9
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z11",
+      "line": 1,
+      "text": {
+        "en": "Fuchsia: by the Safari",
+        "fr": "Parmanie : près Safari"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 11
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z10",
+      "line": 1,
+      "text": {
+        "en": "Route 18: by East Gate",
+        "fr": "Route 18 : porte est"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 10
+        }
+      ]
+    },
+    {
+      "id": "goal-stake-z12",
+      "line": 1,
+      "text": {
+        "en": "Indigo: by the Center",
+        "fr": "Indigo : près du Centre"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "trap-zone",
+          "equals": 0
+        },
+        {
+          "var": "next-stake",
+          "equals": 12
+        }
+      ]
+    },
+    {
+      "id": "state-den",
+      "line": 2,
+      "text": {
+        "en": "Trapped below! HP {VAR:entei-hp}%",
+        "fr": "Pris au piège ! PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "flag": "in-den"
+        }
+      ]
+    },
+    {
+      "id": "state-here",
+      "line": 2,
+      "text": {
+        "en": "Entei: HERE! ({VAR:same-zone-left} steps)",
+        "fr": "Entei : ICI ! ({VAR:same-zone-left} pas)"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "warn-stage",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "state-waiting",
+      "line": 2,
+      "text": {
+        "en": "Pacing outside ({VAR:wait-steps} steps)",
+        "fr": "Rôde dehors ({VAR:wait-steps} pas)"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "wait-steps",
+          "at_least": 1
+        }
+      ]
+    },
+    {
+      "id": "state-fleeing",
+      "line": 2,
+      "text": {
+        "en": "Fled: {NAME:entei-zone}",
+        "fr": "Fuit : {NAME:entei-zone}"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "state-cover-circle",
+      "line": 2,
+      "text": {
+        "en": "Entei: circling outside",
+        "fr": "Entei : rôde dehors"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "flag": "in-cover"
+        },
+        {
+          "flag": "ambush-at-exit"
+        }
+      ]
+    },
+    {
+      "id": "state-cover-safe",
+      "line": 2,
+      "text": {
+        "en": "Under cover    HP {VAR:entei-hp}%",
+        "fr": "À couvert      PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "flag": "in-cover"
+        }
+      ]
+    },
+    {
+      "id": "state-pinned",
+      "line": 2,
+      "text": {
+        "en": "Pinned! Limping HP {VAR:entei-hp}%",
+        "fr": "Piégé ! Boiteux PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "rest-steps",
+          "at_least": 1
+        },
+        {
+          "flag": "pinned-now"
+        }
+      ]
+    },
+    {
+      "id": "state-quiet",
+      "line": 2,
+      "text": {
+        "en": "Quiet for now  HP {VAR:entei-hp}%",
+        "fr": "Calme pour l'heure PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "rest-steps",
+          "at_least": 1
+        }
+      ]
+    },
+    {
+      "id": "state-indoors",
+      "line": 2,
+      "text": {
+        "en": "Safe indoors   HP {VAR:entei-hp}%",
+        "fr": "À l'abri       PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "flag": "in-building"
+        }
+      ]
+    },
+    {
+      "id": "state-safe-zone",
+      "line": 2,
+      "text": {
+        "en": "Safe here      HP {VAR:entei-hp}%",
+        "fr": "Zone sûre      PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "flag": "in-safe-area"
+        }
+      ]
+    },
+    {
+      "id": "state-very-close",
+      "line": 2,
+      "text": {
+        "en": "Very close: hide! HP {VAR:entei-hp}%",
+        "fr": "Tout près: abri! PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "rest-steps",
+          "equals": 0
+        },
+        {
+          "var": "entei-nearness",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "state-limping",
+      "line": 2,
+      "text": {
+        "en": "Limping: {NAME:entei-nearness} HP {VAR:entei-hp}%",
+        "fr": "Boiteux: {NAME:entei-nearness} PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        },
+        {
+          "var": "traps-sprung",
+          "at_least": 1
+        }
+      ]
+    },
+    {
+      "id": "state-fresh",
+      "line": 2,
+      "text": {
+        "en": "Entei: {NAME:entei-nearness}  HP {VAR:entei-hp}%",
+        "fr": "Entei: {NAME:entei-nearness}  PV {VAR:entei-hp}%"
+      },
+      "when": [
+        {
+          "var": "hunt-active",
+          "equals": 1
+        },
+        {
+          "var": "entei-mode",
+          "equals": 0
+        }
+      ]
+    }
+  ],
+  "hd_look": {
+    "tiles": [
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          262
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          79
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          152,
+          184,
+          367
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          7
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          75
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          127,
+          335
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          47
+        ],
+        "box": [
+          0,
+          0,
+          10,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          96
+        ],
+        "box": [
+          0,
+          0,
+          11,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          26
+        ],
+        "box": [
+          0,
+          0,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          10
+        ],
+        "box": [
+          0,
+          0,
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          170
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          7
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          69,
+          171,
+          364,
+          366
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          10
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          73
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          65,
+          67,
+          78,
+          365
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          6,
+          8,
+          22,
+          24,
+          43,
+          45,
+          71,
+          110,
+          111,
+          112,
+          116,
+          117,
+          118,
+          123,
+          138,
+          146,
+          147,
+          148,
+          164,
+          165,
+          324,
+          325,
+          326,
+          327,
+          331,
+          341,
+          345,
+          349,
+          353,
+          449
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          451
+        ],
+        "box": [
+          0,
+          3,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          388
+        ],
+        "box": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          376
+        ],
+        "box": [
+          0,
+          4,
+          10,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          270
+        ],
+        "box": [
+          0,
+          6,
+          4,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          199
+        ],
+        "box": [
+          0,
+          8,
+          4,
+          13
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          440
+        ],
+        "box": [
+          0,
+          9,
+          6,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          92
+        ],
+        "box": [
+          0,
+          10,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          39,
+          51
+        ],
+        "box": [
+          0,
+          11,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          102
+        ],
+        "box": [
+          0,
+          11,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          91,
+          317,
+          318
+        ],
+        "box": [
+          0,
+          11,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          220
+        ],
+        "box": [
+          0,
+          12,
+          6,
+          15
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          205
+        ],
+        "box": [
+          0,
+          14,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          319
+        ],
+        "box": [
+          0,
+          14,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          295
+        ],
+        "box": [
+          0,
+          14,
+          10,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          4
+        ],
+        "box": [
+          1,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          37,
+          50
+        ],
+        "box": [
+          1,
+          3,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          309
+        ],
+        "box": [
+          2,
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          336
+        ],
+        "box": [
+          3,
+          0,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          107,
+          119,
+          238,
+          288,
+          372
+        ],
+        "box": [
+          3,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          268
+        ],
+        "box": [
+          3,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          20,
+          447
+        ],
+        "box": [
+          3,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          316
+        ],
+        "box": [
+          4,
+          11,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          251
+        ],
+        "box": [
+          4,
+          14,
+          8,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          41
+        ],
+        "box": [
+          5,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          174,
+          181,
+          304
+        ],
+        "box": [
+          5,
+          6,
+          9,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          223
+        ],
+        "box": [
+          6,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          197
+        ],
+        "box": [
+          6,
+          9,
+          16,
+          13
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          445
+        ],
+        "box": [
+          7,
+          13,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          386
+        ],
+        "box": [
+          8,
+          5,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          218
+        ],
+        "box": [
+          8,
+          13,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          163,
+          183,
+          340,
+          363
+        ],
+        "box": [
+          9,
+          0,
+          16,
+          7
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          122,
+          137,
+          145
+        ],
+        "box": [
+          9,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          109
+        ],
+        "box": [
+          9,
+          4,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          90
+        ],
+        "box": [
+          9,
+          11,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          260
+        ],
+        "box": [
+          10,
+          0,
+          14,
+          2
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          63,
+          77
+        ],
+        "box": [
+          10,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          307
+        ],
+        "box": [
+          12,
+          0,
+          16,
+          2
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          375
+        ],
+        "box": [
+          12,
+          6,
+          16,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          438
+        ],
+        "box": [
+          13,
+          6,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          35,
+          49
+        ],
+        "box": [
+          13,
+          14,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "the-prey:tileset/embers-den",
+        "tiles": [
+          169
+        ],
+        "box": [
+          14,
+          0,
+          16,
+          2
+        ]
+      }
+    ]
+  }
+}

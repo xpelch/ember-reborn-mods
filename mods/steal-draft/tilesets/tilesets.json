@@ -1,0 +1,46 @@
+[
+  {
+    "id": "archipelago",
+    "source": {
+      "file": "tilesets/archipelago.tsj",
+      "sha256": "2cbecd2c4fce7cb7ee409813cde367af45bf925ab747c7d4e0406e0bd80808eb"
+    },
+    "image": {
+      "file": "tilesets/archipelago.png",
+      "sha256": "3371ed1e03a5c2d3f27bf651a32fa10dcc4844550f4f8b3bd76c983f55b99142"
+    }
+  },
+  {
+    "id": "draft-hall",
+    "source": {
+      "file": "tilesets/draft-hall.tsj",
+      "sha256": "df2feae978ed999fdec10c3af4500db655a1268528f8ffc94427770a00abaeda"
+    },
+    "image": {
+      "file": "tilesets/draft-hall.png",
+      "sha256": "91b5edf3407a4084eb7b83e885c070c7e094c52da7543b929ae08c3076f59a0c"
+    }
+  },
+  {
+    "id": "stadium-arena",
+    "source": {
+      "file": "tilesets/stadium-arena.tsj",
+      "sha256": "920b3b55c8d5d349ff61acfafa38448fc02f7af7cb18b608a04cf0ae54d05129"
+    },
+    "image": {
+      "file": "tilesets/stadium-arena.png",
+      "sha256": "60798dd51204440d914d04d88489b3397adab810c7d5838041da1f275c4cc724"
+    }
+  },
+  {
+    "id": "stadium-lobby",
+    "source": {
+      "file": "tilesets/stadium-lobby.tsj",
+      "sha256": "6e9bb304f9d3983ecae48d08283eada280594b7ef76d4ba0b3a6bacc60252f23"
+    },
+    "image": {
+      "file": "tilesets/stadium-lobby.png",
+      "sha256": "db7da9d1ed15ff92ea5e673783d5b0de86a23550e0c3846941cb5c0b8d5fa4cd"
+    }
+  }
+]

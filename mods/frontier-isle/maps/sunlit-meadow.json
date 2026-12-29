@@ -1,0 +1,19 @@
+{
+  "id": "sunlit-meadow",
+  "source": {
+    "file": "maps/sunlit_meadow.tmj",
+    "sha256": "519f0f69a2eaebbf8695c06a1221c763d3bd784effc82c255ea354f92225c19a"
+  },
+  "name": {
+    "en": "SUNLIT MEADOW",
+    "fr": "PRÉ SOLEIL"
+  },
+  "primary_tileset": "frontier-isle:tileset/sunlit-meadow",
+  "secondary_tileset": "frontier-isle:tileset/sunlit-meadow",
+  "weather": "sunny",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-route",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "camp-whiteout-trigger",
+    "map": "deep-wilds:map/camp",
+    "kind": "map_load",
+    "script": "camp-whiteout-loss"
+  },
+  {
+    "id": "camp-tent-sign",
+    "map": "deep-wilds:map/camp",
+    "kind": "sign",
+    "x": 14,
+    "y": 5,
+    "facing": "north",
+    "script": "camp-tent-rest"
+  },
+  {
+    "id": "camp-board-sign",
+    "map": "deep-wilds:map/camp",
+    "kind": "sign",
+    "x": 8,
+    "y": 2,
+    "facing": "any",
+    "script": "camp-board"
+  },
+  {
+    "id": "camp-gate-left",
+    "map": "deep-wilds:map/camp",
+    "kind": "step",
+    "x": 10,
+    "y": 2,
+    "script": "camp-gate-enter"
+  },
+  {
+    "id": "camp-gate-right",
+    "map": "deep-wilds:map/camp",
+    "kind": "step",
+    "x": 11,
+    "y": 2,
+    "script": "camp-gate-enter"
+  },
+  {
+    "id": "f1-north-l",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "step",
+    "x": 9,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f1-north-r",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "step",
+    "x": 10,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f1-south-l",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "step",
+    "x": 8,
+    "y": 14,
+    "script": "go-back"
+  },
+  {
+    "id": "f1-south-r",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "step",
+    "x": 9,
+    "y": 14,
+    "script": "go-back"
+  },
+  {
+    "id": "f1-waymarker",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "sign",
+    "x": 12,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "f1-load",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "f1-build",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "map_build",
+    "script": "build-f1"
+  },
+  {
+    "id": "f1-after-battle",
+    "map": "deep-wilds:map/forest-glade",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "f2-north-l",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "step",
+    "x": 11,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f2-north-r",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "step",
+    "x": 12,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f2-south-l",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "step",
+    "x": 12,
+    "y": 15,
+    "script": "go-back"
+  },
+  {
+    "id": "f2-south-r",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "step",
+    "x": 13,
+    "y": 15,
+    "script": "go-back"
+  },
+  {
+    "id": "f2-waymarker",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "sign",
+    "x": 14,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "f2-load",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "f2-build",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "map_build",
+    "script": "build-f2"
+  },
+  {
+    "id": "f2-after-battle",
+    "map": "deep-wilds:map/forest-hollow",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "f3-north-l",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "step",
+    "x": 7,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f3-north-r",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "step",
+    "x": 8,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f3-south-l",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "step",
+    "x": 7,
+    "y": 15,
+    "script": "go-back"
+  },
+  {
+    "id": "f3-south-r",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "step",
+    "x": 8,
+    "y": 15,
+    "script": "go-back"
+  },
+  {
+    "id": "f3-waymarker",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "sign",
+    "x": 10,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "f3-load",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "f3-build",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "map_build",
+    "script": "build-f3"
+  },
+  {
+    "id": "f3-after-battle",
+    "map": "deep-wilds:map/forest-brook",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "f4-north-l",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "step",
+    "x": 9,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f4-north-r",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "step",
+    "x": 10,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "f4-south-l",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "step",
+    "x": 8,
+    "y": 16,
+    "script": "go-back"
+  },
+  {
+    "id": "f4-south-r",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "step",
+    "x": 9,
+    "y": 16,
+    "script": "go-back"
+  },
+  {
+    "id": "f4-waymarker",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "sign",
+    "x": 8,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "f4-load",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "f4-build",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "map_build",
+    "script": "build-f4"
+  },
+  {
+    "id": "f4-after-battle",
+    "map": "deep-wilds:map/forest-canopy",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "c1-north-l",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "step",
+    "x": 11,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c1-north-r",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "step",
+    "x": 12,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c1-south-l",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "step",
+    "x": 9,
+    "y": 17,
+    "script": "go-back"
+  },
+  {
+    "id": "c1-south-r",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "step",
+    "x": 10,
+    "y": 17,
+    "script": "go-back"
+  },
+  {
+    "id": "c1-waymarker",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "sign",
+    "x": 13,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "c1-load",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "c1-build",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "map_build",
+    "script": "build-c1"
+  },
+  {
+    "id": "c1-after-battle",
+    "map": "deep-wilds:map/cave-chasm",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "c2-north-l",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "step",
+    "x": 13,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c2-north-r",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "step",
+    "x": 14,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c2-south-l",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "step",
+    "x": 14,
+    "y": 18,
+    "script": "go-back"
+  },
+  {
+    "id": "c2-south-r",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "step",
+    "x": 15,
+    "y": 18,
+    "script": "go-back"
+  },
+  {
+    "id": "c2-waymarker",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "sign",
+    "x": 15,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "c2-load",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "c2-build",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "map_build",
+    "script": "build-c2"
+  },
+  {
+    "id": "c2-after-battle",
+    "map": "deep-wilds:map/cave-craters",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "c3-north-l",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "step",
+    "x": 13,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c3-north-r",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "step",
+    "x": 14,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c3-south-l",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "step",
+    "x": 11,
+    "y": 18,
+    "script": "go-back"
+  },
+  {
+    "id": "c3-south-r",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "step",
+    "x": 12,
+    "y": 18,
+    "script": "go-back"
+  },
+  {
+    "id": "c3-waymarker",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "sign",
+    "x": 15,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "c3-load",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "c3-build",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "map_build",
+    "script": "build-c3"
+  },
+  {
+    "id": "c3-after-battle",
+    "map": "deep-wilds:map/cave-drift",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "c4-north-l",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "step",
+    "x": 15,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c4-north-r",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "step",
+    "x": 16,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "c4-south-l",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "step",
+    "x": 16,
+    "y": 19,
+    "script": "go-back"
+  },
+  {
+    "id": "c4-south-r",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "step",
+    "x": 17,
+    "y": 19,
+    "script": "go-back"
+  },
+  {
+    "id": "c4-waymarker",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "sign",
+    "x": 17,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "c4-load",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "c4-build",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "map_build",
+    "script": "build-c4"
+  },
+  {
+    "id": "c4-after-battle",
+    "map": "deep-wilds:map/cave-vault",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "r1-north-l",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "step",
+    "x": 10,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r1-north-r",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "step",
+    "x": 11,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r1-south-l",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "step",
+    "x": 9,
+    "y": 20,
+    "script": "go-back"
+  },
+  {
+    "id": "r1-south-r",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "step",
+    "x": 10,
+    "y": 20,
+    "script": "go-back"
+  },
+  {
+    "id": "r1-waymarker",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "sign",
+    "x": 12,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "r1-load",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "r1-build",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "map_build",
+    "script": "build-r1"
+  },
+  {
+    "id": "r1-after-battle",
+    "map": "deep-wilds:map/ruins-nave",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "r2-north-l",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "step",
+    "x": 15,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r2-north-r",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "step",
+    "x": 16,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r2-south-l",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "step",
+    "x": 16,
+    "y": 20,
+    "script": "go-back"
+  },
+  {
+    "id": "r2-south-r",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "step",
+    "x": 17,
+    "y": 20,
+    "script": "go-back"
+  },
+  {
+    "id": "r2-waymarker",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "sign",
+    "x": 17,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "r2-load",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "r2-build",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "map_build",
+    "script": "build-r2"
+  },
+  {
+    "id": "r2-after-battle",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "r3-north-l",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "step",
+    "x": 15,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r3-north-r",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "step",
+    "x": 16,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r3-south-l",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "step",
+    "x": 12,
+    "y": 21,
+    "script": "go-back"
+  },
+  {
+    "id": "r3-south-r",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "step",
+    "x": 13,
+    "y": 21,
+    "script": "go-back"
+  },
+  {
+    "id": "r3-waymarker",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "sign",
+    "x": 17,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "r3-load",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "r3-build",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "map_build",
+    "script": "build-r3"
+  },
+  {
+    "id": "r3-after-battle",
+    "map": "deep-wilds:map/ruins-cloister",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "r4-north-l",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "step",
+    "x": 12,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r4-north-r",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "step",
+    "x": 13,
+    "y": 1,
+    "script": "go-deeper"
+  },
+  {
+    "id": "r4-south-l",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "step",
+    "x": 10,
+    "y": 22,
+    "script": "go-back"
+  },
+  {
+    "id": "r4-south-r",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "step",
+    "x": 11,
+    "y": 22,
+    "script": "go-back"
+  },
+  {
+    "id": "r4-waymarker",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "sign",
+    "x": 14,
+    "y": 2,
+    "facing": "any",
+    "script": "room-waymarker"
+  },
+  {
+    "id": "r4-load",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "map_load",
+    "script": "room-on-load"
+  },
+  {
+    "id": "r4-build",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "map_build",
+    "script": "build-r4"
+  },
+  {
+    "id": "r4-after-battle",
+    "map": "deep-wilds:map/ruins-spire",
+    "kind": "after_battle",
+    "script": "target-step-watch",
+    "condition": {
+      "var": "in-run",
+      "equals": 1
+    }
+  },
+  {
+    "id": "storm-rise",
+    "kind": "steps",
+    "every": 30,
+    "var": "storm-steps",
+    "script": "storm-step-tick"
+  },
+  {
+    "id": "storm-ambush",
+    "kind": "steps",
+    "every": 40,
+    "var": "ambush-steps",
+    "script": "storm-ambush-tick"
+  }
+]

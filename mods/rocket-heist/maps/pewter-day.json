@@ -1,0 +1,19 @@
+{
+  "id": "pewter-day",
+  "source": {
+    "file": "maps/pewter_day.tmj",
+    "sha256": "791cb2d3423ee1484bef7485b13b4a5113a9833adf5c0c65df7269531d434b7c"
+  },
+  "name": {
+    "en": "PEWTER MUSEUM (DAY)",
+    "fr": "MUSÉE ARGENTA (JOUR)"
+  },
+  "primary_tileset": "rocket-heist:tileset/pewter-day",
+  "secondary_tileset": "rocket-heist:tileset/pewter-day",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-pewter",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stadium-lobby",
+  "source": {
+    "file": "maps/stadium_lobby.tmj",
+    "sha256": "b65c68beab7121a004ebbdb0451259b53b8d6dde88ca70e3e113cfa5fdc02150"
+  },
+  "name": {
+    "en": "STADIUM LOBBY",
+    "fr": "HALL STADE"
+  },
+  "primary_tileset": "steal-draft:tileset/stadium-lobby",
+  "secondary_tileset": "steal-draft:tileset/stadium-lobby",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-trainer-tower",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

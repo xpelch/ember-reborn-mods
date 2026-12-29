@@ -1,0 +1,268 @@
+[
+  {
+    "id": "camp",
+    "source": {
+      "file": "maps/camp.tmj",
+      "sha256": "32aa06c36625ec3e5d50a81ea148e14617437e977c5fa2d33ca3aac89a6c44b1"
+    },
+    "name": {
+      "en": "WILDS BASE CAMP",
+      "fr": "CAMP DE BASE"
+    },
+    "primary_tileset": "deep-wilds:tileset/camp",
+    "secondary_tileset": "deep-wilds:tileset/camp",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-pallet",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "rival-roster",
+    "source": {
+      "file": "maps/rival_roster.tmj",
+      "sha256": "07a875b8db9dd149bd73937e720725b6a1a47bb04fa46e984999ee92deae040b"
+    },
+    "name": {
+      "en": "EXPLORER ROSTER",
+      "fr": "REGISTRE RIVAUX"
+    },
+    "primary_tileset": "pokemon:tileset/general",
+    "secondary_tileset": "pokemon:tileset/mt-moon",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-mt-moon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "forest-glade",
+    "source": {
+      "file": "maps/forest_glade.tmj",
+      "sha256": "c7898de653b04b65d7eab0e019baf3fd89459cf4651880c3c1e3683b35748d57"
+    },
+    "name": {
+      "en": "SUNLIT GLADE",
+      "fr": "CLAIRIÈRE DORÉE"
+    },
+    "primary_tileset": "deep-wilds:tileset/forest-glade",
+    "secondary_tileset": "deep-wilds:tileset/forest-glade",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-viridian-forest",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "forest-hollow",
+    "source": {
+      "file": "maps/forest_hollow.tmj",
+      "sha256": "4b24c27387b2e14ed03cdcaef7ca006146a3ecd4a5a68109c60a100453ae5e53"
+    },
+    "name": {
+      "en": "BRIAR HOLLOW",
+      "fr": "CREUX DES RONCES"
+    },
+    "primary_tileset": "deep-wilds:tileset/forest-hollow",
+    "secondary_tileset": "deep-wilds:tileset/forest-hollow",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-viridian-forest",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "forest-brook",
+    "source": {
+      "file": "maps/forest_brook.tmj",
+      "sha256": "ed113add67b35846581d92fefa778fa4d727f00d113023364db4e059d20f3b70"
+    },
+    "name": {
+      "en": "MOSSY BROOK",
+      "fr": "RUISSEAU MOUSSU"
+    },
+    "primary_tileset": "deep-wilds:tileset/forest-brook",
+    "secondary_tileset": "deep-wilds:tileset/forest-brook",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-viridian-forest",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "forest-canopy",
+    "source": {
+      "file": "maps/forest_canopy.tmj",
+      "sha256": "40a6bc2aa523d1d23402c5534724fe19d84df145525c821fba516e17b3b5c11d"
+    },
+    "name": {
+      "en": "CANOPY FORK",
+      "fr": "FOURCHE CANOPÉE"
+    },
+    "primary_tileset": "deep-wilds:tileset/forest-canopy",
+    "secondary_tileset": "deep-wilds:tileset/forest-canopy",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-viridian-forest",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "cave-chasm",
+    "source": {
+      "file": "maps/cave_chasm.tmj",
+      "sha256": "ee9d80f7e50bdfc4482103efe34d102449aae4ba5f4d9acad7415cc8d84d9f41"
+    },
+    "name": {
+      "en": "SUNKEN CHASM",
+      "fr": "GOUFFRE ENFOUI"
+    },
+    "primary_tileset": "deep-wilds:tileset/cave-chasm",
+    "secondary_tileset": "deep-wilds:tileset/cave-chasm",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-mt-moon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "cave-craters",
+    "source": {
+      "file": "maps/cave_craters.tmj",
+      "sha256": "90c712362089cb69e5f2c1be70095da8415a831c990a6ee86a3ef22d8c4714c9"
+    },
+    "name": {
+      "en": "CRATER BASIN",
+      "fr": "BASSIN CRATÈRE"
+    },
+    "primary_tileset": "deep-wilds:tileset/cave-craters",
+    "secondary_tileset": "deep-wilds:tileset/cave-craters",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-mt-moon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "cave-drift",
+    "source": {
+      "file": "maps/cave_drift.tmj",
+      "sha256": "9e103b94991e13998eebc8d20f3fda212122bd670fa4108c7dce547ccdc19c15"
+    },
+    "name": {
+      "en": "SANDSTONE DRIFT",
+      "fr": "DÉRIVE DE GRÈS"
+    },
+    "primary_tileset": "deep-wilds:tileset/cave-drift",
+    "secondary_tileset": "deep-wilds:tileset/cave-drift",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-mt-moon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "cave-vault",
+    "source": {
+      "file": "maps/cave_vault.tmj",
+      "sha256": "618c2c3bb99b8a2124e04659d160983fa6104c18a3fdebc6d47558077120a18e"
+    },
+    "name": {
+      "en": "DEEP VAULT",
+      "fr": "CAVEAU PROFOND"
+    },
+    "primary_tileset": "deep-wilds:tileset/cave-vault",
+    "secondary_tileset": "deep-wilds:tileset/cave-vault",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-mt-moon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "ruins-nave",
+    "source": {
+      "file": "maps/ruins_nave.tmj",
+      "sha256": "af54819f6c04017fa49b13d8bdbba7397acce2053894d8a37fb6017df6774a0e"
+    },
+    "name": {
+      "en": "RUNIC NAVE",
+      "fr": "NEF RUNIQUE"
+    },
+    "primary_tileset": "deep-wilds:tileset/ruins-nave",
+    "secondary_tileset": "deep-wilds:tileset/ruins-nave",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-sevii-dungeon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "ruins-sanctum",
+    "source": {
+      "file": "maps/ruins_sanctum.tmj",
+      "sha256": "f12de49670dd9c0ae2dbe6b3abf72f2ddd125acb219cc56ff594be07296ecf92"
+    },
+    "name": {
+      "en": "SUNKEN SANCTUM",
+      "fr": "SANCTUAIRE ENFOUI"
+    },
+    "primary_tileset": "deep-wilds:tileset/ruins-sanctum",
+    "secondary_tileset": "deep-wilds:tileset/ruins-sanctum",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-sevii-dungeon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "ruins-cloister",
+    "source": {
+      "file": "maps/ruins_cloister.tmj",
+      "sha256": "ee6c760d5128090b582b446fd7da776945e6a1c3758f8a1a7d4c75afb7bba2b0"
+    },
+    "name": {
+      "en": "ECHO CLOISTER",
+      "fr": "Cloître d’Écho"
+    },
+    "primary_tileset": "deep-wilds:tileset/ruins-cloister",
+    "secondary_tileset": "deep-wilds:tileset/ruins-cloister",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-sevii-dungeon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  },
+  {
+    "id": "ruins-spire",
+    "source": {
+      "file": "maps/ruins_spire.tmj",
+      "sha256": "4cc2029bf91f8abd732450cad0502e62c0828c59f8d161b93d6030524f9e7167"
+    },
+    "name": {
+      "en": "STORM SPIRE",
+      "fr": "FLÈCHE D’ORAGE"
+    },
+    "primary_tileset": "deep-wilds:tileset/ruins-spire",
+    "secondary_tileset": "deep-wilds:tileset/ruins-spire",
+    "weather": "none",
+    "is_dark": false,
+    "music": "pokemon:sound/mus-sevii-dungeon",
+    "allow_running": true,
+    "allow_cycling": false,
+    "allow_escaping": false
+  }
+]

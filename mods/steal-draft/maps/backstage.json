@@ -1,0 +1,19 @@
+{
+  "id": "backstage",
+  "source": {
+    "file": "maps/backstage.tmj",
+    "sha256": "ad41c2015a57ecb9ebe2feaa793ae0032e1ac8730a4dde98579df6a5bbc105ac"
+  },
+  "name": {
+    "en": "LOCKER ROOM",
+    "fr": "COULISSES"
+  },
+  "primary_tileset": "pokemon:tileset/building",
+  "secondary_tileset": "pokemon:tileset/trainer-tower",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-trainer-tower",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

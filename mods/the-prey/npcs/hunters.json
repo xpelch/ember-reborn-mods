@@ -1,0 +1,268 @@
+[
+  {
+    "id": "fallen-hunter",
+    "map": "pokemon:map/route-1",
+    "x": 13,
+    "y": 2,
+    "facing": "west",
+    "appearance": "pokemon:appearance/cooltrainer-m",
+    "solid": true,
+    "script": "fallen-hunter-talk"
+  },
+  {
+    "id": "trapper-viridian",
+    "map": "pokemon:map/viridian-city",
+    "x": 25,
+    "y": 28,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "script": "trapper-talk"
+  },
+  {
+    "id": "apprentice-cerulean",
+    "map": "pokemon:map/cerulean-city",
+    "x": 31,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "script": "apprentice-talk"
+  },
+  {
+    "id": "apprentice-lavender",
+    "map": "pokemon:map/lavender-town",
+    "x": 19,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "script": "apprentice-talk"
+  },
+  {
+    "id": "stake-z01",
+    "map": "pokemon:map/viridian-city",
+    "x": 27,
+    "y": 28,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z01"
+  },
+  {
+    "id": "stake-z02",
+    "map": "pokemon:map/pewter-city",
+    "x": 16,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z02"
+  },
+  {
+    "id": "stake-z03",
+    "map": "pokemon:map/cerulean-city",
+    "x": 29,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z03"
+  },
+  {
+    "id": "stake-z04",
+    "map": "pokemon:map/route-24",
+    "x": 11,
+    "y": 31,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z04"
+  },
+  {
+    "id": "stake-z05",
+    "map": "pokemon:map/lavender-town",
+    "x": 17,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z05"
+  },
+  {
+    "id": "stake-z06",
+    "map": "pokemon:map/saffron-city",
+    "x": 21,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z06"
+  },
+  {
+    "id": "stake-z07",
+    "map": "pokemon:map/vermilion-city",
+    "x": 13,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z07"
+  },
+  {
+    "id": "stake-z08",
+    "map": "pokemon:map/celadon-city",
+    "x": 31,
+    "y": 25,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z08"
+  },
+  {
+    "id": "stake-z09",
+    "map": "pokemon:map/route-12",
+    "x": 14,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z09"
+  },
+  {
+    "id": "stake-z10",
+    "map": "pokemon:map/route-18",
+    "x": 38,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z10"
+  },
+  {
+    "id": "stake-z11",
+    "map": "pokemon:map/fuchsia-city",
+    "x": 23,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z11"
+  },
+  {
+    "id": "stake-z12",
+    "map": "pokemon:map/indigo-plateau-exterior",
+    "x": 9,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "stake-z12"
+  },
+  {
+    "id": "entei-route1",
+    "map": "pokemon:map/route-1",
+    "x": 12,
+    "y": 3,
+    "facing": "north",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-route1",
+    "script": "entei-field-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    }
+  },
+  {
+    "id": "entei-viridian",
+    "map": "pokemon:map/viridian-city",
+    "x": 28,
+    "y": 27,
+    "facing": "west",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-viridian",
+    "script": "entei-field-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "entei-route3",
+    "map": "pokemon:map/route-3",
+    "x": 35,
+    "y": 9,
+    "facing": "west",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-route3",
+    "script": "entei-route3-glimpse",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    },
+    "sight": 4,
+    "sight_script": "entei-route3-glimpse"
+  },
+  {
+    "id": "entei-cerulean",
+    "map": "pokemon:map/cerulean-city",
+    "x": 27,
+    "y": 13,
+    "facing": "east",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-cerulean",
+    "script": "entei-field-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "entei-cape",
+    "map": "pokemon:map/route-25",
+    "x": 53,
+    "y": 7,
+    "facing": "west",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-cape",
+    "script": "entei-corner-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    },
+    "sight": 3,
+    "sight_script": "entei-corner-talk"
+  },
+  {
+    "id": "entei-indigo",
+    "map": "pokemon:map/indigo-plateau-exterior",
+    "x": 12,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-indigo",
+    "script": "entei-corner-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    },
+    "sight": 3,
+    "sight_script": "entei-corner-talk"
+  },
+  {
+    "id": "entei-den",
+    "map": "the-prey:map/embers-den",
+    "x": 11,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/articuno",
+    "solid": true,
+    "visibility_flag": "hide-entei-den",
+    "script": "entei-den-talk",
+    "pokemon": {
+      "species": "pokemon:species/entei"
+    }
+  }
+]

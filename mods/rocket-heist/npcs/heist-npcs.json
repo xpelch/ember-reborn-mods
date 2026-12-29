@@ -1,0 +1,462 @@
+[
+  {
+    "id": "boss-giovanni",
+    "map": "rocket-heist:map/hideout",
+    "x": 14,
+    "y": 5,
+    "facing": "west",
+    "appearance": "pokemon:appearance/giovanni",
+    "solid": true,
+    "script": "giovanni-talk"
+  },
+  {
+    "id": "fence-silvio",
+    "map": "rocket-heist:map/hideout",
+    "x": 20,
+    "y": 3,
+    "facing": "south",
+    "appearance": "pokemon:appearance/gentleman",
+    "solid": true,
+    "script": "fence-talk"
+  },
+  {
+    "id": "pen-handler",
+    "map": "rocket-heist:map/hideout",
+    "x": 9,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/rocket-f",
+    "solid": true,
+    "script": "pen-keeper-talk"
+  },
+  {
+    "id": "pen-voltorb",
+    "map": "rocket-heist:map/hideout",
+    "x": 3,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/voltorb",
+    "pokemon": {
+      "box": 1,
+      "position": 1
+    },
+    "solid": true,
+    "script": "pen-mon-1"
+  },
+  {
+    "id": "pen-gloom",
+    "map": "rocket-heist:map/hideout",
+    "x": 5,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "pokemon": {
+      "box": 1,
+      "position": 2
+    },
+    "solid": true,
+    "script": "pen-mon-2"
+  },
+  {
+    "id": "pen-machop",
+    "map": "rocket-heist:map/hideout",
+    "x": 7,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machop",
+    "pokemon": {
+      "box": 1,
+      "position": 3
+    },
+    "solid": true,
+    "script": "pen-mon-3"
+  },
+  {
+    "id": "pen-arbok",
+    "map": "rocket-heist:map/hideout",
+    "x": 9,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "pokemon": {
+      "box": 1,
+      "position": 4
+    },
+    "solid": true,
+    "script": "pen-mon-4"
+  },
+  {
+    "id": "pen-koffing",
+    "map": "rocket-heist:map/hideout",
+    "x": 3,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "pokemon": {
+      "box": 1,
+      "position": 5
+    },
+    "solid": true,
+    "script": "pen-mon-5"
+  },
+  {
+    "id": "pen-haunter",
+    "map": "rocket-heist:map/hideout",
+    "x": 5,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "pokemon": {
+      "box": 1,
+      "position": 6
+    },
+    "solid": true,
+    "script": "pen-mon-6"
+  },
+  {
+    "id": "pen-drowzee",
+    "map": "rocket-heist:map/hideout",
+    "x": 7,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "pokemon": {
+      "box": 1,
+      "position": 7
+    },
+    "solid": true,
+    "script": "pen-mon-7"
+  },
+  {
+    "id": "pen-meowth",
+    "map": "rocket-heist:map/hideout",
+    "x": 9,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/meowth",
+    "pokemon": {
+      "box": 1,
+      "position": 8
+    },
+    "solid": true,
+    "script": "pen-mon-8"
+  },
+  {
+    "id": "pewter-day-curator",
+    "map": "rocket-heist:map/pewter-day",
+    "x": 3,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/scientist",
+    "solid": true,
+    "script": "pewter-day-npc"
+  },
+  {
+    "id": "pewter-day-roster",
+    "map": "rocket-heist:map/pewter-day",
+    "x": 5,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clipboard",
+    "solid": true,
+    "script": "pewter-day-route"
+  },
+  {
+    "id": "pewter-day-fossil",
+    "map": "rocket-heist:map/pewter-day",
+    "x": 3,
+    "y": 3,
+    "facing": "south",
+    "appearance": "pokemon:appearance/old-amber",
+    "solid": true,
+    "script": "pewter-day-lock"
+  },
+  {
+    "id": "celadon-day-clerk",
+    "map": "rocket-heist:map/celadon-day",
+    "x": 20,
+    "y": 14,
+    "facing": "north",
+    "appearance": "pokemon:appearance/clerk",
+    "solid": true,
+    "script": "celadon-day-npc"
+  },
+  {
+    "id": "celadon-day-roster",
+    "map": "rocket-heist:map/celadon-day",
+    "x": 19,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clipboard",
+    "solid": true,
+    "script": "celadon-day-route"
+  },
+  {
+    "id": "celadon-day-ruby",
+    "map": "rocket-heist:map/celadon-day",
+    "x": 21,
+    "y": 3,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "script": "celadon-day-lock"
+  },
+  {
+    "id": "silph-day-intern",
+    "map": "rocket-heist:map/silph-day",
+    "x": 4,
+    "y": 5,
+    "facing": "west",
+    "appearance": "pokemon:appearance/scientist",
+    "solid": true,
+    "script": "silph-day-npc"
+  },
+  {
+    "id": "silph-day-roster",
+    "map": "rocket-heist:map/silph-day",
+    "x": 5,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clipboard",
+    "solid": true,
+    "script": "silph-day-route"
+  },
+  {
+    "id": "silph-day-proto",
+    "map": "rocket-heist:map/silph-day",
+    "x": 13,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pokedex",
+    "solid": true,
+    "script": "silph-day-lock"
+  },
+  {
+    "id": "p-mentor",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 6,
+    "y": 13,
+    "facing": "west",
+    "appearance": "pokemon:appearance/rocket-f",
+    "solid": true,
+    "script": "p-mentor-talk"
+  },
+  {
+    "id": "pewter-loot",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 3,
+    "y": 3,
+    "facing": "south",
+    "appearance": "pokemon:appearance/old-amber",
+    "solid": true,
+    "visibility_flag": "p-loot-taken",
+    "script": "p-loot-take"
+  },
+  {
+    "id": "celadon-loot",
+    "map": "rocket-heist:map/celadon-night",
+    "x": 21,
+    "y": 3,
+    "facing": "south",
+    "appearance": "pokemon:appearance/ruby",
+    "solid": true,
+    "visibility_flag": "c-loot-taken",
+    "script": "c-loot-take"
+  },
+  {
+    "id": "silph-loot",
+    "map": "rocket-heist:map/silph-night",
+    "x": 13,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pokedex",
+    "solid": true,
+    "visibility_flag": "s-loot-taken",
+    "script": "s-loot-take"
+  },
+  {
+    "id": "pewter-extra",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 21,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/mt-moon-fossil",
+    "solid": true,
+    "visibility_flag": "p-extra-taken",
+    "script": "p-extra-take"
+  },
+  {
+    "id": "celadon-extra",
+    "map": "rocket-heist:map/celadon-night",
+    "x": 3,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/sapphire",
+    "solid": true,
+    "visibility_flag": "c-extra-taken",
+    "script": "c-extra-take"
+  },
+  {
+    "id": "silph-extra",
+    "map": "rocket-heist:map/silph-night",
+    "x": 22,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "s-extra-taken",
+    "script": "s-extra-take"
+  },
+  {
+    "id": "p-officer",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 4,
+    "y": 12,
+    "facing": "north",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "p-officer-hide",
+    "script": "p-officer-talk"
+  },
+  {
+    "id": "c-officer",
+    "map": "rocket-heist:map/celadon-night",
+    "x": 22,
+    "y": 12,
+    "facing": "west",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "c-officer-hide",
+    "script": "c-officer-talk"
+  },
+  {
+    "id": "s-officer",
+    "map": "rocket-heist:map/silph-night",
+    "x": 3,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "s-officer-hide",
+    "script": "s-officer-talk"
+  },
+  {
+    "id": "p-guard-1",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 13,
+    "y": 10,
+    "facing": "west",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "p-guard1-hide",
+    "script": "p-guard1-talk",
+    "movement": "walk_left_and_right",
+    "range_x": 2,
+    "range_y": 0,
+    "sight": 3,
+    "sight_script": "p-guard1-sight",
+    "blind_flag": "p-guard1-blind"
+  },
+  {
+    "id": "p-guard-2",
+    "map": "rocket-heist:map/pewter-night",
+    "x": 11,
+    "y": 3,
+    "facing": "west",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "p-guard2-hide",
+    "script": "p-guard2-talk",
+    "movement": "none",
+    "range_x": 0,
+    "range_y": 0,
+    "sight": 3,
+    "sight_script": "p-guard2-sight",
+    "blind_flag": "p-guard2-blind"
+  },
+  {
+    "id": "c-guard-1",
+    "map": "rocket-heist:map/celadon-night",
+    "x": 16,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "c-guard1-hide",
+    "script": "c-guard1-talk",
+    "movement": "walk_up_and_down",
+    "range_x": 0,
+    "range_y": 2,
+    "sight": 3,
+    "sight_script": "c-guard1-sight",
+    "blind_flag": "c-guard1-blind"
+  },
+  {
+    "id": "c-guard-2",
+    "map": "rocket-heist:map/celadon-night",
+    "x": 14,
+    "y": 4,
+    "facing": "east",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "c-guard2-hide",
+    "script": "c-guard2-talk",
+    "movement": "none",
+    "range_x": 0,
+    "range_y": 0,
+    "sight": 3,
+    "sight_script": "c-guard2-sight",
+    "blind_flag": "c-guard2-blind"
+  },
+  {
+    "id": "s-guard-1",
+    "map": "rocket-heist:map/silph-night",
+    "x": 4,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "s-guard1-hide",
+    "script": "s-guard1-talk",
+    "movement": "walk_up_and_down",
+    "range_x": 0,
+    "range_y": 3,
+    "sight": 3,
+    "sight_script": "s-guard1-sight",
+    "blind_flag": "s-guard1-blind"
+  },
+  {
+    "id": "s-guard-2",
+    "map": "rocket-heist:map/silph-night",
+    "x": 15,
+    "y": 16,
+    "facing": "north",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "s-guard2-hide",
+    "script": "s-guard2-talk",
+    "movement": "walk_up_and_down",
+    "range_x": 0,
+    "range_y": 1,
+    "sight": 2,
+    "sight_script": "s-guard2-sight",
+    "blind_flag": "s-guard2-blind"
+  },
+  {
+    "id": "s-guard-3",
+    "map": "rocket-heist:map/silph-night",
+    "x": 20,
+    "y": 4,
+    "facing": "west",
+    "appearance": "pokemon:appearance/policeman",
+    "solid": true,
+    "visibility_flag": "s-guard3-hide",
+    "script": "s-guard3-talk",
+    "movement": "none",
+    "range_x": 0,
+    "range_y": 0,
+    "sight": 4,
+    "sight_script": "s-guard3-sight",
+    "blind_flag": "s-guard3-blind"
+  }
+]

@@ -17,6 +17,26 @@ Free mods for [Ember Reborn](https://github.com/xpelch/ember-reborn-releases).
 
 Gen 4 Species, Johto 100, Hoenn 135, Sinnoh 107 and FireRed Deluxe need Ember Reborn v32 or later.
 
+## Game modes (Beta)
+
+Five other ways to play FireRed. They are optional: nothing changes until you install one.
+
+| Mode | What you do |
+| --- | --- |
+| [The Deep Wilds](mods/deep-wilds/README.md) | An expedition into a wild zone that changes every time. |
+| [Rocket Heist](mods/rocket-heist/README.md) | You are in Team Rocket, and each city is a job to prepare. |
+| [Frontier Isle](mods/frontier-isle/README.md) | An empty island, with no town and no Pokémon Center: you build the village. |
+| [The Prey](mods/the-prey/README.md) | Entei hunts you across Kanto, and you cannot beat it at first. |
+| [Steal Draft](mods/steal-draft/README.md) | A tournament in a new region, with no catching. |
+
+- They need Ember Reborn v34 or later.
+- Install one from the Mod Hub: it turns on at once. Then press New Game.
+- Only one mode is on at a time: turning one on turns the other off.
+- Turn it off in Plugins to go back to your usual game.
+- A mode has its own saves. Your usual saves are neither read nor changed.
+- They are betas: tell us what breaks or bores you in the
+  [issues of the game](https://github.com/xpelch/ember-reborn-releases/issues).
+
 ## Install
 
 Open the Mod Hub in the game launcher, choose a mod and install it. The mods

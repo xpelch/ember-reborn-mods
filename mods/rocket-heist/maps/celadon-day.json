@@ -1,0 +1,19 @@
+{
+  "id": "celadon-day",
+  "source": {
+    "file": "maps/celadon_day.tmj",
+    "sha256": "0bedac9f77ca9c7d534e4727fdedde5f19af02f8b2c71f1e9a783de8773d9cad"
+  },
+  "name": {
+    "en": "CELADON JEWELS (DAY)",
+    "fr": "BIJOUX CÉLADO. (JOUR)"
+  },
+  "primary_tileset": "rocket-heist:tileset/celadon-day",
+  "secondary_tileset": "rocket-heist:tileset/celadon-day",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-celadon",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

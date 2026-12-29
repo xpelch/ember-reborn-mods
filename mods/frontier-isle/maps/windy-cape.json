@@ -1,0 +1,19 @@
+{
+  "id": "windy-cape",
+  "source": {
+    "file": "maps/windy_cape.tmj",
+    "sha256": "6bedb2ff416f84c92ccae111a6168bd85362355bcf7a34a3bb4fcf76501121d5"
+  },
+  "name": {
+    "en": "WINDY CAPE",
+    "fr": "CAP DU VENT"
+  },
+  "primary_tileset": "frontier-isle:tileset/windy-cape",
+  "secondary_tileset": "frontier-isle:tileset/windy-cape",
+  "weather": "sunny",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-45",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,2232 @@
+{
+  "format": "gen3-content-mod",
+  "format_version": 3,
+  "mod": {
+    "id": "deep-wilds",
+    "version": "0.1.0",
+    "name": {
+      "en": "The Deep Wilds (Beta)",
+      "fr": "Terres profondes (Bêta)"
+    },
+    "description": {
+      "en": "Extraction expedition mode: delve six shifting depths, weigh the rising storm against the way back, and keep only what returns alive.",
+      "fr": "Mode expédition-extraction : plonge sur six profondeurs changeantes, mesure l’orage face au chemin du retour et ne garde que ce qui rentre vivant."
+    },
+    "authors": [
+      "Ember Reborn Studio"
+    ],
+    "game": "pokemon:game/firered"
+  },
+  "flags": [
+    "intro-done",
+    "has-scout",
+    "first-run-done",
+    "first-ball-seen",
+    "first-gate-noticed",
+    "first-storm-explained",
+    "nora-hint-shown",
+    "carrying-target",
+    "contract-1-done",
+    "contract-2-done",
+    "contract-3-done",
+    "zapdos-caught",
+    "mode-cleared",
+    "d1-ball-a",
+    "d1-ball-b",
+    "d1-ball-c",
+    "d1-spot",
+    "d1-rival",
+    "d2-ball-a",
+    "d2-ball-b",
+    "d2-ball-c",
+    "d2-spot",
+    "d2-rival",
+    "d3-ball-a",
+    "d3-ball-b",
+    "d3-ball-c",
+    "d3-spot",
+    "d3-rival",
+    "d4-ball-a",
+    "d4-ball-b",
+    "d4-ball-c",
+    "d4-spot",
+    "d4-rival",
+    "d5-ball-a",
+    "d5-ball-b",
+    "d5-ball-c",
+    "d5-spot",
+    "d5-rival",
+    "d6-ball-a",
+    "d6-ball-b",
+    "d6-ball-c",
+    "d6-spot",
+    "d6-rival",
+    "vis-f1-ball-a",
+    "vis-f1-ball-b",
+    "vis-f1-ball-c",
+    "vis-f1-spot-0",
+    "vis-f1-spot-1",
+    "vis-f1-spot-2",
+    "vis-f1-spot-3",
+    "vis-f1-rival",
+    "vis-f2-ball-a",
+    "vis-f2-ball-b",
+    "vis-f2-ball-c",
+    "vis-f2-spot-0",
+    "vis-f2-spot-1",
+    "vis-f2-spot-2",
+    "vis-f2-spot-3",
+    "vis-f2-rival",
+    "vis-f3-ball-a",
+    "vis-f3-ball-b",
+    "vis-f3-ball-c",
+    "vis-f3-spot-0",
+    "vis-f3-spot-1",
+    "vis-f3-spot-2",
+    "vis-f3-spot-3",
+    "vis-f3-rival",
+    "vis-f4-ball-a",
+    "vis-f4-ball-b",
+    "vis-f4-ball-c",
+    "vis-f4-spot-0",
+    "vis-f4-spot-1",
+    "vis-f4-spot-2",
+    "vis-f4-spot-3",
+    "vis-f4-rival",
+    "vis-c1-ball-a",
+    "vis-c1-ball-b",
+    "vis-c1-ball-c",
+    "vis-c1-spot-0",
+    "vis-c1-spot-1",
+    "vis-c1-spot-2",
+    "vis-c1-spot-3",
+    "vis-c1-rival",
+    "vis-c2-ball-a",
+    "vis-c2-ball-b",
+    "vis-c2-ball-c",
+    "vis-c2-spot-0",
+    "vis-c2-spot-1",
+    "vis-c2-spot-2",
+    "vis-c2-spot-3",
+    "vis-c2-rival",
+    "vis-c3-ball-a",
+    "vis-c3-ball-b",
+    "vis-c3-ball-c",
+    "vis-c3-spot-0",
+    "vis-c3-spot-1",
+    "vis-c3-spot-2",
+    "vis-c3-spot-3",
+    "vis-c3-rival",
+    "vis-c4-ball-a",
+    "vis-c4-ball-b",
+    "vis-c4-ball-c",
+    "vis-c4-spot-0",
+    "vis-c4-spot-1",
+    "vis-c4-spot-2",
+    "vis-c4-spot-3",
+    "vis-c4-rival",
+    "vis-r1-ball-a",
+    "vis-r1-ball-b",
+    "vis-r1-ball-c",
+    "vis-r1-spot-0",
+    "vis-r1-spot-1",
+    "vis-r1-spot-2",
+    "vis-r1-spot-3",
+    "vis-r1-rival",
+    "vis-r1-zapdos",
+    "vis-r2-ball-a",
+    "vis-r2-ball-b",
+    "vis-r2-ball-c",
+    "vis-r2-spot-0",
+    "vis-r2-spot-1",
+    "vis-r2-spot-2",
+    "vis-r2-spot-3",
+    "vis-r2-rival",
+    "vis-r2-zapdos",
+    "vis-r3-ball-a",
+    "vis-r3-ball-b",
+    "vis-r3-ball-c",
+    "vis-r3-spot-0",
+    "vis-r3-spot-1",
+    "vis-r3-spot-2",
+    "vis-r3-spot-3",
+    "vis-r3-rival",
+    "vis-r3-zapdos",
+    "vis-r4-ball-a",
+    "vis-r4-ball-b",
+    "vis-r4-ball-c",
+    "vis-r4-spot-0",
+    "vis-r4-spot-1",
+    "vis-r4-spot-2",
+    "vis-r4-spot-3",
+    "vis-r4-rival",
+    "vis-r4-zapdos"
+  ],
+  "variables": [
+    "in-run",
+    {
+      "id": "depth",
+      "labels": [
+        {
+          "en": "Camp",
+          "fr": "Camp"
+        },
+        {
+          "en": "Forest 1",
+          "fr": "Forêt 1"
+        },
+        {
+          "en": "Forest 2",
+          "fr": "Forêt 2"
+        },
+        {
+          "en": "Cave 3",
+          "fr": "Grotte 3"
+        },
+        {
+          "en": "Cave 4",
+          "fr": "Grotte 4"
+        },
+        {
+          "en": "Ruins 5",
+          "fr": "Ruines 5"
+        },
+        {
+          "en": "Ruins 6",
+          "fr": "Ruines 6"
+        }
+      ],
+      "digits": 1
+    },
+    "max-run-depth",
+    {
+      "id": "best-depth",
+      "digits": 1
+    },
+    {
+      "id": "contract",
+      "digits": 1
+    },
+    {
+      "id": "storm",
+      "labels": [
+        {
+          "en": "Calm",
+          "fr": "Calme"
+        },
+        {
+          "en": "Breeze",
+          "fr": "Brise"
+        },
+        {
+          "en": "Clouds",
+          "fr": "Nuages"
+        },
+        {
+          "en": "Rain",
+          "fr": "Pluie"
+        },
+        {
+          "en": "Thunder",
+          "fr": "Tonnerre"
+        },
+        {
+          "en": "Fierce!",
+          "fr": "Féroce !"
+        }
+      ],
+      "digits": 1
+    },
+    "storm-steps",
+    "ambush-steps",
+    "ambush-count",
+    {
+      "id": "run-finds",
+      "digits": 2
+    },
+    "run-count",
+    "extract-count",
+    "room-1",
+    "room-2",
+    "room-3",
+    "room-4",
+    "room-5",
+    "room-6",
+    "layout-1",
+    "layout-2",
+    "layout-3",
+    "layout-4",
+    "layout-5",
+    "layout-6",
+    "loot-1",
+    "loot-2",
+    "loot-3",
+    "loot-4",
+    "loot-5",
+    "loot-6",
+    "cur-layout",
+    "cur-loot",
+    "tmp",
+    "slot",
+    "party-cnt",
+    "run-payout",
+    "storm-bonus"
+  ],
+  "gameplay_rules": {
+    "party_only_captures": true
+  },
+  "mode": {
+    "title": {
+      "en": "The Deep Wilds (Beta)",
+      "fr": "Terres profondes (Bêta)"
+    },
+    "start": {
+      "map": "deep-wilds:map/camp",
+      "x": 4,
+      "y": 5,
+      "facing": "east",
+      "script": "first-day",
+      "money": 500
+    },
+    "guide": {
+      "label": {
+        "en": "GUIDE",
+        "fr": "GUIDE"
+      },
+      "script": "mode-guide"
+    }
+  },
+  "hud": [
+    {
+      "id": "goal-get-scout",
+      "line": 1,
+      "text": {
+        "en": "Talk to Ranger Kael",
+        "fr": "Parle au Ranger Kael"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "goal-turnin-c0",
+      "line": 1,
+      "text": {
+        "en": "Show Pikachu to Kael",
+        "fr": "Montre Pikachu à Kael"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "flag": "carrying-target"
+        },
+        {
+          "var": "contract",
+          "equals": 0
+        }
+      ]
+    },
+    {
+      "id": "goal-turnin-c1",
+      "line": 1,
+      "text": {
+        "en": "Show Machoke to Kael",
+        "fr": "Montre Machopeur à Kael"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "flag": "carrying-target"
+        },
+        {
+          "var": "contract",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-turnin-c2",
+      "line": 1,
+      "text": {
+        "en": "Show Lapras to Kael",
+        "fr": "Montre Lokhlass à Kael"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "flag": "carrying-target"
+        },
+        {
+          "var": "contract",
+          "equals": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-turnin-c3",
+      "line": 1,
+      "text": {
+        "en": "Show Zapdos to Kael",
+        "fr": "Montre Électhor à Kael"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "flag": "carrying-target"
+        },
+        {
+          "var": "contract",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-enter-gate",
+      "line": 1,
+      "text": {
+        "en": "Go through the north gate",
+        "fr": "Passe la porte au nord"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "var": "contract",
+          "at_most": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-camp-master",
+      "line": 1,
+      "text": {
+        "en": "Wilds cleared! Go north",
+        "fr": "Terres vaincues ! Explore"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        },
+        {
+          "var": "contract",
+          "at_least": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-flee-storm",
+      "line": 1,
+      "text": {
+        "en": "Escape south to Camp now!",
+        "fr": "Fuis au sud vers le camp !"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "storm",
+          "at_least": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-extract-zapdos",
+      "line": 1,
+      "text": {
+        "en": "Bring Zapdos south to Camp",
+        "fr": "Ramène Électhor au camp"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "flag": "carrying-target"
+        },
+        {
+          "var": "contract",
+          "equals": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-extract-target",
+      "line": 1,
+      "text": {
+        "en": "Bring catch south to Camp",
+        "fr": "Ramène ta prise au camp"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "flag": "carrying-target"
+        }
+      ]
+    },
+    {
+      "id": "goal-first-ball",
+      "line": 1,
+      "text": {
+        "en": "Grab the item ball ahead",
+        "fr": "Prends l’objet devant toi"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "flag": "first-run-done",
+          "is": false
+        },
+        {
+          "flag": "first-ball-seen",
+          "is": false
+        },
+        {
+          "var": "depth",
+          "equals": 1
+        }
+      ]
+    },
+    {
+      "id": "goal-c0-here",
+      "line": 1,
+      "text": {
+        "en": "Catch Pikachu in Forest",
+        "fr": "Capture Pikachu en Forêt"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 0
+        },
+        {
+          "var": "depth",
+          "at_most": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-c0-south",
+      "line": 1,
+      "text": {
+        "en": "Go south: Pikachu in Forest",
+        "fr": "Sud : Pikachu en Forêt"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 0
+        },
+        {
+          "var": "depth",
+          "at_least": 3
+        }
+      ]
+    },
+    {
+      "id": "goal-c1-north",
+      "line": 1,
+      "text": {
+        "en": "Go north to the Caves",
+        "fr": "Monte au nord : Grottes"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 1
+        },
+        {
+          "var": "depth",
+          "at_most": 2
+        }
+      ]
+    },
+    {
+      "id": "goal-c1-here",
+      "line": 1,
+      "text": {
+        "en": "Catch Machoke in Caves",
+        "fr": "Capture Machopeur (Grotte)"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 1
+        },
+        {
+          "var": "depth",
+          "at_least": 3
+        },
+        {
+          "var": "depth",
+          "at_most": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-c1-south",
+      "line": 1,
+      "text": {
+        "en": "Go south: Machoke in Caves",
+        "fr": "Sud : Machopeur en Grotte"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 1
+        },
+        {
+          "var": "depth",
+          "at_least": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-c2-north",
+      "line": 1,
+      "text": {
+        "en": "Go north to the Ruins",
+        "fr": "Monte au nord : Ruines"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 2
+        },
+        {
+          "var": "depth",
+          "at_most": 4
+        }
+      ]
+    },
+    {
+      "id": "goal-c2-here",
+      "line": 1,
+      "text": {
+        "en": "Catch Lapras in Ruins",
+        "fr": "Capture Lokhlass (Ruines)"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 2
+        },
+        {
+          "var": "depth",
+          "at_least": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-c3-north",
+      "line": 1,
+      "text": {
+        "en": "Climb north to Ruins 6",
+        "fr": "Monte vers les Ruines 6"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 3
+        },
+        {
+          "var": "depth",
+          "at_most": 5
+        }
+      ]
+    },
+    {
+      "id": "goal-c3-here",
+      "line": 1,
+      "text": {
+        "en": "Catch Zapdos on the dais",
+        "fr": "Capture Électhor (autel)"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "equals": 3
+        },
+        {
+          "var": "depth",
+          "equals": 6
+        }
+      ]
+    },
+    {
+      "id": "goal-run-master",
+      "line": 1,
+      "text": {
+        "en": "Explore or head south",
+        "fr": "Explore ou rentre au sud"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        },
+        {
+          "var": "contract",
+          "at_least": 4
+        }
+      ]
+    },
+    {
+      "id": "state-camp-empty",
+      "line": 2,
+      "text": {
+        "en": "Camp  No Pokémon yet",
+        "fr": "Camp  Aucun Pokémon"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout",
+          "is": false
+        }
+      ]
+    },
+    {
+      "id": "state-camp-ready",
+      "line": 2,
+      "text": {
+        "en": "Camp  Best:{VAR:best-depth}/6  Goals:{VAR:contract}/4",
+        "fr": "Camp  Record:{VAR:best-depth}/6  Buts:{VAR:contract}/4"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 0
+        },
+        {
+          "flag": "has-scout"
+        }
+      ]
+    },
+    {
+      "id": "state-run",
+      "line": 2,
+      "text": {
+        "en": "{NAME:depth}  {NAME:storm}  Bag:{VAR:run-finds}",
+        "fr": "{NAME:depth}  {NAME:storm}  Sac:{VAR:run-finds}"
+      },
+      "when": [
+        {
+          "var": "in-run",
+          "equals": 1
+        }
+      ]
+    }
+  ],
+  "hd_look": {
+    "tiles": [
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          23,
+          24,
+          26,
+          28,
+          30,
+          31,
+          33,
+          35,
+          37,
+          39,
+          49,
+          51,
+          53,
+          55,
+          57,
+          59,
+          60,
+          61,
+          62,
+          92,
+          93,
+          94,
+          95,
+          97,
+          121,
+          122,
+          146,
+          168,
+          170,
+          184,
+          186,
+          270,
+          281,
+          282,
+          299,
+          300,
+          302,
+          303,
+          304,
+          305,
+          308,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          319,
+          320,
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          340
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          35
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          33
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          17
+        ],
+        "box": [
+          0,
+          11,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          15
+        ],
+        "box": [
+          5,
+          3,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          49,
+          57,
+          145,
+          149
+        ],
+        "box": [
+          7,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          31
+        ],
+        "box": [
+          14,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-chasm",
+        "tiles": [
+          13
+        ],
+        "box": [
+          14,
+          14,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          202
+        ],
+        "box": [
+          0,
+          0,
+          9,
+          7
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          102
+        ],
+        "box": [
+          0,
+          0,
+          14,
+          5
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          223
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          10
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          130,
+          134,
+          135,
+          143,
+          147,
+          151,
+          155,
+          156,
+          160,
+          161,
+          162,
+          163,
+          167,
+          171,
+          172,
+          173,
+          181,
+          185,
+          189,
+          193,
+          194,
+          198,
+          215,
+          219
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          232
+        ],
+        "box": [
+          0,
+          4,
+          12,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          243
+        ],
+        "box": [
+          0,
+          6,
+          4,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          139
+        ],
+        "box": [
+          0,
+          11,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          119,
+          120
+        ],
+        "box": [
+          0,
+          15,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          42
+        ],
+        "box": [
+          3,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          114
+        ],
+        "box": [
+          4,
+          9,
+          16,
+          13
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          60,
+          70,
+          95
+        ],
+        "box": [
+          5,
+          6,
+          9,
+          8
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          241
+        ],
+        "box": [
+          6,
+          7,
+          16,
+          11
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          214
+        ],
+        "box": [
+          9,
+          0,
+          16,
+          7
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-craters",
+        "tiles": [
+          129
+        ],
+        "box": [
+          11,
+          11,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-drift",
+        "tiles": [
+          47,
+          225
+        ],
+        "box": [
+          3,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "lamp",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          27,
+          232,
+          277
+        ],
+        "box": [
+          9,
+          11,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          194
+        ],
+        "box": [
+          0,
+          0,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          46
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          164
+        ],
+        "box": [
+          0,
+          0,
+          5,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          181
+        ],
+        "box": [
+          0,
+          0,
+          6,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          179
+        ],
+        "box": [
+          0,
+          0,
+          7,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          147
+        ],
+        "box": [
+          0,
+          0,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          44
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          145,
+          162,
+          177,
+          192
+        ],
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          123
+        ],
+        "box": [
+          0,
+          9,
+          3,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          23
+        ],
+        "box": [
+          0,
+          11,
+          4,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          222
+        ],
+        "box": [
+          1,
+          0,
+          5,
+          4
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          196
+        ],
+        "box": [
+          1,
+          0,
+          6,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          166
+        ],
+        "box": [
+          1,
+          0,
+          11,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          21
+        ],
+        "box": [
+          5,
+          3,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          125
+        ],
+        "box": [
+          6,
+          12,
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          86,
+          256
+        ],
+        "box": [
+          7,
+          0,
+          12,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          138
+        ],
+        "box": [
+          7,
+          6,
+          13,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          50,
+          243,
+          294
+        ],
+        "box": [
+          8,
+          0,
+          13,
+          1
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          160
+        ],
+        "box": [
+          9,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          216
+        ],
+        "box": [
+          12,
+          0,
+          16,
+          3
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          140,
+          175,
+          190
+        ],
+        "box": [
+          12,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          121
+        ],
+        "box": [
+          12,
+          4,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          42
+        ],
+        "box": [
+          14,
+          0,
+          16,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/cave-vault",
+        "tiles": [
+          19
+        ],
+        "box": [
+          14,
+          14,
+          16,
+          16
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          7,
+          9,
+          11,
+          15,
+          16,
+          25,
+          26,
+          28,
+          30,
+          32,
+          33,
+          35,
+          37,
+          40,
+          42,
+          44,
+          48,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          75,
+          76,
+          77,
+          111,
+          127,
+          128,
+          155,
+          180,
+          191,
+          207,
+          240,
+          241,
+          248,
+          249,
+          250,
+          262,
+          265,
+          269,
+          272,
+          278,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          338,
+          342,
+          343,
+          344
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24,
+          26,
+          28,
+          29,
+          31,
+          33,
+          35,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          67,
+          68,
+          69,
+          70,
+          71,
+          78,
+          80,
+          82,
+          88,
+          94,
+          96,
+          98,
+          100,
+          102,
+          104,
+          106,
+          110,
+          111,
+          112,
+          117,
+          119,
+          121,
+          123,
+          125,
+          127,
+          129,
+          131,
+          133,
+          137,
+          141,
+          142,
+          143,
+          144,
+          146,
+          152,
+          154,
+          156,
+          158,
+          160,
+          162,
+          164,
+          166,
+          168,
+          170,
+          172,
+          174,
+          176,
+          177,
+          179,
+          181,
+          183,
+          185,
+          187,
+          189,
+          191,
+          193,
+          195,
+          196,
+          200,
+          201,
+          203,
+          205,
+          207,
+          209,
+          211,
+          213,
+          215,
+          217,
+          219,
+          221,
+          223,
+          225,
+          228,
+          229,
+          230,
+          232,
+          234,
+          236,
+          238,
+          239,
+          241,
+          243,
+          245,
+          247,
+          249,
+          251,
+          253,
+          255,
+          256,
+          257,
+          258,
+          259,
+          261,
+          263,
+          265,
+          267,
+          269,
+          271,
+          273,
+          275,
+          277,
+          279,
+          282,
+          284,
+          286,
+          288,
+          290,
+          292,
+          294,
+          296,
+          298,
+          306,
+          308,
+          310,
+          312,
+          314,
+          316,
+          318,
+          320,
+          335,
+          337,
+          342,
+          345,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          366,
+          367,
+          368,
+          370,
+          378,
+          384,
+          386,
+          392,
+          394,
+          400,
+          401,
+          407
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          24,
+          26,
+          27,
+          29,
+          31,
+          35,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          51,
+          53,
+          55,
+          59,
+          60,
+          71,
+          72,
+          73,
+          84,
+          85,
+          93,
+          99,
+          104,
+          106,
+          110,
+          117,
+          119,
+          121,
+          123,
+          124,
+          129,
+          134,
+          136,
+          138,
+          140,
+          146,
+          148,
+          150,
+          152,
+          167,
+          168,
+          169,
+          170,
+          173,
+          176,
+          179,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          211,
+          218,
+          225,
+          232
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          32,
+          34,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          56,
+          57,
+          58,
+          59,
+          72,
+          73,
+          74,
+          84,
+          85,
+          86,
+          99,
+          100,
+          113,
+          123,
+          124,
+          136,
+          138,
+          140,
+          150,
+          151,
+          152,
+          153,
+          165,
+          167,
+          169,
+          179,
+          193,
+          195,
+          197,
+          209,
+          211,
+          233,
+          236,
+          239,
+          242,
+          244,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264
+        ]
+      },
+      {
+        "kind": "tree",
+        "tileset": "deep-wilds:tileset/ruins-cloister",
+        "tiles": [
+          0,
+          2,
+          4,
+          29,
+          31,
+          32,
+          60,
+          83,
+          96,
+          98,
+          100,
+          114,
+          116,
+          118,
+          139,
+          141,
+          143,
+          189,
+          200,
+          201,
+          228,
+          232,
+          237,
+          239,
+          241,
+          242,
+          243,
+          244,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          285,
+          288,
+          292,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          319,
+          320,
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          342,
+          344,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          353,
+          355,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          370,
+          371,
+          373,
+          378,
+          379,
+          380
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-nave",
+        "tiles": [
+          50,
+          204,
+          211
+        ],
+        "box": [
+          1,
+          0,
+          16,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-nave",
+        "tiles": [
+          23,
+          193,
+          198
+        ],
+        "box": [
+          6,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-nave",
+        "tiles": [
+          5
+        ],
+        "box": [
+          8,
+          12,
+          10,
+          14
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-sanctum",
+        "tiles": [
+          34,
+          51,
+          204
+        ],
+        "box": [
+          1,
+          0,
+          16,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-sanctum",
+        "tiles": [
+          6,
+          25,
+          199
+        ],
+        "box": [
+          6,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-spire",
+        "tiles": [
+          173,
+          184,
+          263,
+          266
+        ],
+        "box": [
+          1,
+          0,
+          16,
+          9
+        ]
+      },
+      {
+        "kind": "screen",
+        "tileset": "deep-wilds:tileset/ruins-spire",
+        "tiles": [
+          152,
+          169,
+          260,
+          261
+        ],
+        "box": [
+          6,
+          12,
+          14,
+          16
+        ]
+      }
+    ],
+    "building_lights": [
+      {
+        "kind": "sign",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          149
+        ],
+        "box": [
+          3,
+          0,
+          13,
+          12
+        ]
+      },
+      {
+        "kind": "sign",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          125
+        ],
+        "box": [
+          5,
+          12,
+          11,
+          16
+        ]
+      }
+    ]
+  }
+}

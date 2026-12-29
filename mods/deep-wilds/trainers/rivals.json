@@ -1,0 +1,133 @@
+[
+  {
+    "id": "rival-scout",
+    "map": "deep-wilds:map/rival-roster",
+    "x": 3,
+    "y": 3,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/camper",
+    "class": "pokemon:trainer-class/class-61",
+    "name": "VANCE",
+    "music": "male",
+    "ai": [
+      "avoid_ineffective_moves"
+    ],
+    "party": [
+      {
+        "species": "mankey",
+        "level": 9
+      },
+      {
+        "species": "pidgeotto",
+        "level": 10
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Hands off this trail! Finders keepers!",
+        "fr": "Pas touche à ce sentier ! Premier arrivé, premier servi !"
+      },
+      "defeat": {
+        "en": "Tch! Take the shortcut, then!",
+        "fr": "Tch ! Prends le raccourci, va !"
+      },
+      "after": {
+        "en": "Don't let the storm catch you out here.",
+        "fr": "Ne te laisse pas surprendre par l’orage."
+      }
+    }
+  },
+  {
+    "id": "rival-spelunker",
+    "map": "deep-wilds:map/rival-roster",
+    "x": 5,
+    "y": 3,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/hiker",
+    "class": "pokemon:trainer-class/class-65",
+    "name": "CORA",
+    "music": "hiker",
+    "ai": [
+      "avoid_ineffective_moves"
+    ],
+    "items": [
+      "super-potion"
+    ],
+    "party": [
+      {
+        "species": "graveler",
+        "level": 16
+      },
+      {
+        "species": "onix",
+        "level": 17
+      },
+      {
+        "species": "machoke",
+        "level": 18
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "My tunnel, my haul! Show me you belong down here!",
+        "fr": "Mon tunnel, mon butin ! Prouve que tu tiens le choc ici !"
+      },
+      "defeat": {
+        "en": "Solid team! Watch the way back up!",
+        "fr": "Solide équipe ! Surveille bien le chemin du retour !"
+      },
+      "after": {
+        "en": "Even I turn back when the thunder hits.",
+        "fr": "Même moi, je fais demi-tour quand le tonnerre gronde."
+      }
+    }
+  },
+  {
+    "id": "rival-relic",
+    "map": "deep-wilds:map/rival-roster",
+    "x": 7,
+    "y": 3,
+    "facing": "south",
+    "sight": 0,
+    "appearance": "pokemon:appearance/poke-maniac",
+    "class": "pokemon:trainer-class/class-104",
+    "name": "DRAVEN",
+    "music": "intense",
+    "ai": [
+      "avoid_ineffective_moves"
+    ],
+    "items": [
+      "hyper-potion"
+    ],
+    "party": [
+      {
+        "species": "kabutops",
+        "level": 25
+      },
+      {
+        "species": "magneton",
+        "level": 26
+      },
+      {
+        "species": "aerodactyl",
+        "level": 27
+      }
+    ],
+    "texts": {
+      "intro": {
+        "en": "Only one explorer claims the Ruins' prize!",
+        "fr": "Un seul explorateur repartira avec le trésor des Ruines !"
+      },
+      "defeat": {
+        "en": "You might actually survive the Storm Bird...",
+        "fr": "Tu pourrais vraiment survivre à l’Oiseau d’Orage…"
+      },
+      "after": {
+        "en": "Catch it if you can. Making it back is harder.",
+        "fr": "Capture-le si tu peux. Rentrer vivant est plus dur."
+      }
+    }
+  }
+]

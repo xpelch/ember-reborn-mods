@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "ranger-kael",
+    "map": "deep-wilds:map/camp",
+    "x": 5,
+    "y": 5,
+    "facing": "west",
+    "appearance": "pokemon:appearance/cooltrainer-m",
+    "solid": true,
+    "script": "camp-ranger"
+  },
+  {
+    "id": "quartermaster-mira",
+    "map": "deep-wilds:map/camp",
+    "x": 7,
+    "y": 7,
+    "facing": "north",
+    "appearance": "pokemon:appearance/picnicker",
+    "solid": true,
+    "script": "camp-quartermaster"
+  },
+  {
+    "id": "camp-keeper",
+    "map": "deep-wilds:map/camp",
+    "x": 12,
+    "y": 7,
+    "facing": "west",
+    "appearance": "pokemon:appearance/lass",
+    "solid": true,
+    "script": "camp-pc-open"
+  },
+  {
+    "id": "camp-box-1",
+    "map": "deep-wilds:map/camp",
+    "x": 14,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 1
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-1"
+  },
+  {
+    "id": "camp-box-2",
+    "map": "deep-wilds:map/camp",
+    "x": 17,
+    "y": 9,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 2
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-2"
+  },
+  {
+    "id": "camp-box-3",
+    "map": "deep-wilds:map/camp",
+    "x": 14,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 3
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-3"
+  },
+  {
+    "id": "camp-box-4",
+    "map": "deep-wilds:map/camp",
+    "x": 17,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 4
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-4"
+  },
+  {
+    "id": "camp-box-5",
+    "map": "deep-wilds:map/camp",
+    "x": 7,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 5
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-5"
+  },
+  {
+    "id": "camp-box-6",
+    "map": "deep-wilds:map/camp",
+    "x": 10,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "pokemon": {
+      "box": 1,
+      "position": 6
+    },
+    "movement": "look_around",
+    "solid": true,
+    "script": "camp-pen-6"
+  },
+  {
+    "id": "f1-ball-a",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 8,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f1-ball-a",
+    "script": "loot-t1-a"
+  },
+  {
+    "id": "f1-ball-b",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 15,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f1-ball-b",
+    "script": "loot-t1-b"
+  },
+  {
+    "id": "f1-ball-c",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 13,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f1-ball-c",
+    "script": "loot-t1-c"
+  },
+  {
+    "id": "f1-spot-0",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 4,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "vis-f1-spot-0",
+    "script": "spot-t1-0",
+    "pokemon": {
+      "species": "pikachu"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f1-spot-1",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 14,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/nidorino",
+    "solid": true,
+    "visibility_flag": "vis-f1-spot-1",
+    "script": "spot-t1-1",
+    "pokemon": {
+      "species": "nidorino"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f1-spot-2",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 11,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/fearow",
+    "solid": true,
+    "visibility_flag": "vis-f1-spot-2",
+    "script": "spot-t1-2",
+    "pokemon": {
+      "species": "fearow"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f1-spot-3",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 11,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/chansey",
+    "solid": true,
+    "visibility_flag": "vis-f1-spot-3",
+    "script": "spot-t1-3",
+    "pokemon": {
+      "species": "chansey"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f1-rival",
+    "map": "deep-wilds:map/forest-glade",
+    "x": 5,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "vis-f1-rival",
+    "script": "rival-t1",
+    "sight": 3,
+    "sight_script": "rival-t1"
+  },
+  {
+    "id": "f2-ball-a",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 12,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f2-ball-a",
+    "script": "loot-t1-a"
+  },
+  {
+    "id": "f2-ball-b",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 4,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f2-ball-b",
+    "script": "loot-t1-b"
+  },
+  {
+    "id": "f2-ball-c",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 8,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f2-ball-c",
+    "script": "loot-t1-c"
+  },
+  {
+    "id": "f2-spot-0",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 16,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "vis-f2-spot-0",
+    "script": "spot-t1-0",
+    "pokemon": {
+      "species": "pikachu"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f2-spot-1",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 6,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/nidorino",
+    "solid": true,
+    "visibility_flag": "vis-f2-spot-1",
+    "script": "spot-t1-1",
+    "pokemon": {
+      "species": "nidorino"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f2-spot-2",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 9,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/fearow",
+    "solid": true,
+    "visibility_flag": "vis-f2-spot-2",
+    "script": "spot-t1-2",
+    "pokemon": {
+      "species": "fearow"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f2-spot-3",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 10,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/chansey",
+    "solid": true,
+    "visibility_flag": "vis-f2-spot-3",
+    "script": "spot-t1-3",
+    "pokemon": {
+      "species": "chansey"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f2-rival",
+    "map": "deep-wilds:map/forest-hollow",
+    "x": 15,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "vis-f2-rival",
+    "script": "rival-t1",
+    "sight": 3,
+    "sight_script": "rival-t1"
+  },
+  {
+    "id": "f3-ball-a",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 7,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f3-ball-a",
+    "script": "loot-t1-a"
+  },
+  {
+    "id": "f3-ball-b",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 19,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f3-ball-b",
+    "script": "loot-t1-b"
+  },
+  {
+    "id": "f3-ball-c",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 14,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f3-ball-c",
+    "script": "loot-t1-c"
+  },
+  {
+    "id": "f3-spot-0",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 2,
+    "y": 10,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "vis-f3-spot-0",
+    "script": "spot-t1-0",
+    "pokemon": {
+      "species": "pikachu"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f3-spot-1",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 13,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/nidorino",
+    "solid": true,
+    "visibility_flag": "vis-f3-spot-1",
+    "script": "spot-t1-1",
+    "pokemon": {
+      "species": "nidorino"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f3-spot-2",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 11,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/fearow",
+    "solid": true,
+    "visibility_flag": "vis-f3-spot-2",
+    "script": "spot-t1-2",
+    "pokemon": {
+      "species": "fearow"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f3-spot-3",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 9,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/chansey",
+    "solid": true,
+    "visibility_flag": "vis-f3-spot-3",
+    "script": "spot-t1-3",
+    "pokemon": {
+      "species": "chansey"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f3-rival",
+    "map": "deep-wilds:map/forest-brook",
+    "x": 4,
+    "y": 11,
+    "facing": "north",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "vis-f3-rival",
+    "script": "rival-t1",
+    "sight": 3,
+    "sight_script": "rival-t1"
+  },
+  {
+    "id": "f4-ball-a",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 8,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f4-ball-a",
+    "script": "loot-t1-a"
+  },
+  {
+    "id": "f4-ball-b",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 18,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f4-ball-b",
+    "script": "loot-t1-b"
+  },
+  {
+    "id": "f4-ball-c",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 13,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-f4-ball-c",
+    "script": "loot-t1-c"
+  },
+  {
+    "id": "f4-spot-0",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 2,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/pikachu",
+    "solid": true,
+    "visibility_flag": "vis-f4-spot-0",
+    "script": "spot-t1-0",
+    "pokemon": {
+      "species": "pikachu"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f4-spot-1",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 16,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/nidorino",
+    "solid": true,
+    "visibility_flag": "vis-f4-spot-1",
+    "script": "spot-t1-1",
+    "pokemon": {
+      "species": "nidorino"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f4-spot-2",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 16,
+    "y": 4,
+    "facing": "south",
+    "appearance": "pokemon:appearance/fearow",
+    "solid": true,
+    "visibility_flag": "vis-f4-spot-2",
+    "script": "spot-t1-2",
+    "pokemon": {
+      "species": "fearow"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f4-spot-3",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 11,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/chansey",
+    "solid": true,
+    "visibility_flag": "vis-f4-spot-3",
+    "script": "spot-t1-3",
+    "pokemon": {
+      "species": "chansey"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "f4-rival",
+    "map": "deep-wilds:map/forest-canopy",
+    "x": 5,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/camper",
+    "solid": true,
+    "visibility_flag": "vis-f4-rival",
+    "script": "rival-t1",
+    "sight": 3,
+    "sight_script": "rival-t1"
+  },
+  {
+    "id": "c1-ball-a",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 4,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c1-ball-a",
+    "script": "loot-t2-a"
+  },
+  {
+    "id": "c1-ball-b",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 19,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c1-ball-b",
+    "script": "loot-t2-b"
+  },
+  {
+    "id": "c1-ball-c",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 14,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c1-ball-c",
+    "script": "loot-t2-c"
+  },
+  {
+    "id": "c1-spot-0",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 5,
+    "y": 11,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machoke",
+    "solid": true,
+    "visibility_flag": "vis-c1-spot-0",
+    "script": "spot-t2-0",
+    "pokemon": {
+      "species": "machoke"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c1-spot-1",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 15,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "visibility_flag": "vis-c1-spot-1",
+    "script": "spot-t2-1",
+    "pokemon": {
+      "species": "cubone"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c1-spot-2",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 13,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowbro",
+    "solid": true,
+    "visibility_flag": "vis-c1-spot-2",
+    "script": "spot-t2-2",
+    "pokemon": {
+      "species": "slowbro"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c1-spot-3",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 11,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clefairy",
+    "solid": true,
+    "visibility_flag": "vis-c1-spot-3",
+    "script": "spot-t2-3",
+    "pokemon": {
+      "species": "clefairy"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c1-rival",
+    "map": "deep-wilds:map/cave-chasm",
+    "x": 7,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "vis-c1-rival",
+    "script": "rival-t2",
+    "sight": 3,
+    "sight_script": "rival-t2"
+  },
+  {
+    "id": "c2-ball-a",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 17,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c2-ball-a",
+    "script": "loot-t2-a"
+  },
+  {
+    "id": "c2-ball-b",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 4,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c2-ball-b",
+    "script": "loot-t2-b"
+  },
+  {
+    "id": "c2-ball-c",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 11,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c2-ball-c",
+    "script": "loot-t2-c"
+  },
+  {
+    "id": "c2-spot-0",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 19,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machoke",
+    "solid": true,
+    "visibility_flag": "vis-c2-spot-0",
+    "script": "spot-t2-0",
+    "pokemon": {
+      "species": "machoke"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c2-spot-1",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 8,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "visibility_flag": "vis-c2-spot-1",
+    "script": "spot-t2-1",
+    "pokemon": {
+      "species": "cubone"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c2-spot-2",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 11,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowbro",
+    "solid": true,
+    "visibility_flag": "vis-c2-spot-2",
+    "script": "spot-t2-2",
+    "pokemon": {
+      "species": "slowbro"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c2-spot-3",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 12,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clefairy",
+    "solid": true,
+    "visibility_flag": "vis-c2-spot-3",
+    "script": "spot-t2-3",
+    "pokemon": {
+      "species": "clefairy"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c2-rival",
+    "map": "deep-wilds:map/cave-craters",
+    "x": 17,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "vis-c2-rival",
+    "script": "rival-t2",
+    "sight": 3,
+    "sight_script": "rival-t2"
+  },
+  {
+    "id": "c3-ball-a",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 5,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c3-ball-a",
+    "script": "loot-t2-a"
+  },
+  {
+    "id": "c3-ball-b",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 22,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c3-ball-b",
+    "script": "loot-t2-b"
+  },
+  {
+    "id": "c3-ball-c",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 15,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c3-ball-c",
+    "script": "loot-t2-c"
+  },
+  {
+    "id": "c3-spot-0",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 8,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machoke",
+    "solid": true,
+    "visibility_flag": "vis-c3-spot-0",
+    "script": "spot-t2-0",
+    "pokemon": {
+      "species": "machoke"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c3-spot-1",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 17,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "visibility_flag": "vis-c3-spot-1",
+    "script": "spot-t2-1",
+    "pokemon": {
+      "species": "cubone"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c3-spot-2",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 16,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowbro",
+    "solid": true,
+    "visibility_flag": "vis-c3-spot-2",
+    "script": "spot-t2-2",
+    "pokemon": {
+      "species": "slowbro"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c3-spot-3",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 13,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clefairy",
+    "solid": true,
+    "visibility_flag": "vis-c3-spot-3",
+    "script": "spot-t2-3",
+    "pokemon": {
+      "species": "clefairy"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c3-rival",
+    "map": "deep-wilds:map/cave-drift",
+    "x": 10,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "vis-c3-rival",
+    "script": "rival-t2",
+    "sight": 3,
+    "sight_script": "rival-t2"
+  },
+  {
+    "id": "c4-ball-a",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 21,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c4-ball-a",
+    "script": "loot-t2-a"
+  },
+  {
+    "id": "c4-ball-b",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 5,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c4-ball-b",
+    "script": "loot-t2-b"
+  },
+  {
+    "id": "c4-ball-c",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 12,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-c4-ball-c",
+    "script": "loot-t2-c"
+  },
+  {
+    "id": "c4-spot-0",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 19,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/machoke",
+    "solid": true,
+    "visibility_flag": "vis-c4-spot-0",
+    "script": "spot-t2-0",
+    "pokemon": {
+      "species": "machoke"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c4-spot-1",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 10,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/cubone",
+    "solid": true,
+    "visibility_flag": "vis-c4-spot-1",
+    "script": "spot-t2-1",
+    "pokemon": {
+      "species": "cubone"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c4-spot-2",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 12,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/slowbro",
+    "solid": true,
+    "visibility_flag": "vis-c4-spot-2",
+    "script": "spot-t2-2",
+    "pokemon": {
+      "species": "slowbro"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c4-spot-3",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 14,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/clefairy",
+    "solid": true,
+    "visibility_flag": "vis-c4-spot-3",
+    "script": "spot-t2-3",
+    "pokemon": {
+      "species": "clefairy"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "c4-rival",
+    "map": "deep-wilds:map/cave-vault",
+    "x": 19,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/hiker",
+    "solid": true,
+    "visibility_flag": "vis-c4-rival",
+    "script": "rival-t2",
+    "sight": 3,
+    "sight_script": "rival-t2"
+  },
+  {
+    "id": "r1-ball-a",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 4,
+    "y": 18,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r1-ball-a",
+    "script": "loot-t3-a"
+  },
+  {
+    "id": "r1-ball-b",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 19,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r1-ball-b",
+    "script": "loot-t3-b"
+  },
+  {
+    "id": "r1-ball-c",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 13,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r1-ball-c",
+    "script": "loot-t3-c"
+  },
+  {
+    "id": "r1-spot-0",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 5,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lapras",
+    "solid": true,
+    "visibility_flag": "vis-r1-spot-0",
+    "script": "spot-t3-0",
+    "pokemon": {
+      "species": "lapras"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r1-spot-1",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 17,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/kangaskhan",
+    "solid": true,
+    "visibility_flag": "vis-r1-spot-1",
+    "script": "spot-t3-1",
+    "pokemon": {
+      "species": "kangaskhan"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r1-spot-2",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 12,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poliwrath",
+    "solid": true,
+    "visibility_flag": "vis-r1-spot-2",
+    "script": "spot-t3-2",
+    "pokemon": {
+      "species": "poliwrath"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r1-spot-3",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 12,
+    "y": 17,
+    "facing": "south",
+    "appearance": "pokemon:appearance/snorlax",
+    "solid": true,
+    "visibility_flag": "vis-r1-spot-3",
+    "script": "spot-t3-3",
+    "pokemon": {
+      "species": "snorlax"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r1-rival",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 5,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poke-maniac",
+    "solid": true,
+    "visibility_flag": "vis-r1-rival",
+    "script": "rival-t3",
+    "sight": 3,
+    "sight_script": "rival-t3"
+  },
+  {
+    "id": "r1-zapdos",
+    "map": "deep-wilds:map/ruins-nave",
+    "x": 12,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/zapdos",
+    "solid": true,
+    "visibility_flag": "vis-r1-zapdos",
+    "script": "spot-zapdos",
+    "pokemon": {
+      "species": "zapdos"
+    },
+    "movement": "face_left_and_right"
+  },
+  {
+    "id": "r2-ball-a",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 19,
+    "y": 18,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r2-ball-a",
+    "script": "loot-t3-a"
+  },
+  {
+    "id": "r2-ball-b",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 4,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r2-ball-b",
+    "script": "loot-t3-b"
+  },
+  {
+    "id": "r2-ball-c",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 13,
+    "y": 12,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r2-ball-c",
+    "script": "loot-t3-c"
+  },
+  {
+    "id": "r2-spot-0",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 21,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lapras",
+    "solid": true,
+    "visibility_flag": "vis-r2-spot-0",
+    "script": "spot-t3-0",
+    "pokemon": {
+      "species": "lapras"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r2-spot-1",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 10,
+    "y": 16,
+    "facing": "south",
+    "appearance": "pokemon:appearance/kangaskhan",
+    "solid": true,
+    "visibility_flag": "vis-r2-spot-1",
+    "script": "spot-t3-1",
+    "pokemon": {
+      "species": "kangaskhan"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r2-spot-2",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 10,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poliwrath",
+    "solid": true,
+    "visibility_flag": "vis-r2-spot-2",
+    "script": "spot-t3-2",
+    "pokemon": {
+      "species": "poliwrath"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r2-spot-3",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 12,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/snorlax",
+    "solid": true,
+    "visibility_flag": "vis-r2-spot-3",
+    "script": "spot-t3-3",
+    "pokemon": {
+      "species": "snorlax"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r2-rival",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 20,
+    "y": 15,
+    "facing": "north",
+    "appearance": "pokemon:appearance/poke-maniac",
+    "solid": true,
+    "visibility_flag": "vis-r2-rival",
+    "script": "rival-t3",
+    "sight": 3,
+    "sight_script": "rival-t3"
+  },
+  {
+    "id": "r2-zapdos",
+    "map": "deep-wilds:map/ruins-sanctum",
+    "x": 13,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/zapdos",
+    "solid": true,
+    "visibility_flag": "vis-r2-zapdos",
+    "script": "spot-zapdos",
+    "pokemon": {
+      "species": "zapdos"
+    },
+    "movement": "face_left_and_right"
+  },
+  {
+    "id": "r3-ball-a",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 5,
+    "y": 19,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r3-ball-a",
+    "script": "loot-t3-a"
+  },
+  {
+    "id": "r3-ball-b",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 23,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r3-ball-b",
+    "script": "loot-t3-b"
+  },
+  {
+    "id": "r3-ball-c",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 16,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r3-ball-c",
+    "script": "loot-t3-c"
+  },
+  {
+    "id": "r3-spot-0",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 10,
+    "y": 13,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lapras",
+    "solid": true,
+    "visibility_flag": "vis-r3-spot-0",
+    "script": "spot-t3-0",
+    "pokemon": {
+      "species": "lapras"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r3-spot-1",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 18,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/kangaskhan",
+    "solid": true,
+    "visibility_flag": "vis-r3-spot-1",
+    "script": "spot-t3-1",
+    "pokemon": {
+      "species": "kangaskhan"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r3-spot-2",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 18,
+    "y": 8,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poliwrath",
+    "solid": true,
+    "visibility_flag": "vis-r3-spot-2",
+    "script": "spot-t3-2",
+    "pokemon": {
+      "species": "poliwrath"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r3-spot-3",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 11,
+    "y": 18,
+    "facing": "south",
+    "appearance": "pokemon:appearance/snorlax",
+    "solid": true,
+    "visibility_flag": "vis-r3-spot-3",
+    "script": "spot-t3-3",
+    "pokemon": {
+      "species": "snorlax"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r3-rival",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 11,
+    "y": 7,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poke-maniac",
+    "solid": true,
+    "visibility_flag": "vis-r3-rival",
+    "script": "rival-t3",
+    "sight": 3,
+    "sight_script": "rival-t3"
+  },
+  {
+    "id": "r3-zapdos",
+    "map": "deep-wilds:map/ruins-cloister",
+    "x": 18,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/zapdos",
+    "solid": true,
+    "visibility_flag": "vis-r3-zapdos",
+    "script": "spot-zapdos",
+    "pokemon": {
+      "species": "zapdos"
+    },
+    "movement": "face_left_and_right"
+  },
+  {
+    "id": "r4-ball-a",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 5,
+    "y": 20,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r4-ball-a",
+    "script": "loot-t3-a"
+  },
+  {
+    "id": "r4-ball-b",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 23,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r4-ball-b",
+    "script": "loot-t3-b"
+  },
+  {
+    "id": "r4-ball-c",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 14,
+    "y": 15,
+    "facing": "south",
+    "appearance": "pokemon:appearance/item-ball",
+    "solid": true,
+    "visibility_flag": "vis-r4-ball-c",
+    "script": "loot-t3-c"
+  },
+  {
+    "id": "r4-spot-0",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 5,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/lapras",
+    "solid": true,
+    "visibility_flag": "vis-r4-spot-0",
+    "script": "spot-t3-0",
+    "pokemon": {
+      "species": "lapras"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r4-spot-1",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 16,
+    "y": 19,
+    "facing": "south",
+    "appearance": "pokemon:appearance/kangaskhan",
+    "solid": true,
+    "visibility_flag": "vis-r4-spot-1",
+    "script": "spot-t3-1",
+    "pokemon": {
+      "species": "kangaskhan"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r4-spot-2",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 18,
+    "y": 6,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poliwrath",
+    "solid": true,
+    "visibility_flag": "vis-r4-spot-2",
+    "script": "spot-t3-2",
+    "pokemon": {
+      "species": "poliwrath"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r4-spot-3",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 11,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/snorlax",
+    "solid": true,
+    "visibility_flag": "vis-r4-spot-3",
+    "script": "spot-t3-3",
+    "pokemon": {
+      "species": "snorlax"
+    },
+    "movement": "look_around"
+  },
+  {
+    "id": "r4-rival",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 6,
+    "y": 14,
+    "facing": "south",
+    "appearance": "pokemon:appearance/poke-maniac",
+    "solid": true,
+    "visibility_flag": "vis-r4-rival",
+    "script": "rival-t3",
+    "sight": 3,
+    "sight_script": "rival-t3"
+  },
+  {
+    "id": "r4-zapdos",
+    "map": "deep-wilds:map/ruins-spire",
+    "x": 14,
+    "y": 5,
+    "facing": "south",
+    "appearance": "pokemon:appearance/zapdos",
+    "solid": true,
+    "visibility_flag": "vis-r4-zapdos",
+    "script": "spot-zapdos",
+    "pokemon": {
+      "species": "zapdos"
+    },
+    "movement": "face_left_and_right"
+  }
+]

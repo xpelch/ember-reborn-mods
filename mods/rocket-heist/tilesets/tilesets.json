@@ -1,0 +1,79 @@
+[
+  {
+    "id": "celadon-day",
+    "source": {
+      "file": "tilesets/celadon-day.tsj",
+      "sha256": "7f4532e9af5042958227b59272fd18b1af351b6444fdc7654b20f2f612207896"
+    },
+    "image": {
+      "file": "tilesets/celadon-day.png",
+      "sha256": "e5b7f1c71ae1920d2ce138a2baef1bb62d8c92e2ffcc1a48e6cda39ccea8c45e"
+    }
+  },
+  {
+    "id": "celadon-night",
+    "source": {
+      "file": "tilesets/celadon-night.tsj",
+      "sha256": "2f72c7c2457d223e60d31d297a8f6f27c35528e3644e83afcf854169b0d4387d"
+    },
+    "image": {
+      "file": "tilesets/celadon-night.png",
+      "sha256": "812cba42aeb5194ae3be31d960dbeaadd5b0897a68afa5e4defa27b63989f7d8"
+    }
+  },
+  {
+    "id": "hideout",
+    "source": {
+      "file": "tilesets/hideout.tsj",
+      "sha256": "0e1d62bcc77d24746362d7b13fe646619aec6cb220efa3f6e7fafd1519462784"
+    },
+    "image": {
+      "file": "tilesets/hideout.png",
+      "sha256": "3fc02187ff8555a7bc76893c4fcf0e5dbd400e5c6344089476c705707697301e"
+    }
+  },
+  {
+    "id": "pewter-day",
+    "source": {
+      "file": "tilesets/pewter-day.tsj",
+      "sha256": "9e492e3e323a26268ac40b3f8c46e41823f5ef0ad62de7c2368322f6e81522c6"
+    },
+    "image": {
+      "file": "tilesets/pewter-day.png",
+      "sha256": "95821d4112b7f1a0320df007e5181e98c5b5be3f2dc3b5409dc9921a9da4737f"
+    }
+  },
+  {
+    "id": "pewter-night",
+    "source": {
+      "file": "tilesets/pewter-night.tsj",
+      "sha256": "f17a6ca28c8f8053537bedf48eff789196d281e8ff431cebb8afe6aff1ffda8d"
+    },
+    "image": {
+      "file": "tilesets/pewter-night.png",
+      "sha256": "ad5b1d5ee2acd32bfd9dc18e66ca2df387aaefbe14d3852335599ac3eb38b18e"
+    }
+  },
+  {
+    "id": "silph-day",
+    "source": {
+      "file": "tilesets/silph-day.tsj",
+      "sha256": "1abda598c889add8cc1452315785d6d0074c288ea159bc51edece05e64b62bae"
+    },
+    "image": {
+      "file": "tilesets/silph-day.png",
+      "sha256": "46c1aa0e81449a6dca770ea220256f34a8c8803af1a187c3d880d612c2a4ed62"
+    }
+  },
+  {
+    "id": "silph-night",
+    "source": {
+      "file": "tilesets/silph-night.tsj",
+      "sha256": "3fb8d2cf383fe5a812d1e02ea0e61ffe647b97871bc637a08df513dcfec077f4"
+    },
+    "image": {
+      "file": "tilesets/silph-night.png",
+      "sha256": "bea4fdeb46d13a4aa1e4c29186215d85db4782be111ea11af2f1a726b39c7735"
+    }
+  }
+]

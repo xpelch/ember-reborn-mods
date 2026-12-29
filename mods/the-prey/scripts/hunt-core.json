@@ -1,0 +1,8352 @@
+[
+  {
+    "id": "opening-scene",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_respawn",
+        "map": "pokemon:map/viridian-city-pokemon-center-1f",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "op": "set_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hunt-intro-seen"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_flag",
+        "flag": "seen-roar-once"
+      },
+      {
+        "op": "set_flag",
+        "flag": "seen-ash-once"
+      },
+      {
+        "op": "set_var",
+        "var": "hunt-active",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "flee-goal",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 100
+      },
+      {
+        "op": "set_var",
+        "var": "entei-mode",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 4
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "HUNTER: It took my whole team!\nNow ENTEI has YOUR scent!",
+          "fr": "CHASSEUR : Il a eu mon équipe !\nENTEI a pris TA piste !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "pick_starter"
+      },
+      {
+        "op": "choice",
+        "text": {
+          "en": "Take my last spare POKÉMON!\nWhich one will you run with?",
+          "fr": "Prends un POKÉMON de secours !\nAvec lequel tu fuis ?"
+        },
+        "options": [
+          {
+            "label": {
+              "en": "BULBASAUR",
+              "fr": "BULBIZARRE"
+            },
+            "goto": "pick_bulba"
+          },
+          {
+            "label": {
+              "en": "SQUIRTLE",
+              "fr": "CARAPUCE"
+            },
+            "goto": "pick_squirt"
+          },
+          {
+            "label": {
+              "en": "CHARMANDER",
+              "fr": "SALAMÈCHE"
+            },
+            "goto": "pick_charm"
+          }
+        ],
+        "cancel": "pick_starter"
+      },
+      {
+        "op": "label",
+        "name": "pick_bulba"
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/bulbasaur"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/bulbasaur"
+      },
+      {
+        "op": "give_pokemon",
+        "species": "pokemon:species/bulbasaur",
+        "level": 6
+      },
+      {
+        "op": "give_item",
+        "item": "pokemon:item/poke-ball",
+        "quantity": 5
+      },
+      {
+        "op": "skip_opening",
+        "starter": "bulbasaur"
+      },
+      {
+        "op": "delay",
+        "frames": 20
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "goto",
+        "label": "launch_chase"
+      },
+      {
+        "op": "label",
+        "name": "pick_squirt"
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/squirtle"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/squirtle"
+      },
+      {
+        "op": "give_pokemon",
+        "species": "pokemon:species/squirtle",
+        "level": 6
+      },
+      {
+        "op": "give_item",
+        "item": "pokemon:item/poke-ball",
+        "quantity": 5
+      },
+      {
+        "op": "skip_opening",
+        "starter": "squirtle"
+      },
+      {
+        "op": "delay",
+        "frames": 20
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "goto",
+        "label": "launch_chase"
+      },
+      {
+        "op": "label",
+        "name": "pick_charm"
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/charmander"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/charmander"
+      },
+      {
+        "op": "give_pokemon",
+        "species": "pokemon:species/charmander",
+        "level": 6
+      },
+      {
+        "op": "give_item",
+        "item": "pokemon:item/poke-ball",
+        "quantity": 5
+      },
+      {
+        "op": "skip_opening",
+        "starter": "charmander"
+      },
+      {
+        "op": "delay",
+        "frames": 20
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "goto",
+        "label": "launch_chase"
+      },
+      {
+        "op": "label",
+        "name": "launch_chase"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Run NORTH to VIRIDIAN CENTER!\nHide indoors before it strikes!",
+          "fr": "Fuis au NORD vers le CENTRE !\nCache-toi avant qu'il frappe !"
+        }
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "sync-campaign-gates",
+    "commands": [
+      {
+        "op": "if_flag",
+        "flag": "gate-brock-done",
+        "is_set": true,
+        "goto": "chk_bill"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/tm-39",
+        "if_has": "set_brock"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "pokemon:move/rock-tomb",
+          "healthy": false
+        },
+        "if_missing": "chk_bill"
+      },
+      {
+        "op": "label",
+        "name": "set_brock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-brock-done"
+      },
+      {
+        "op": "label",
+        "name": "chk_bill"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-bill-done",
+        "is_set": true,
+        "goto": "chk_misty"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/ss-ticket",
+        "if_has": "set_bill"
+      },
+      {
+        "op": "goto",
+        "label": "chk_misty"
+      },
+      {
+        "op": "label",
+        "name": "set_bill"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-bill-done"
+      },
+      {
+        "op": "label",
+        "name": "chk_misty"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-misty-done",
+        "is_set": true,
+        "goto": "chk_cut"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/tm-03",
+        "if_has": "set_misty"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "pokemon:move/water-pulse",
+          "healthy": false
+        },
+        "if_missing": "chk_cut"
+      },
+      {
+        "op": "label",
+        "name": "set_misty"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-misty-done"
+      },
+      {
+        "op": "label",
+        "name": "chk_cut"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-cut-done",
+        "is_set": true,
+        "goto": "chk_tea"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/hm-01",
+        "if_has": "set_cut"
+      },
+      {
+        "op": "find_pokemon",
+        "where": {
+          "move": "pokemon:move/cut",
+          "healthy": false
+        },
+        "if_missing": "chk_tea"
+      },
+      {
+        "op": "label",
+        "name": "set_cut"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-cut-done"
+      },
+      {
+        "op": "label",
+        "name": "chk_tea"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-tea-done",
+        "is_set": true,
+        "goto": "chk_flute"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/tea",
+        "if_has": "set_tea"
+      },
+      {
+        "op": "goto",
+        "label": "chk_flute"
+      },
+      {
+        "op": "label",
+        "name": "set_tea"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-tea-done"
+      },
+      {
+        "op": "label",
+        "name": "chk_flute"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-flute-done",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "check_item",
+        "item": "pokemon:item/poke-flute",
+        "if_has": "set_flute"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "set_flute"
+      },
+      {
+        "op": "set_flag",
+        "flag": "gate-flute-done"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "calc-next-stake",
+    "commands": [
+      {
+        "op": "call",
+        "script": "sync-campaign-gates"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z01",
+        "is_set": false,
+        "goto": "ns_01"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z02",
+        "is_set": false,
+        "goto": "ns_02"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z03",
+        "is_set": false,
+        "goto": "ns_03"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z04",
+        "is_set": false,
+        "goto": "ns_04"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z07",
+        "is_set": false,
+        "goto": "ns_07"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z05",
+        "is_set": false,
+        "goto": "ns_05"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z08",
+        "is_set": false,
+        "goto": "ns_08"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z06",
+        "is_set": false,
+        "goto": "ns_06"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z09",
+        "is_set": false,
+        "goto": "ns_09"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z11",
+        "is_set": false,
+        "goto": "ns_11"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z10",
+        "is_set": false,
+        "goto": "ns_10"
+      },
+      {
+        "op": "if_flag",
+        "flag": "snared-z12",
+        "is_set": false,
+        "goto": "ns_12"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 0
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_01"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_02"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_03"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 3
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-brock-done",
+        "is_set": true,
+        "goto": "ns_done"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_04"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 4
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_07"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 7
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-bill-done",
+        "is_set": true,
+        "goto": "ns_done"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_05"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 5
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-misty-done",
+        "is_set": false,
+        "goto": "ns_gate_misty"
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-cut-done",
+        "is_set": false,
+        "goto": "ns_gate_cut"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_08"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_06"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 6
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-tea-done",
+        "is_set": true,
+        "goto": "ns_done"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_09"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 9
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_11"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 11
+      },
+      {
+        "op": "if_flag",
+        "flag": "gate-flute-done",
+        "is_set": true,
+        "goto": "ns_done"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 6
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_10"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 10
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_12"
+      },
+      {
+        "op": "set_var",
+        "var": "next-stake",
+        "value": 12
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_gate_misty"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ns_gate_cut"
+      },
+      {
+        "op": "set_var",
+        "var": "next-gate",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "ns_done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "sync-entei-visuals",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-route1"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-viridian"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-route3"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-cerulean"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-cape"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-indigo"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-den"
+      },
+      {
+        "op": "if_flag",
+        "flag": "in-den",
+        "is_set": false,
+        "goto": "after_den"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-den"
+      },
+      {
+        "op": "label",
+        "name": "after_den"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_flag",
+        "flag": "opening-chase",
+        "is_set": false,
+        "goto": "after_r1"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-route1"
+      },
+      {
+        "op": "label",
+        "name": "after_r1"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "check_corners"
+      },
+      {
+        "op": "if_flag",
+        "flag": "seen-route3-glimpse",
+        "is_set": true,
+        "goto": "check_viridian"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-route3"
+      },
+      {
+        "op": "label",
+        "name": "check_viridian"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "check_cerulean"
+      },
+      {
+        "op": "if_var",
+        "var": "waiting-outside",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "show_vir"
+      },
+      {
+        "op": "if_flag",
+        "flag": "pinned-now",
+        "is_set": true,
+        "goto": "show_vir"
+      },
+      {
+        "op": "goto",
+        "label": "check_cerulean"
+      },
+      {
+        "op": "label",
+        "name": "show_vir"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-viridian"
+      },
+      {
+        "op": "label",
+        "name": "check_cerulean"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "ne",
+        "value": 3,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "waiting-outside",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "show_cer"
+      },
+      {
+        "op": "if_flag",
+        "flag": "pinned-now",
+        "is_set": true,
+        "goto": "show_cer"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "show_cer"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-cerulean"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "check_corners"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "show_cape"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "show_indigo"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "show_cape"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-cape"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "show_indigo"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "hide-entei-indigo"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "entei-route3-glimpse",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "seen-route3-glimpse"
+      },
+      {
+        "op": "set_flag",
+        "flag": "hide-entei-route3"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 1,
+        "count": 3
+      },
+      {
+        "op": "move",
+        "target": "entei-route3",
+        "steps": [
+          "emote_exclamation",
+          "delay_8",
+          "walk_fast_east",
+          "walk_fast_east",
+          "walk_fast_east"
+        ],
+        "wait": true
+      },
+      {
+        "op": "hide_object",
+        "target": "entei-route3"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "A shadow of fire bolts\nacross the field!",
+          "fr": "Une ombre de feu file\nà travers le pré !"
+        }
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "entei-field-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "face_player"
+      },
+      {
+        "op": "if_flag",
+        "flag": "pinned-now",
+        "is_set": true,
+        "goto": "pinned_talk"
+      },
+      {
+        "op": "call",
+        "script": "hunt-attack"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "pinned_talk"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 3
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI strains in your snare!\nToo fierce yet - keep trapping!",
+          "fr": "ENTEI tire sur ton piège !\nTrop féroce ! Traque-le encore !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "entei-corner-talk",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 5
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The ground caves in! ENTEI\nleaps down into its den!",
+          "fr": "Le sol s'ouvre ! ENTEI\nbondit dans son antre !"
+        }
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "warp",
+        "map": "the-prey:map/embers-den",
+        "x": 15,
+        "y": 26
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "entei-den-talk",
+    "commands": [
+      {
+        "op": "call",
+        "script": "hunt-cornered-battle"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "leave-den",
+    "commands": [
+      {
+        "op": "clear_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "indigo"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "indigo"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/route-25",
+        "x": 53,
+        "y": 8
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "indigo"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/indigo-plateau-exterior",
+        "x": 11,
+        "y": 10
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "nurse-waits-out",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "waiting-outside",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Healing passes the time.\nENTEI moved on outside!",
+          "fr": "Le soin passe le temps.\nENTEI s'est éloigné !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "check-turn",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "lt",
+        "value": 6,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "ge",
+        "value": 50,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "habits-known",
+        "cmp": "lt",
+        "value": 3,
+        "goto": "need_habits"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-mode",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "if_flag",
+        "flag": "turn-announced",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "turn-announced"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "fade_default_music"
+      },
+      {
+        "op": "delay",
+        "frames": 24
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 4
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "delay",
+        "frames": 30
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI halts under a dark sky.\nIts burning eyes meet yours...",
+          "fr": "ENTEI se fige sous le ciel noir.\nSon regard brûlant cède enfin..."
+        }
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "delay",
+        "frames": 20
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 13,
+        "goto": "flee_from_water"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "flee_from_water"
+      },
+      {
+        "op": "call",
+        "script": "step-flee"
+      },
+      {
+        "op": "goto",
+        "label": "apply_first_flee"
+      },
+      {
+        "op": "label",
+        "name": "flee_from_water"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-target",
+        "value": 4
+      },
+      {
+        "op": "call",
+        "script": "step-toward"
+      },
+      {
+        "op": "label",
+        "name": "apply_first_flee"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "announce_turn"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "tmp-result"
+      },
+      {
+        "op": "label",
+        "name": "announce_turn"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "It bolts toward {NAME:entei-zone}!\nCorner it at {NAME:flee-goal}!",
+          "fr": "Il fuit vers {NAME:entei-zone} !\nAccule-le à {NAME:flee-goal} !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "need_habits"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI weakens, yet reads you!\nTry sea/doors/bait ({VAR:habits-known}/3)!",
+          "fr": "ENTEI faiblit ! Teste mer,\nabris et appât ({VAR:habits-known}/3) !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "pallet-safe-tick",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "water-safe-tick",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 13
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 13
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ne",
+        "value": 3,
+        "goto": "clear_w"
+      },
+      {
+        "op": "add_var",
+        "var": "escapes-count",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Close call! You escaped\nENTEI onto open water!",
+          "fr": "Juste à temps ! Tu as semé\nENTEI en prenant la mer !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "clear_w"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "no_ash"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "no_ash"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_habit"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "le",
+        "value": 5,
+        "goto": "zero_rest"
+      },
+      {
+        "op": "sub_var",
+        "var": "rest-steps",
+        "value": 5
+      },
+      {
+        "op": "goto",
+        "label": "check_habit"
+      },
+      {
+        "op": "label",
+        "name": "zero_rest"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "label",
+        "name": "check_habit"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-water",
+        "is_set": true,
+        "goto": "upd"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-water"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The dark sky clears at sea:\nENTEI never crosses water!",
+          "fr": "Le ciel s'éclaircit en mer :\nENTEI ne traverse pas l'eau !"
+        }
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nWater ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nEau ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "label",
+        "name": "upd"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "canyon-safe-tick",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "ambient-sign",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "random",
+        "var": "sign-roll",
+        "bound": 6
+      },
+      {
+        "op": "if_var",
+        "var": "sign-roll",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "s1"
+      },
+      {
+        "op": "if_var",
+        "var": "sign-roll",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "s2"
+      },
+      {
+        "op": "if_var",
+        "var": "sign-roll",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "s3"
+      },
+      {
+        "op": "if_var",
+        "var": "sign-roll",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "s4"
+      },
+      {
+        "op": "if_var",
+        "var": "sign-roll",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "s5"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "A hollow roar carries\nacross the hills...",
+          "fr": "Un cri sourd résonne\npar-delà les collines..."
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s1"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "s1_limp"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Smoldering pawprints scar\nthe grass ahead.",
+          "fr": "Des empreintes brûlées\nmarquent l'herbe."
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s1_limp"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Uneven scorched tracks...\nYour snares are working!",
+          "fr": "Traces brûlées et boiteuses.\nTes pièges font effet !"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s2"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Startled PIDGEY burst from\nthe trees in panic!",
+          "fr": "Des ROUCOOL s'envolent\nen panique des arbres !"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s3"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "A hiker whispers: 'Fire on\nfour legs! Stay near doors!'",
+          "fr": "Un passant : « Bête en feu !\nReste près des abris ! »"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s4"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 1,
+        "count": 2
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Warm cinders drift past.\nThe ground hums faintly.",
+          "fr": "Des flammèches dérivent.\nLe sol vibre doucement."
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "s5"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Charred leaves crumble.\nENTEI is never far behind.",
+          "fr": "Des feuilles roussies...\nENTEI n'est jamais loin."
+        }
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-tick",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "call",
+        "script": "hunt-zone-change"
+      },
+      {
+        "op": "if_var",
+        "var": "grace-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_ambush"
+      },
+      {
+        "op": "if_var",
+        "var": "grace-steps",
+        "cmp": "le",
+        "value": 5,
+        "goto": "zero_grace"
+      },
+      {
+        "op": "sub_var",
+        "var": "grace-steps",
+        "value": 5
+      },
+      {
+        "op": "goto",
+        "label": "finish_hud"
+      },
+      {
+        "op": "label",
+        "name": "zero_grace"
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 0
+      },
+      {
+        "op": "goto",
+        "label": "finish_hud"
+      },
+      {
+        "op": "label",
+        "name": "check_ambush"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ambush-at-exit",
+        "is_set": false,
+        "goto": "check_rest"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "check_rest"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "check_rest"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "player-zone"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-dist",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "goto",
+        "label": "after_move"
+      },
+      {
+        "op": "label",
+        "name": "check_rest"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "advance_move"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "le",
+        "value": 5,
+        "goto": "zero_rest"
+      },
+      {
+        "op": "sub_var",
+        "var": "rest-steps",
+        "value": 5
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 100,
+        "goto": "check_pinned_corner"
+      },
+      {
+        "op": "add_var",
+        "var": "sign-steps",
+        "value": 5
+      },
+      {
+        "op": "if_var",
+        "var": "sign-steps",
+        "cmp": "lt",
+        "value": 260,
+        "goto": "check_pinned_corner"
+      },
+      {
+        "op": "call",
+        "script": "ambient-sign"
+      },
+      {
+        "op": "goto",
+        "label": "check_pinned_corner"
+      },
+      {
+        "op": "label",
+        "name": "zero_rest"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "label",
+        "name": "check_pinned_corner"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "goto",
+        "label": "finish_hud"
+      },
+      {
+        "op": "label",
+        "name": "advance_move"
+      },
+      {
+        "op": "call",
+        "script": "advance-hunt-move"
+      },
+      {
+        "op": "label",
+        "name": "after_move"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "hunt-trap-check"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "check_flee_contact"
+      },
+      {
+        "op": "call",
+        "script": "hunt-warnings"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "add_var",
+        "var": "sign-steps",
+        "value": 5
+      },
+      {
+        "op": "if_var",
+        "var": "sign-steps",
+        "cmp": "lt",
+        "value": 260,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "ambient-sign"
+      },
+      {
+        "op": "goto",
+        "label": "finish_hud"
+      },
+      {
+        "op": "label",
+        "name": "check_flee_contact"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-flee"
+      },
+      {
+        "op": "label",
+        "name": "finish_hud"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "advance-hunt-move",
+    "commands": [
+      {
+        "op": "add_var",
+        "var": "move-steps",
+        "value": 5
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "check_bait_speed"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "check_flee_speed"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "normal_chase"
+      },
+      {
+        "op": "call",
+        "script": "match-player-trap"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "check_trap_speed"
+      },
+      {
+        "op": "label",
+        "name": "normal_chase"
+      },
+      {
+        "op": "call",
+        "script": "check-chase-move"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "check_bait_speed"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "le",
+        "value": 1,
+        "goto": "bait_final"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 5,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-chase"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "bait_final"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "ge",
+        "value": 10,
+        "goto": "do_lunge"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "check_trap_speed"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "le",
+        "value": 1,
+        "goto": "trap_final"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ge",
+        "value": 4,
+        "goto": "trap_vfar"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 10,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-chase"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "trap_vfar"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 5,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-chase"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "trap_final"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "ge",
+        "value": 10,
+        "goto": "do_lunge"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "do_lunge"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-chase"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "check_flee_speed"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 60,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-flee"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "check-chase-move",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 7,
+        "goto": "t3"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 4,
+        "goto": "t2"
+      },
+      {
+        "op": "if_var",
+        "var": "encounters-count",
+        "cmp": "ge",
+        "value": 10,
+        "goto": "t2"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "t1"
+      },
+      {
+        "op": "if_var",
+        "var": "encounters-count",
+        "cmp": "ge",
+        "value": 5,
+        "goto": "t1"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 90,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "do_move"
+      },
+      {
+        "op": "label",
+        "name": "t1"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 110,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "do_move"
+      },
+      {
+        "op": "label",
+        "name": "t2"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 135,
+        "goto": "done"
+      },
+      {
+        "op": "goto",
+        "label": "do_move"
+      },
+      {
+        "op": "label",
+        "name": "t3"
+      },
+      {
+        "op": "if_var",
+        "var": "move-steps",
+        "cmp": "lt",
+        "value": 160,
+        "goto": "done"
+      },
+      {
+        "op": "label",
+        "name": "do_move"
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-move-chase"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "set-flee-cooldown",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 5,
+        "goto": "late"
+      },
+      {
+        "op": "if_var",
+        "var": "encounters-count",
+        "cmp": "ge",
+        "value": 8,
+        "goto": "late"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "mid"
+      },
+      {
+        "op": "if_var",
+        "var": "encounters-count",
+        "cmp": "ge",
+        "value": 4,
+        "goto": "mid"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 200
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "mid"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 260
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "late"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 320
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-zone-change",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "chk_01"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "chk_02"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "chk_03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "chk_04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "chk_05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "chk_06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "chk_07"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "chk_08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "chk_09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "chk_10"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "chk_11"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "chk_12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "chk_01"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_02"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_03"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_04"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_05"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_06"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_07"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_08"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_09"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_10"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_11"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "chk_12"
+      },
+      {
+        "op": "if_var",
+        "var": "prev-player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "same"
+      },
+      {
+        "op": "goto",
+        "label": "changed"
+      },
+      {
+        "op": "label",
+        "name": "changed"
+      },
+      {
+        "op": "copy_var",
+        "var": "prev-player-zone",
+        "from": "player-zone"
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "no_esc"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ne",
+        "value": 3,
+        "goto": "no_esc"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "no_esc"
+      },
+      {
+        "op": "add_var",
+        "var": "escapes-count",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "move-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 40
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Close call! You outran\nENTEI across the border!",
+          "fr": "Juste à temps ! Tu sèmes\nENTEI en quittant la zone !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "no_esc"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "clear_all"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "drop_one"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "drop_one"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "clear_all"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "same"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "same"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-move-chase",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "use_bait"
+      },
+      {
+        "op": "copy_var",
+        "var": "tmp-target",
+        "from": "player-zone"
+      },
+      {
+        "op": "goto",
+        "label": "do_step"
+      },
+      {
+        "op": "label",
+        "name": "use_bait"
+      },
+      {
+        "op": "copy_var",
+        "var": "tmp-target",
+        "from": "bait-zone"
+      },
+      {
+        "op": "label",
+        "name": "do_step"
+      },
+      {
+        "op": "call",
+        "script": "step-toward"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "tmp-result"
+      },
+      {
+        "op": "call",
+        "script": "hunt-trap-check"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-move-flee",
+    "commands": [
+      {
+        "op": "call",
+        "script": "step-flee"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "tmp-result"
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-trap-check"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-flee",
+        "wait": false
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "at_corner"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "at_corner"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Wounded, ENTEI bolted\ntoward {NAME:entei-zone}!",
+          "fr": "Blessé, ENTEI file vers\n{NAME:entei-zone} !"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "at_corner"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI ran into {NAME:entei-zone}!\nDead end - go catch it now!",
+          "fr": "ENTEI file à {NAME:entei-zone} !\nCul-de-sac : va le capturer !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-trap-check",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_trap"
+      },
+      {
+        "op": "call",
+        "script": "match-entei-bait"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_trap"
+      },
+      {
+        "op": "set_var",
+        "var": "bait-zone",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-bait",
+        "is_set": true,
+        "goto": "bait_known"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-bait"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI rushed straight to your\nEmber Bait in {NAME:entei-zone}!",
+          "fr": "ENTEI a foncé sur ton Appât\nBraise à {NAME:entei-zone} !"
+        }
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nEmber Bait ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nAppât Braise ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "check_trap"
+      },
+      {
+        "op": "label",
+        "name": "bait_known"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "ENTEI took your bait in\n{NAME:entei-zone}!",
+          "fr": "ENTEI a pris l'appât à\n{NAME:entei-zone} !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "check_trap"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "call",
+        "script": "match-entei-trap"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "trap-zone",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "copy_var",
+        "var": "tmp-target",
+        "from": "entei-zone"
+      },
+      {
+        "op": "call",
+        "script": "check-zone-snared"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "trap_failed"
+      },
+      {
+        "op": "call",
+        "script": "mark-zone-snared"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "add_var",
+        "var": "traps-sprung",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "pin_calc"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "pin_calc"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 6,
+        "goto": "pin3"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 4,
+        "goto": "pin2"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "pin1"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 160
+      },
+      {
+        "op": "goto",
+        "label": "hp_calc"
+      },
+      {
+        "op": "label",
+        "name": "pin1"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 200
+      },
+      {
+        "op": "goto",
+        "label": "hp_calc"
+      },
+      {
+        "op": "label",
+        "name": "pin2"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 240
+      },
+      {
+        "op": "goto",
+        "label": "hp_calc"
+      },
+      {
+        "op": "label",
+        "name": "pin3"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 280
+      },
+      {
+        "op": "label",
+        "name": "hp_calc"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "le",
+        "value": 16,
+        "goto": "clamp_hp"
+      },
+      {
+        "op": "sub_var",
+        "var": "entei-hp",
+        "value": 6
+      },
+      {
+        "op": "goto",
+        "label": "announce_trap"
+      },
+      {
+        "op": "label",
+        "name": "clamp_hp"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 10
+      },
+      {
+        "op": "label",
+        "name": "announce_trap"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-pin",
+        "wait": false
+      },
+      {
+        "op": "delay",
+        "frames": 12
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 5
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 6,
+        "goto": "tmsg_high"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "tmsg_mid"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SNAP! {NAME:entei-zone} snare hit!\nIt limps ({VAR:entei-hp}% HP, pinned)!",
+          "fr": "CLAC ! Piège à {NAME:entei-zone} !\nIl boite ({VAR:entei-hp}% PV, coincé) !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "tmsg_end"
+      },
+      {
+        "op": "label",
+        "name": "tmsg_mid"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SNAP! {NAME:entei-zone} snare hit!\nSlower! {VAR:entei-hp}% HP ({VAR:traps-sprung}/9)",
+          "fr": "CLAC ! Piège à {NAME:entei-zone} !\nPlus lent ! {VAR:entei-hp}% ({VAR:traps-sprung}/9)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "tmsg_end"
+      },
+      {
+        "op": "label",
+        "name": "tmsg_high"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "SNAP! {NAME:entei-zone} snare hit!\nNearly broken ({VAR:entei-hp}% HP)!",
+          "fr": "CLAC ! Piège à {NAME:entei-zone} !\nPresque brisé ({VAR:entei-hp}% PV) !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "tmsg_end"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "trap_failed"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-repeat-trap"
+      },
+      {
+        "op": "play_sound",
+        "cue": "pokemon:sound/se-ledge",
+        "wait": false
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI remembered your snare in\n{NAME:entei-zone} and leaped clear!",
+          "fr": "ENTEI a reconnu ton piège à\n{NAME:entei-zone} et l'a évité !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "match-entei-bait",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m12"
+      },
+      {
+        "op": "if_var",
+        "var": "bait-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "yes"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "match-entei-trap",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m12"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "yes"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "match-player-trap",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "player-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "m12"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m01"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m02"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m03"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m04"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m05"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m06"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m07"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m08"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m09"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m10"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m11"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "m12"
+      },
+      {
+        "op": "if_var",
+        "var": "trap-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "yes"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "yes"
+      },
+      {
+        "op": "set_var",
+        "var": "tmp-result",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-warnings",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ge",
+        "value": 3,
+        "goto": "far"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "dist2"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "dist1"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "force_warn1"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "show_warn2"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "far"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "dist2"
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "dist2_cry"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "dist2_cry"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "if_flag",
+        "flag": "seen-roar-once",
+        "is_set": true,
+        "goto": "roar_notice"
+      },
+      {
+        "op": "set_flag",
+        "flag": "seen-roar-once"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "A far-off roar echoes...\nENTEI is getting close.",
+          "fr": "Un rugissement au loin...\nENTEI se rapproche."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "roar_notice"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "roar_limp_n"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Distant roar on the wind...\nENTEI is closing in.",
+          "fr": "Un cri porte au vent...\nENTEI gagne du terrain."
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "roar_limp_n"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "A ragged, limping roar...\nENTEI is closing in.",
+          "fr": "Un cri rauque et boiteux...\nENTEI gagne du terrain."
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "dist1"
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "force_warn1"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "force_warn1"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 2,
+        "count": 4
+      },
+      {
+        "op": "if_flag",
+        "flag": "seen-ash-once",
+        "is_set": true,
+        "goto": "ash_notice"
+      },
+      {
+        "op": "set_flag",
+        "flag": "seen-ash-once"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "The sky turns dark overhead!\nThe ground shakes - very close!",
+          "fr": "Le ciel s'assombrit d'un coup !\nLe sol tremble : tout près !"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ash_notice"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "ash_limp_n"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "The sky darkens & shakes!\nENTEI is very close!",
+          "fr": "Le ciel s'assombrit !\nENTEI est tout près !"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "ash_limp_n"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Dark sky & uneven tremors!\nLimping ENTEI is very close!",
+          "fr": "Ciel sombre et pas boiteux !\nENTEI est tout près !"
+        }
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "show_warn2"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "set_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_weather",
+        "weather": "shade"
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 5
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "warn2_limp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI is HERE! Duck indoors\nor run to another road!",
+          "fr": "ENTEI est ICI ! Entre dans un\nbâtiment ou change de route !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "warn2_done"
+      },
+      {
+        "op": "label",
+        "name": "warn2_limp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Limping ENTEI is HERE! Duck in\nor run to another road!",
+          "fr": "ENTEI boiteux est ICI ! Cache-\ntoi ou change de route !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "warn2_done"
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "countdown-tick",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "wait-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "tick_wait"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ne",
+        "value": 3,
+        "goto": "done"
+      },
+      {
+        "op": "if_flag",
+        "flag": "in-building",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "add_var",
+        "var": "same-zone-steps",
+        "value": 1
+      },
+      {
+        "op": "if_var",
+        "var": "same-zone-left",
+        "cmp": "le",
+        "value": 1,
+        "goto": "do_attack"
+      },
+      {
+        "op": "sub_var",
+        "var": "same-zone-left",
+        "value": 1
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "do_attack"
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "hunt-attack"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "tick_wait"
+      },
+      {
+        "op": "if_flag",
+        "flag": "in-building",
+        "is_set": false,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "wait-steps",
+        "cmp": "le",
+        "value": 1,
+        "goto": "wait_expired"
+      },
+      {
+        "op": "sub_var",
+        "var": "wait-steps",
+        "value": 1
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "wait_expired"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "The pacing stops outside.\nENTEI lost patience & left!",
+          "fr": "Les pas cessent dehors.\nENTEI a fini par partir !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "hunt-attack",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "add_var",
+        "var": "encounters-count",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "sign-steps",
+        "value": 0
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 1,
+        "goto": "atk_limp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI leaps from the cinders!\n(You can run!)",
+          "fr": "ENTEI bondit hors des braises !\n(Tu peux fuir !)"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "start_battle"
+      },
+      {
+        "op": "label",
+        "name": "atk_limp"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Limping ENTEI bursts out!\n(You can run!)",
+          "fr": "ENTEI boiteux surgit !\n(Tu peux fuir !)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "start_battle"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/entei",
+        "level": 50,
+        "hp_var": "entei-hp",
+        "catchable": false,
+        "can_run": true,
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "won": "on_won",
+        "lost": "on_lost",
+        "fled": "on_fled"
+      },
+      {
+        "op": "label",
+        "name": "on_won"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "lt",
+        "value": 6,
+        "goto": "won_too_early"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "won_hp_ok"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 25
+      },
+      {
+        "op": "label",
+        "name": "won_hp_ok"
+      },
+      {
+        "op": "call",
+        "script": "set-flee-cooldown"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You drove ENTEI back!\nThe roads fall quiet for now.",
+          "fr": "Tu as repoussé ENTEI !\nLes routes se calment enfin."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "cleanup"
+      },
+      {
+        "op": "label",
+        "name": "won_too_early"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "ge",
+        "value": 50,
+        "goto": "won_early_msg"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 50
+      },
+      {
+        "op": "label",
+        "name": "won_early_msg"
+      },
+      {
+        "op": "call",
+        "script": "set-flee-cooldown"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You drove it off, but it heals!\nSnare it across KANTO first.",
+          "fr": "Tu le repousses, mais il tient !\nPiège-le à travers KANTO."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "goto",
+        "label": "cleanup"
+      },
+      {
+        "op": "label",
+        "name": "on_fled"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 6,
+        "goto": "fled_hp_ok"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "ge",
+        "value": 50,
+        "goto": "fled_hp_ok"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 50
+      },
+      {
+        "op": "label",
+        "name": "fled_hp_ok"
+      },
+      {
+        "op": "call",
+        "script": "set-flee-cooldown"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You got away safely!\nENTEI fades into the hills.",
+          "fr": "Tu t'es échappé !\nENTEI fuit dans les collines."
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "cleanup"
+      },
+      {
+        "op": "label",
+        "name": "on_lost"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-sprung",
+        "cmp": "ge",
+        "value": 6,
+        "goto": "lost_hp_ok"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-hp",
+        "cmp": "ge",
+        "value": 50,
+        "goto": "lost_hp_ok"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 50
+      },
+      {
+        "op": "label",
+        "name": "lost_hp_ok"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 150
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-rests",
+        "is_set": true,
+        "goto": "lost_burn"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-rests"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nRests ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nRepos ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "lost_burn"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-carried",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "lost_plain_msg"
+      },
+      {
+        "op": "sub_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Carried to the Center. ENTEI\nburned 1 trap! Rests 150 steps.",
+          "fr": "Réveil au Centre. ENTEI a brûlé\n1 piège ! Il dort 150 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "lost_warp"
+      },
+      {
+        "op": "label",
+        "name": "lost_plain_msg"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Carried to the Center, healed.\nENTEI rests 150 steps - regroup!",
+          "fr": "Équipe soignée au Centre.\nENTEI dort 150 pas. Repars !"
+        }
+      },
+      {
+        "op": "label",
+        "name": "lost_warp"
+      },
+      {
+        "op": "call",
+        "script": "warp-to-last-center"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "label",
+        "name": "cleanup"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ash-active",
+        "is_set": false,
+        "goto": "end_atk"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "end_atk"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "retreat-entei",
+    "commands": [
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "if_flag",
+        "flag": "first-retreat-done",
+        "is_set": true,
+        "goto": "normal_retreat"
+      },
+      {
+        "op": "set_flag",
+        "flag": "first-retreat-done"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "normal_retreat"
+      },
+      {
+        "op": "call",
+        "script": "step-flee"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "tmp-result"
+      },
+      {
+        "op": "call",
+        "script": "step-flee"
+      },
+      {
+        "op": "if_var",
+        "var": "tmp-result",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "copy_var",
+        "var": "entei-zone",
+        "from": "tmp-result"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "hunt-cornered-battle",
+    "commands": [
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "add_var",
+        "var": "encounters-count",
+        "value": 1
+      },
+      {
+        "op": "show_picture",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "play_cry",
+        "species": "pokemon:species/entei"
+      },
+      {
+        "op": "shake_screen",
+        "strength": 3,
+        "count": 5
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Cornered at {NAME:entei-zone}!\nNowhere to run - throw BALLS!",
+          "fr": "Acculé à {NAME:entei-zone} !\nPlus d'issue : lance tes BALLS !"
+        }
+      },
+      {
+        "op": "hide_picture"
+      },
+      {
+        "op": "wild_battle",
+        "species": "pokemon:species/entei",
+        "level": 40,
+        "hp_var": "entei-hp",
+        "catchable": true,
+        "can_run": true,
+        "allow_loss": true
+      },
+      {
+        "op": "battle_result",
+        "caught": "on_caught",
+        "won": "on_ko",
+        "fled": "on_fled",
+        "lost": "on_lost"
+      },
+      {
+        "op": "label",
+        "name": "on_caught"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "set_var",
+        "var": "hunt-active",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "entei-mode",
+        "value": 2
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "play_fanfare",
+        "cue": "pokemon:sound/mus-obtain-item",
+        "wait": true
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You caught ENTEI! The hunter\nof KANTO now fights beside you.",
+          "fr": "Tu as capturé ENTEI ! Le\nchasseur combat avec toi."
+        }
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Snares:{VAR:traps-sprung} Escapes:{VAR:escapes-count}\nKANTO is yours in peace!",
+          "fr": "Pièges:{VAR:traps-sprung} Fuites:{VAR:escapes-count}\nKANTO est enfin libre !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "climb_out"
+      },
+      {
+        "op": "label",
+        "name": "on_ko"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-hp",
+        "value": 20
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 120
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "escape_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "ko_msg"
+      },
+      {
+        "op": "label",
+        "name": "escape_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 3
+      },
+      {
+        "op": "label",
+        "name": "ko_msg"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI broke free to {NAME:entei-zone}!\nCorner it again to catch it.",
+          "fr": "ENTEI fuit vers {NAME:entei-zone} !\nAccule-le encore pour le finir."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "climb_out"
+      },
+      {
+        "op": "label",
+        "name": "on_fled"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 120
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "flee_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "flee_msg"
+      },
+      {
+        "op": "label",
+        "name": "flee_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 3
+      },
+      {
+        "op": "label",
+        "name": "flee_msg"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "You backed off. Restock POKÉ\nBALLS and corner ENTEI again!",
+          "fr": "Tu recules. Prends des POKÉ\nBALLS et accule encore ENTEI !"
+        }
+      },
+      {
+        "op": "goto",
+        "label": "climb_out"
+      },
+      {
+        "op": "label",
+        "name": "on_lost"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "entei-battle-pending"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-den"
+      },
+      {
+        "op": "heal_party"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 150
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "lost_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "lost_corner_upd"
+      },
+      {
+        "op": "label",
+        "name": "lost_z4"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-zone",
+        "value": 3
+      },
+      {
+        "op": "label",
+        "name": "lost_corner_upd"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-rests",
+        "is_set": true,
+        "goto": "lost_corner_burn"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-rests"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nRests ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nRepos ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "label",
+        "name": "lost_corner_burn"
+      },
+      {
+        "op": "if_var",
+        "var": "traps-carried",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "lost_corner_plain"
+      },
+      {
+        "op": "sub_var",
+        "var": "traps-carried",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Carried to Center; 1 trap burnt!\nENTEI fled to {NAME:entei-zone}.",
+          "fr": "Réveil au Centre, 1 piège brûlé.\nENTEI a fui : {NAME:entei-zone}."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "lost_corner_warp"
+      },
+      {
+        "op": "label",
+        "name": "lost_corner_plain"
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "Carried to the Center, healed.\nENTEI fled to {NAME:entei-zone}.",
+          "fr": "Équipe soignée au Centre.\nENTEI a fui : {NAME:entei-zone}."
+        }
+      },
+      {
+        "op": "label",
+        "name": "lost_corner_warp"
+      },
+      {
+        "op": "call",
+        "script": "warp-to-last-center"
+      },
+      {
+        "op": "goto",
+        "label": "done"
+      },
+      {
+        "op": "label",
+        "name": "climb_out"
+      },
+      {
+        "op": "call",
+        "script": "leave-den"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "sync-center-zone",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "cz_02"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "cz_03"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "cz_04"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "cz_05"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "cz_06"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "cz_07"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "cz_08"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "cz_09"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "cz_10"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "cz_11"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "cz_12"
+      },
+      {
+        "op": "label",
+        "name": "cz_01"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_02"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 2
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_03"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_04"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 3
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_05"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 7
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 7
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_06"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_07"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 5
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_08"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 8
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 8
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_09"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 6
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 6
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 2
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_10"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 11
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 11
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_11"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 13
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 13
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 3
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "cz_12"
+      },
+      {
+        "op": "set_var",
+        "var": "player-zone",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "prev-player-zone",
+        "value": 12
+      },
+      {
+        "op": "set_var",
+        "var": "nearest-shop",
+        "value": 1
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "warp-to-last-center",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "call",
+        "script": "sync-center-zone"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "sync_vis"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "sync_vis"
+      },
+      {
+        "op": "call",
+        "script": "retreat-entei"
+      },
+      {
+        "op": "call",
+        "script": "calc-dist"
+      },
+      {
+        "op": "label",
+        "name": "sync_vis"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "wp_02"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "wp_03"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 4,
+        "goto": "wp_04"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 5,
+        "goto": "wp_05"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 6,
+        "goto": "wp_06"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 7,
+        "goto": "wp_07"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 8,
+        "goto": "wp_08"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 9,
+        "goto": "wp_09"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 10,
+        "goto": "wp_10"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 11,
+        "goto": "wp_11"
+      },
+      {
+        "op": "if_var",
+        "var": "last-center",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "wp_12"
+      },
+      {
+        "op": "label",
+        "name": "wp_01"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/viridian-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_02"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/pewter-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_03"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/route-4-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_04"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/cerulean-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_05"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/vermilion-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_06"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/route-10-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_07"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/lavender-town-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_08"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/celadon-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_09"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/saffron-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_10"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/fuchsia-city-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_11"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/cinnabar-island-pokemon-center-1f",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "op": "return"
+      },
+      {
+        "op": "label",
+        "name": "wp_12"
+      },
+      {
+        "op": "warp",
+        "map": "pokemon:map/indigo-plateau-pokemon-center-1f",
+        "x": 13,
+        "y": 13
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "sync-hud-state",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 12,
+        "goto": "goal_indigo"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-zone",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "goal_indigo"
+      },
+      {
+        "op": "set_var",
+        "var": "flee-goal",
+        "value": 4
+      },
+      {
+        "op": "goto",
+        "label": "calc_near"
+      },
+      {
+        "op": "label",
+        "name": "goal_indigo"
+      },
+      {
+        "op": "set_var",
+        "var": "flee-goal",
+        "value": 12
+      },
+      {
+        "op": "label",
+        "name": "calc_near"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "n_quiet"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "n_here"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 1,
+        "goto": "n_vclose"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "eq",
+        "value": 2,
+        "goto": "n_close"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-nearness",
+        "value": 1
+      },
+      {
+        "op": "goto",
+        "label": "calc_left"
+      },
+      {
+        "op": "label",
+        "name": "n_quiet"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-nearness",
+        "value": 0
+      },
+      {
+        "op": "goto",
+        "label": "calc_left"
+      },
+      {
+        "op": "label",
+        "name": "n_close"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-nearness",
+        "value": 2
+      },
+      {
+        "op": "goto",
+        "label": "calc_left"
+      },
+      {
+        "op": "label",
+        "name": "n_vclose"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-nearness",
+        "value": 3
+      },
+      {
+        "op": "goto",
+        "label": "calc_left"
+      },
+      {
+        "op": "label",
+        "name": "n_here"
+      },
+      {
+        "op": "set_var",
+        "var": "entei-nearness",
+        "value": 4
+      },
+      {
+        "op": "label",
+        "name": "calc_left"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "eq",
+        "value": 3,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-left",
+        "value": 30
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "shelter-check",
+    "commands": [
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "outdoor-seen",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "indoors"
+      },
+      {
+        "op": "sub_var",
+        "var": "outdoor-seen",
+        "value": 1
+      },
+      {
+        "op": "end"
+      },
+      {
+        "op": "label",
+        "name": "indoors"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "label",
+        "name": "tick_rest_in"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "eq",
+        "value": 0,
+        "goto": "check_wait"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "tick_rest_sub"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "tick_rest_sub"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "tick_rest_sub"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "label",
+        "name": "tick_rest_sub"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "le",
+        "value": 5,
+        "goto": "zero_rest"
+      },
+      {
+        "op": "sub_var",
+        "var": "rest-steps",
+        "value": 5
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "zero_rest"
+      },
+      {
+        "op": "set_var",
+        "var": "rest-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "pinned-now"
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "check_wait"
+      },
+      {
+        "op": "if_flag",
+        "flag": "in-cover",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "wait-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "wait_short"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI won't enter! Heal at a\nNurse or walk 40 steps inside.",
+          "fr": "ENTEI n'entre pas ! Soigne-toi\nou marche 40 pas à l'abri."
+        }
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "wait_short"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Heavy paws pace outside...\nWalk 40 steps or heal.",
+          "fr": "Des pas lourds dehors...\nMarche 40 pas ou soigne-toi."
+        }
+      },
+      {
+        "op": "label",
+        "name": "upd"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pokecenter-core",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "normal_center"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "normal_center"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "pinned_indoor_habit"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "normal_center"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 40
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "c_wait_short"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI won't enter! Heal at the\nNurse or walk 40 steps inside.",
+          "fr": "ENTEI n'entre pas ! Soigne-toi\nou marche 40 pas à l'abri."
+        }
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "pinned_indoor_habit"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "normal_center"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "normal_center"
+      },
+      {
+        "op": "label",
+        "name": "c_wait_short"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Heavy paws pace outside...\nHeal or walk 40 steps.",
+          "fr": "Des pas lourds dehors...\nSoigne-toi ou marche 40 pas."
+        }
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "normal_center"
+      },
+      {
+        "op": "set_var",
+        "var": "grace-steps",
+        "value": 30
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "label",
+        "name": "upd"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "return"
+      }
+    ]
+  },
+  {
+    "id": "enter-pokecenter",
+    "commands": [
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-01",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-02",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 2
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-03",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 3
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-04",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 4
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-05",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 5
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-06",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 6
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-07",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 7
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-08",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 8
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-09",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 9
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-10",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 10
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-11",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 11
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-pc-12",
+    "commands": [
+      {
+        "op": "set_var",
+        "var": "last-center",
+        "value": 12
+      },
+      {
+        "op": "call",
+        "script": "enter-pokecenter-core"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-gym",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "gym_pinned"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 40
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "label",
+        "name": "gym_pinned"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "done"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-mart",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "call",
+        "script": "calc-next-stake"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "mart_pinned"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "done"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 40
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "call",
+        "script": "sync-entei-visuals"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "mart_short"
+      },
+      {
+        "op": "lock"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "message",
+        "text": {
+          "en": "ENTEI won't enter! Walk 40 steps\nor heal at a Center to wait.",
+          "fr": "ENTEI n'entre pas ! Soigne-toi\nou marche 40 pas à l'abri."
+        }
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "release"
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "mart_pinned"
+      },
+      {
+        "op": "if_flag",
+        "flag": "habit-buildings",
+        "is_set": true,
+        "goto": "upd"
+      },
+      {
+        "op": "set_flag",
+        "flag": "habit-buildings"
+      },
+      {
+        "op": "add_var",
+        "var": "habits-known",
+        "value": 1
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Habit learned:\nBuildings ({VAR:habits-known}/4)",
+          "fr": "Habitude apprise :\nBâtiments ({VAR:habits-known}/4)"
+        }
+      },
+      {
+        "op": "call",
+        "script": "check-turn"
+      },
+      {
+        "op": "goto",
+        "label": "upd"
+      },
+      {
+        "op": "label",
+        "name": "mart_short"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Heavy paws pace outside...\nWalk 40 steps inside.",
+          "fr": "Des pas lourds dehors...\nMarche 40 pas dedans."
+        }
+      },
+      {
+        "op": "label",
+        "name": "upd"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-forest",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather",
+        "weather": "none"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ambush-at-exit",
+        "is_set": true,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "le",
+        "value": 1,
+        "goto": "set_circle"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "set_circle"
+      },
+      {
+        "op": "goto",
+        "label": "clear_w"
+      },
+      {
+        "op": "label",
+        "name": "set_circle"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "The trees hide your scent.\nENTEI circles outside...",
+          "fr": "Les arbres cachent ta piste.\nENTEI rôde dehors..."
+        }
+      },
+      {
+        "op": "label",
+        "name": "clear_w"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-cave",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-cover"
+      },
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ambush-at-exit",
+        "is_set": true,
+        "goto": "clear_w"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "le",
+        "value": 1,
+        "goto": "set_circle"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "ge",
+        "value": 2,
+        "goto": "set_circle"
+      },
+      {
+        "op": "goto",
+        "label": "clear_w"
+      },
+      {
+        "op": "label",
+        "name": "set_circle"
+      },
+      {
+        "op": "set_flag",
+        "flag": "ambush-at-exit"
+      },
+      {
+        "op": "notice",
+        "text": {
+          "en": "Stone hides your scent.\nENTEI circles outside...",
+          "fr": "La roche cache ta piste.\nENTEI rôde dehors..."
+        }
+      },
+      {
+        "op": "label",
+        "name": "clear_w"
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 0
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  },
+  {
+    "id": "enter-gatehouse",
+    "commands": [
+      {
+        "op": "set_flag",
+        "flag": "in-building"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "in-safe-area"
+      },
+      {
+        "op": "clear_flag",
+        "flag": "opening-chase"
+      },
+      {
+        "op": "set_var",
+        "var": "outdoor-seen",
+        "value": 0
+      },
+      {
+        "op": "set_var",
+        "var": "same-zone-steps",
+        "value": 0
+      },
+      {
+        "op": "clear_flag",
+        "flag": "ash-active"
+      },
+      {
+        "op": "set_weather"
+      },
+      {
+        "op": "if_flag",
+        "flag": "ambush-at-exit",
+        "is_set": true,
+        "goto": "upd"
+      },
+      {
+        "op": "if_var",
+        "var": "hunt-active",
+        "cmp": "ne",
+        "value": 1,
+        "goto": "done"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-mode",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "upd"
+      },
+      {
+        "op": "if_var",
+        "var": "entei-dist",
+        "cmp": "ne",
+        "value": 0,
+        "goto": "upd"
+      },
+      {
+        "op": "if_var",
+        "var": "rest-steps",
+        "cmp": "gt",
+        "value": 0,
+        "goto": "upd"
+      },
+      {
+        "op": "if_var",
+        "var": "warn-stage",
+        "cmp": "lt",
+        "value": 2,
+        "goto": "upd"
+      },
+      {
+        "op": "set_var",
+        "var": "wait-steps",
+        "value": 40
+      },
+      {
+        "op": "set_var",
+        "var": "waiting-outside",
+        "value": 1
+      },
+      {
+        "op": "set_var",
+        "var": "warn-stage",
+        "value": 1
+      },
+      {
+        "op": "label",
+        "name": "upd"
+      },
+      {
+        "op": "call",
+        "script": "sync-hud-state"
+      },
+      {
+        "op": "label",
+        "name": "done"
+      },
+      {
+        "op": "end"
+      }
+    ]
+  }
+]

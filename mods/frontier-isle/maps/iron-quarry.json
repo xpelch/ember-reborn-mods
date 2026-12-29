@@ -1,0 +1,19 @@
+{
+  "id": "iron-quarry",
+  "source": {
+    "file": "maps/iron_quarry.tmj",
+    "sha256": "bba41ff8901c6ce220a409c9400b0555e2d88bf4db7b1899f977fec0a0c80d52"
+  },
+  "name": {
+    "en": "IRON QUARRY",
+    "fr": "CARRIÈRE DE FER"
+  },
+  "primary_tileset": "frontier-isle:tileset/iron-quarry",
+  "secondary_tileset": "frontier-isle:tileset/iron-quarry",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-mt-moon",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,483 @@
+[
+  {
+    "id": "hideout-bust-check",
+    "map": "rocket-heist:map/hideout",
+    "kind": "map_load",
+    "condition": {
+      "var": "in-heist",
+      "equals": 1
+    },
+    "script": "hideout-bust-return"
+  },
+  {
+    "id": "plan-table-left",
+    "map": "rocket-heist:map/hideout",
+    "kind": "sign",
+    "x": 16,
+    "y": 5,
+    "facing": "north",
+    "script": "planning-table"
+  },
+  {
+    "id": "plan-table-right",
+    "map": "rocket-heist:map/hideout",
+    "kind": "sign",
+    "x": 17,
+    "y": 5,
+    "facing": "north",
+    "script": "planning-table"
+  },
+  {
+    "id": "crew-board-sign",
+    "map": "rocket-heist:map/hideout",
+    "kind": "sign",
+    "x": 18,
+    "y": 4,
+    "facing": "north",
+    "script": "crew-board"
+  },
+  {
+    "id": "fence-counter-sign",
+    "map": "rocket-heist:map/hideout",
+    "kind": "sign",
+    "x": 20,
+    "y": 4,
+    "facing": "north",
+    "script": "fence-talk"
+  },
+  {
+    "id": "hideout-exit-sign",
+    "map": "rocket-heist:map/hideout",
+    "kind": "step",
+    "x": 13,
+    "y": 14,
+    "condition": {
+      "var": "in-heist",
+      "equals": 0
+    },
+    "script": "hideout-door-sign"
+  },
+  {
+    "id": "p-day-exit-l",
+    "map": "rocket-heist:map/pewter-day",
+    "kind": "step",
+    "x": 3,
+    "y": 14,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "p-day-exit-r",
+    "map": "rocket-heist:map/pewter-day",
+    "kind": "step",
+    "x": 4,
+    "y": 14,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "p-day-lock-sign",
+    "map": "rocket-heist:map/pewter-day",
+    "kind": "sign",
+    "x": 17,
+    "y": 8,
+    "facing": "any",
+    "script": "pewter-day-lock"
+  },
+  {
+    "id": "p-day-exit-clue",
+    "map": "rocket-heist:map/pewter-day",
+    "kind": "sign",
+    "x": 21,
+    "y": 2,
+    "facing": "any",
+    "script": "pewter-day-exit-clue"
+  },
+  {
+    "id": "c-day-exit-u",
+    "map": "rocket-heist:map/celadon-day",
+    "kind": "step",
+    "x": 24,
+    "y": 12,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "c-day-exit-d",
+    "map": "rocket-heist:map/celadon-day",
+    "kind": "step",
+    "x": 24,
+    "y": 13,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "c-day-lock-sign",
+    "map": "rocket-heist:map/celadon-day",
+    "kind": "sign",
+    "x": 10,
+    "y": 11,
+    "facing": "any",
+    "script": "celadon-day-lock"
+  },
+  {
+    "id": "c-day-exit-clue",
+    "map": "rocket-heist:map/celadon-day",
+    "kind": "sign",
+    "x": 2,
+    "y": 2,
+    "facing": "any",
+    "script": "celadon-day-exit-clue"
+  },
+  {
+    "id": "s-day-exit-l",
+    "map": "rocket-heist:map/silph-day",
+    "kind": "step",
+    "x": 2,
+    "y": 2,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "s-day-exit-r",
+    "map": "rocket-heist:map/silph-day",
+    "kind": "step",
+    "x": 3,
+    "y": 2,
+    "script": "day-return-hideout"
+  },
+  {
+    "id": "s-day-lock-sign",
+    "map": "rocket-heist:map/silph-day",
+    "kind": "sign",
+    "x": 10,
+    "y": 14,
+    "facing": "any",
+    "script": "silph-day-lock"
+  },
+  {
+    "id": "s-day-term-sign",
+    "map": "rocket-heist:map/silph-day",
+    "kind": "sign",
+    "x": 12,
+    "y": 4,
+    "facing": "any",
+    "script": "silph-day-lock"
+  },
+  {
+    "id": "s-day-exit-clue",
+    "map": "rocket-heist:map/silph-day",
+    "kind": "sign",
+    "x": 23,
+    "y": 2,
+    "facing": "any",
+    "script": "silph-day-exit-clue"
+  },
+  {
+    "id": "p-lesson-guard-n",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 7,
+    "y": 9,
+    "condition": {
+      "var": "lesson-guard-done",
+      "equals": 0
+    },
+    "script": "lesson-guard"
+  },
+  {
+    "id": "p-lesson-guard",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 7,
+    "y": 10,
+    "condition": {
+      "var": "lesson-guard-done",
+      "equals": 0
+    },
+    "script": "lesson-guard"
+  },
+  {
+    "id": "p-lesson-guard-s",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 7,
+    "y": 11,
+    "condition": {
+      "var": "lesson-guard-done",
+      "equals": 0
+    },
+    "script": "lesson-guard"
+  },
+  {
+    "id": "p-lesson-lock",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 16,
+    "y": 8,
+    "condition": {
+      "var": "lesson-lock-done",
+      "equals": 0
+    },
+    "script": "lesson-lock"
+  },
+  {
+    "id": "p-lesson-lock-s",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 16,
+    "y": 9,
+    "condition": {
+      "var": "lesson-lock-done",
+      "equals": 0
+    },
+    "script": "lesson-lock"
+  },
+  {
+    "id": "p-lesson-grate",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 7,
+    "y": 3,
+    "condition": {
+      "var": "lesson-grate-done",
+      "equals": 0
+    },
+    "script": "lesson-grate"
+  },
+  {
+    "id": "p-lock-trig",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "sign",
+    "x": 17,
+    "y": 8,
+    "facing": "any",
+    "script": "p-lock-use"
+  },
+  {
+    "id": "p-lock-gate-trig",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "sign",
+    "x": 17,
+    "y": 9,
+    "facing": "any",
+    "script": "p-lock-use"
+  },
+  {
+    "id": "p-grate-trig",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "sign",
+    "x": 6,
+    "y": 3,
+    "facing": "any",
+    "script": "p-grate-use"
+  },
+  {
+    "id": "p-main-exit-l",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 3,
+    "y": 14,
+    "script": "p-main-exit"
+  },
+  {
+    "id": "p-main-exit-r",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 4,
+    "y": 14,
+    "script": "p-main-exit"
+  },
+  {
+    "id": "p-side-exit-step",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "step",
+    "x": 21,
+    "y": 2,
+    "script": "p-side-exit"
+  },
+  {
+    "id": "p-side-exit-locked",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "sign",
+    "x": 21,
+    "y": 2,
+    "facing": "any",
+    "script": "side-exit-locked-msg"
+  },
+  {
+    "id": "c-lock-panel-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "sign",
+    "x": 10,
+    "y": 11,
+    "facing": "any",
+    "script": "c-lock-use"
+  },
+  {
+    "id": "c-lock-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "sign",
+    "x": 10,
+    "y": 12,
+    "facing": "any",
+    "script": "c-lock-use"
+  },
+  {
+    "id": "c-laser-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "sign",
+    "x": 10,
+    "y": 4,
+    "facing": "any",
+    "script": "c-laser-use"
+  },
+  {
+    "id": "c-grate-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "sign",
+    "x": 18,
+    "y": 4,
+    "facing": "any",
+    "script": "c-grate-use"
+  },
+  {
+    "id": "c-main-exit-u",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "step",
+    "x": 24,
+    "y": 12,
+    "script": "c-main-exit"
+  },
+  {
+    "id": "c-main-exit-d",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "step",
+    "x": 24,
+    "y": 13,
+    "script": "c-main-exit"
+  },
+  {
+    "id": "c-side-exit-step",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "step",
+    "x": 2,
+    "y": 2,
+    "script": "c-side-exit"
+  },
+  {
+    "id": "c-side-exit-locked",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "sign",
+    "x": 2,
+    "y": 2,
+    "facing": "any",
+    "script": "side-exit-locked-msg"
+  },
+  {
+    "id": "s-lock-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "sign",
+    "x": 10,
+    "y": 15,
+    "facing": "any",
+    "script": "s-lock-use"
+  },
+  {
+    "id": "s-laser-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "sign",
+    "x": 21,
+    "y": 11,
+    "facing": "any",
+    "script": "s-laser-use"
+  },
+  {
+    "id": "s-term-panel-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "sign",
+    "x": 12,
+    "y": 4,
+    "facing": "any",
+    "script": "s-terminal-use"
+  },
+  {
+    "id": "s-term-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "sign",
+    "x": 13,
+    "y": 6,
+    "facing": "any",
+    "script": "s-terminal-use"
+  },
+  {
+    "id": "s-main-exit-l",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "step",
+    "x": 2,
+    "y": 2,
+    "script": "s-main-exit"
+  },
+  {
+    "id": "s-main-exit-r",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "step",
+    "x": 3,
+    "y": 2,
+    "script": "s-main-exit"
+  },
+  {
+    "id": "s-side-exit-step",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "step",
+    "x": 23,
+    "y": 2,
+    "script": "s-side-exit"
+  },
+  {
+    "id": "s-side-exit-locked",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "sign",
+    "x": 23,
+    "y": 2,
+    "facing": "any",
+    "script": "side-exit-locked-msg"
+  },
+  {
+    "id": "p-night-build-trig",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "map_build",
+    "script": "pewter-night-build"
+  },
+  {
+    "id": "c-night-build-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "map_build",
+    "script": "celadon-night-build"
+  },
+  {
+    "id": "s-night-build-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "map_build",
+    "script": "silph-night-build"
+  },
+  {
+    "id": "p-escape-steps-trig",
+    "map": "rocket-heist:map/pewter-night",
+    "kind": "steps",
+    "every": 1,
+    "var": "step-tick",
+    "script": "heist-step-tick"
+  },
+  {
+    "id": "c-escape-steps-trig",
+    "map": "rocket-heist:map/celadon-night",
+    "kind": "steps",
+    "every": 1,
+    "var": "step-tick",
+    "script": "heist-step-tick"
+  },
+  {
+    "id": "s-escape-steps-trig",
+    "map": "rocket-heist:map/silph-night",
+    "kind": "steps",
+    "every": 1,
+    "var": "step-tick",
+    "script": "heist-step-tick"
+  }
+]

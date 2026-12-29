@@ -1,0 +1,19 @@
+{
+  "id": "iron-quarry-deep",
+  "source": {
+    "file": "maps/iron_quarry_deep.tmj",
+    "sha256": "f8a295f69184728bf5a4c7f8faacd21e48edc8f9670cd4a997fd59a4beeadc99"
+  },
+  "name": {
+    "en": "DEEP QUARRY",
+    "fr": "FOND CARRIÈRE"
+  },
+  "primary_tileset": "frontier-isle:tileset/iron-quarry-deep",
+  "secondary_tileset": "frontier-isle:tileset/iron-quarry-deep",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-mt-moon",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "embers-den",
+    "source": {
+      "file": "tilesets/embers-den.tsj",
+      "sha256": "f9ae893054bd339f53bc933df7d59c620fdc3f6e435ef24554ca7280e2b18c87"
+    },
+    "image": {
+      "file": "tilesets/embers-den.png",
+      "sha256": "6025b8b2234e3f163ed2ef5cde00c1e43a5148363c9a7b1e13eeea5cab057321"
+    }
+  }
+]

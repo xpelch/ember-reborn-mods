@@ -1,0 +1,19 @@
+{
+  "id": "hideout",
+  "source": {
+    "file": "maps/hideout.tmj",
+    "sha256": "f5f124576daf8bc77e55e932845b6ba860a85dccce2e5e2ac04740c63c3b7aaf"
+  },
+  "name": {
+    "en": "ROCKET HIDEOUT",
+    "fr": "REPAIRE ROCKET"
+  },
+  "primary_tileset": "rocket-heist:tileset/hideout",
+  "secondary_tileset": "rocket-heist:tileset/hideout",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-rocket-hideout",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

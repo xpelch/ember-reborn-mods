@@ -1,0 +1,724 @@
+[
+  {
+    "id": "center-pallet-home",
+    "map": "pokemon:map/pallet-town-players-house-1f",
+    "kind": "map_load",
+    "script": "enter-pokecenter"
+  },
+  {
+    "id": "center-viridian-city",
+    "map": "pokemon:map/viridian-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-01"
+  },
+  {
+    "id": "center-pewter-city",
+    "map": "pokemon:map/pewter-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-02"
+  },
+  {
+    "id": "center-route-4",
+    "map": "pokemon:map/route-4-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-03"
+  },
+  {
+    "id": "center-cerulean-city",
+    "map": "pokemon:map/cerulean-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-04"
+  },
+  {
+    "id": "center-vermilion-city",
+    "map": "pokemon:map/vermilion-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-05"
+  },
+  {
+    "id": "center-route-10",
+    "map": "pokemon:map/route-10-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-06"
+  },
+  {
+    "id": "center-lavender-town",
+    "map": "pokemon:map/lavender-town-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-07"
+  },
+  {
+    "id": "center-celadon-city",
+    "map": "pokemon:map/celadon-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-08"
+  },
+  {
+    "id": "center-saffron-city",
+    "map": "pokemon:map/saffron-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-09"
+  },
+  {
+    "id": "center-fuchsia-city",
+    "map": "pokemon:map/fuchsia-city-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-10"
+  },
+  {
+    "id": "center-cinnabar-island",
+    "map": "pokemon:map/cinnabar-island-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-11"
+  },
+  {
+    "id": "center-indigo-plateau",
+    "map": "pokemon:map/indigo-plateau-pokemon-center-1f",
+    "kind": "map_load",
+    "script": "enter-pc-12"
+  },
+  {
+    "id": "nurse-viridian-city",
+    "map": "pokemon:map/viridian-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-pewter-city",
+    "map": "pokemon:map/pewter-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-route-4",
+    "map": "pokemon:map/route-4-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-cerulean-city",
+    "map": "pokemon:map/cerulean-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-vermilion-city",
+    "map": "pokemon:map/vermilion-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-route-10",
+    "map": "pokemon:map/route-10-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-lavender-town",
+    "map": "pokemon:map/lavender-town-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-celadon-city",
+    "map": "pokemon:map/celadon-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-saffron-city",
+    "map": "pokemon:map/saffron-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-fuchsia-city",
+    "map": "pokemon:map/fuchsia-city-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "nurse-cinnabar-island",
+    "map": "pokemon:map/cinnabar-island-pokemon-center-1f",
+    "kind": "step",
+    "x": 7,
+    "y": 5,
+    "condition": {
+      "var": "waiting-outside",
+      "equals": 1
+    },
+    "script": "nurse-waits-out"
+  },
+  {
+    "id": "gym-pewter-city-gym",
+    "map": "pokemon:map/pewter-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-cerulean-city-gym",
+    "map": "pokemon:map/cerulean-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-vermilion-city-gym",
+    "map": "pokemon:map/vermilion-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-celadon-city-gym",
+    "map": "pokemon:map/celadon-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-fuchsia-city-gym",
+    "map": "pokemon:map/fuchsia-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-saffron-city-gym",
+    "map": "pokemon:map/saffron-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-cinnabar-island-gym",
+    "map": "pokemon:map/cinnabar-island-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "gym-viridian-city-gym",
+    "map": "pokemon:map/viridian-city-gym",
+    "kind": "map_load",
+    "script": "enter-gym"
+  },
+  {
+    "id": "mart-viridian-city-mart",
+    "map": "pokemon:map/viridian-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-pewter-city-mart",
+    "map": "pokemon:map/pewter-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-cerulean-city-mart",
+    "map": "pokemon:map/cerulean-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-vermilion-city-mart",
+    "map": "pokemon:map/vermilion-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-lavender-town-mart",
+    "map": "pokemon:map/lavender-town-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-saffron-city-mart",
+    "map": "pokemon:map/saffron-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-fuchsia-city-mart",
+    "map": "pokemon:map/fuchsia-city-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "mart-cinnabar-island-mart",
+    "map": "pokemon:map/cinnabar-island-mart",
+    "kind": "map_load",
+    "script": "enter-mart"
+  },
+  {
+    "id": "cover-viridian-forest",
+    "map": "pokemon:map/viridian-forest",
+    "kind": "map_load",
+    "script": "enter-forest"
+  },
+  {
+    "id": "cover-mt-moon-1f",
+    "map": "pokemon:map/mt-moon-1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-mt-moon-b1f",
+    "map": "pokemon:map/mt-moon-b1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-mt-moon-b2f",
+    "map": "pokemon:map/mt-moon-b2f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-digletts-cave-b1f",
+    "map": "pokemon:map/digletts-cave-b1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-rock-tunnel-1f",
+    "map": "pokemon:map/rock-tunnel-1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-rock-tunnel-b1f",
+    "map": "pokemon:map/rock-tunnel-b1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-victory-road-1f",
+    "map": "pokemon:map/victory-road-1f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-victory-road-2f",
+    "map": "pokemon:map/victory-road-2f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-victory-road-3f",
+    "map": "pokemon:map/victory-road-3f",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-underground-path-north-south-tunnel",
+    "map": "pokemon:map/underground-path-north-south-tunnel",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-underground-path-east-west",
+    "map": "pokemon:map/underground-path-east-west",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "cover-safari-zone-center",
+    "map": "pokemon:map/safari-zone-center",
+    "kind": "map_load",
+    "script": "enter-cave"
+  },
+  {
+    "id": "gate-route-2-viridian-forest-south-gate",
+    "map": "pokemon:map/route-2-viridian-forest-south-gate",
+    "kind": "map_load",
+    "script": "enter-gatehouse"
+  },
+  {
+    "id": "gate-route-2-viridian-forest-north-gate",
+    "map": "pokemon:map/route-2-viridian-forest-north-gate",
+    "kind": "map_load",
+    "script": "enter-gatehouse"
+  },
+  {
+    "id": "den-mouth-1",
+    "map": "the-prey:map/embers-den",
+    "kind": "step",
+    "x": 15,
+    "y": 28,
+    "script": "leave-den"
+  },
+  {
+    "id": "den-mouth-2",
+    "map": "the-prey:map/embers-den",
+    "kind": "step",
+    "x": 16,
+    "y": 28,
+    "script": "leave-den"
+  },
+  {
+    "id": "steps-global-countdown",
+    "kind": "steps",
+    "every": 1,
+    "var": "chase-tick",
+    "script": "countdown-tick"
+  },
+  {
+    "id": "steps-celadon-city",
+    "map": "pokemon:map/celadon-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z08"
+  },
+  {
+    "id": "steps-cerulean-city",
+    "map": "pokemon:map/cerulean-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z03"
+  },
+  {
+    "id": "steps-cinnabar-island",
+    "map": "pokemon:map/cinnabar-island",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-fuchsia-city",
+    "map": "pokemon:map/fuchsia-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z11"
+  },
+  {
+    "id": "steps-indigo-plateau-exterior",
+    "map": "pokemon:map/indigo-plateau-exterior",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z12"
+  },
+  {
+    "id": "steps-lavender-town",
+    "map": "pokemon:map/lavender-town",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z05"
+  },
+  {
+    "id": "steps-pallet-town",
+    "map": "pokemon:map/pallet-town",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "pallet-safe-tick"
+  },
+  {
+    "id": "steps-pewter-city",
+    "map": "pokemon:map/pewter-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z02"
+  },
+  {
+    "id": "steps-route-1",
+    "map": "pokemon:map/route-1",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z01"
+  },
+  {
+    "id": "steps-route-10",
+    "map": "pokemon:map/route-10",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z05"
+  },
+  {
+    "id": "steps-route-11",
+    "map": "pokemon:map/route-11",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z07"
+  },
+  {
+    "id": "steps-route-12",
+    "map": "pokemon:map/route-12",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z09"
+  },
+  {
+    "id": "steps-route-13",
+    "map": "pokemon:map/route-13",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-14",
+    "map": "pokemon:map/route-14",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-15",
+    "map": "pokemon:map/route-15",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z09"
+  },
+  {
+    "id": "steps-route-16",
+    "map": "pokemon:map/route-16",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z08"
+  },
+  {
+    "id": "steps-route-17",
+    "map": "pokemon:map/route-17",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-18",
+    "map": "pokemon:map/route-18",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z10"
+  },
+  {
+    "id": "steps-route-19",
+    "map": "pokemon:map/route-19",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-2",
+    "map": "pokemon:map/route-2",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z02"
+  },
+  {
+    "id": "steps-route-20",
+    "map": "pokemon:map/route-20",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-21-north",
+    "map": "pokemon:map/route-21-north",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-21-south",
+    "map": "pokemon:map/route-21-south",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "water-safe-tick"
+  },
+  {
+    "id": "steps-route-22",
+    "map": "pokemon:map/route-22",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z01"
+  },
+  {
+    "id": "steps-route-23",
+    "map": "pokemon:map/route-23",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "canyon-safe-tick"
+  },
+  {
+    "id": "steps-route-24",
+    "map": "pokemon:map/route-24",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z04"
+  },
+  {
+    "id": "steps-route-25",
+    "map": "pokemon:map/route-25",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z04"
+  },
+  {
+    "id": "steps-route-3",
+    "map": "pokemon:map/route-3",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z02"
+  },
+  {
+    "id": "steps-route-4",
+    "map": "pokemon:map/route-4",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z03"
+  },
+  {
+    "id": "steps-route-5",
+    "map": "pokemon:map/route-5",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z03"
+  },
+  {
+    "id": "steps-route-6",
+    "map": "pokemon:map/route-6",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z06"
+  },
+  {
+    "id": "steps-route-7",
+    "map": "pokemon:map/route-7",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z06"
+  },
+  {
+    "id": "steps-route-8",
+    "map": "pokemon:map/route-8",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z05"
+  },
+  {
+    "id": "steps-route-9",
+    "map": "pokemon:map/route-9",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z05"
+  },
+  {
+    "id": "steps-saffron-city",
+    "map": "pokemon:map/saffron-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z06"
+  },
+  {
+    "id": "steps-vermilion-city",
+    "map": "pokemon:map/vermilion-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z07"
+  },
+  {
+    "id": "steps-viridian-city",
+    "map": "pokemon:map/viridian-city",
+    "kind": "steps",
+    "every": 5,
+    "var": "step-tick",
+    "script": "outdoor-tick-z01"
+  },
+  {
+    "id": "steps-global-shelter",
+    "kind": "steps",
+    "every": 5,
+    "var": "global-tick",
+    "script": "shelter-check"
+  }
+]

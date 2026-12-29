@@ -1,0 +1,19 @@
+{
+  "id": "embers-den",
+  "source": {
+    "file": "maps/embers_den.tmj",
+    "sha256": "3583a106e9e20c1d219ba71220c02c35d7d5ba7a64fa741d438d085047f56baa"
+  },
+  "name": {
+    "en": "EMBER'S DEN",
+    "fr": "ANTRE DE BRAISE"
+  },
+  "primary_tileset": "the-prey:tileset/embers-den",
+  "secondary_tileset": "the-prey:tileset/embers-den",
+  "weather": "none",
+  "is_dark": false,
+  "music": "pokemon:sound/mus-sevii-dungeon",
+  "allow_running": true,
+  "allow_cycling": false,
+  "allow_escaping": false
+}

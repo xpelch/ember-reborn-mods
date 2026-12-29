@@ -1,0 +1,79 @@
+[
+  {
+    "id": "frontier-village",
+    "source": {
+      "file": "tilesets/frontier-village.tsj",
+      "sha256": "310c43179ba3b858f94c287bc95bb3eabd8708ce7d22ac3c196565061bc79140"
+    },
+    "image": {
+      "file": "tilesets/frontier-village.png",
+      "sha256": "04cee2a83687d283ed853c8f0330aece0f60e8ce85c87c0b8d9ebdba9d6d1c3f"
+    }
+  },
+  {
+    "id": "iron-quarry-deep",
+    "source": {
+      "file": "tilesets/iron-quarry-deep.tsj",
+      "sha256": "6542b06b14de725ddc7980701560d2e94eecaacd1ca4ad901552656724e01ffa"
+    },
+    "image": {
+      "file": "tilesets/iron-quarry-deep.png",
+      "sha256": "0604c26a483fbd2e58279b1e759253d1580176f01b62cd69fbc3c364c4d625d3"
+    }
+  },
+  {
+    "id": "iron-quarry",
+    "source": {
+      "file": "tilesets/iron-quarry.tsj",
+      "sha256": "6b496f267aae81c11d6a6144443d329089e4fbeb2acd2f5b15725e8d072e6c93"
+    },
+    "image": {
+      "file": "tilesets/iron-quarry.png",
+      "sha256": "9b2f2e7ccca54be6a4a0aed7fec089a02d83af06f74e127ff991590b252b028d"
+    }
+  },
+  {
+    "id": "sunlit-meadow",
+    "source": {
+      "file": "tilesets/sunlit-meadow.tsj",
+      "sha256": "38b0528e5d54afec5de6fa785219dc0b8c96da3998f4493162ed8051e2919832"
+    },
+    "image": {
+      "file": "tilesets/sunlit-meadow.png",
+      "sha256": "416fe86c603e105a7c042cafc3cade7782f527c2aeb482dc467e9571cd16cad7"
+    }
+  },
+  {
+    "id": "timber-woods",
+    "source": {
+      "file": "tilesets/timber-woods.tsj",
+      "sha256": "ef82768f987b1143f152a7e18498a0be3375cb5499e9439c44fd460039d43450"
+    },
+    "image": {
+      "file": "tilesets/timber-woods.png",
+      "sha256": "8f1dde4d88e254f486d20e23694ee283d69f1a49bc2f5c062821d36be3c95326"
+    }
+  },
+  {
+    "id": "windy-cape-head",
+    "source": {
+      "file": "tilesets/windy-cape-head.tsj",
+      "sha256": "99ae91a5ef9376c55fb421a419ce4c971e7c8811812d610542a35485a7479daa"
+    },
+    "image": {
+      "file": "tilesets/windy-cape-head.png",
+      "sha256": "16156fb040afbc95aa15a0fa990dedb254b98c78fffaaa025a106690ea978861"
+    }
+  },
+  {
+    "id": "windy-cape",
+    "source": {
+      "file": "tilesets/windy-cape.tsj",
+      "sha256": "2237fef89b59803fa953101b8bc9da845efdd85dbbf30854315f77c594db0aa2"
+    },
+    "image": {
+      "file": "tilesets/windy-cape.png",
+      "sha256": "2ddfdcb747c1d5079d78b8a1ff275e9f5684edb9f7377eef1eb2fca7e67177e4"
+    }
+  }
+]
