@@ -1551,6 +1551,1917 @@
           7
         ]
       }
+    ],
+    "relief": [
+      {
+        "kind": "water",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          0,
+          4,
+          5,
+          9,
+          40,
+          44,
+          45,
+          73,
+          105,
+          109,
+          113,
+          117,
+          151,
+          161,
+          169,
+          172,
+          193,
+          197,
+          201,
+          445,
+          447,
+          473,
+          494,
+          496,
+          666,
+          668,
+          699,
+          705,
+          718,
+          720,
+          731,
+          784,
+          815,
+          819,
+          886,
+          890,
+          894,
+          908,
+          912,
+          916,
+          922,
+          928,
+          932,
+          978,
+          983
+        ]
+      },
+      {
+        "kind": "cliff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          16,
+          17,
+          18,
+          19,
+          23,
+          35,
+          36,
+          57,
+          58,
+          59,
+          68,
+          69,
+          500,
+          679,
+          963,
+          964,
+          965,
+          976,
+          977
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "0fff0fff1fff1fff1fff1fff1fff3fff3fff3fff3fff3fff3fff3fff3fff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          27,
+          274,
+          286,
+          381,
+          436,
+          526
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          29,
+          31,
+          276,
+          278,
+          280,
+          288,
+          290,
+          292,
+          383,
+          385,
+          438,
+          440,
+          528,
+          530,
+          552,
+          554,
+          556,
+          558,
+          560,
+          583,
+          585,
+          777,
+          779,
+          781
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "fff0fff0fff8fff8fff8fff8fff8fffcfffcfffcfffcfffcfffcfffcfffcfffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          33,
+          281,
+          293,
+          387,
+          442,
+          532,
+          782
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          38,
+          81,
+          83,
+          85,
+          97,
+          99,
+          101,
+          125,
+          133,
+          145,
+          176,
+          192,
+          266,
+          304,
+          475,
+          517,
+          577,
+          579,
+          614,
+          616,
+          698,
+          703,
+          788,
+          967,
+          969,
+          999,
+          1001,
+          1003
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "0000000000000000000100010003000300070007000f001f003f003f007f00ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          53,
+          70
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "000000000000000080008000c000c000e000e000f000f800fc00fc00fe00ff00",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          55,
+          71
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          15,
+          16,
+          16
+        ],
+        "shape": "7fff7fff7fff7fff7fff7fff7fffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          60,
+          308,
+          327,
+          461
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          15,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          62,
+          64,
+          310,
+          312,
+          314,
+          329,
+          331,
+          333,
+          463,
+          465,
+          808,
+          810
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          15,
+          16,
+          16
+        ],
+        "shape": "fffefffefffefffefffefffefffeffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          66,
+          315,
+          334,
+          467,
+          812
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "003f003f003f007f00ff00ff01ff007f007f007f00ff00ff01ff01ff03ff00ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          77,
+          103
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fc00fc00fc00fe00ff00ff00ff80fe00fe00fe00ff00ff00ff80ff80ffc0ff00",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          79,
+          104
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          87,
+          348,
+          366,
+          591,
+          835
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          89,
+          91,
+          93,
+          349,
+          350,
+          352,
+          367,
+          368,
+          370,
+          371,
+          490,
+          652,
+          654,
+          836
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          95,
+          353,
+          372,
+          444,
+          492
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "00ff00ff01ff01ff03ff03ff07ff003f000f000f000f000f000f000f000f0000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          121,
+          149
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ff00ff00ff80ff80ffc0ffc0ffe0fc00f000f000f000f000f000f000f0000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          123,
+          150
+        ]
+      },
+      {
+        "kind": "rock",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          127,
+          131,
+          147,
+          284,
+          325,
+          457,
+          481,
+          485,
+          515,
+          940,
+          941,
+          948,
+          992
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          135,
+          389,
+          407,
+          626,
+          850
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          137,
+          139,
+          141,
+          390,
+          391,
+          393,
+          408,
+          409,
+          411,
+          412,
+          504,
+          627,
+          631,
+          633,
+          635,
+          851,
+          853
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          143,
+          394,
+          413,
+          508
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "00000000000007e01ff83ffc7ffeffffffffffffffffffffffffffff3ff807e0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          155,
+          165,
+          208,
+          861
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 23,
+        "shape": "0000000100030003000300030007001f003f003f003f003f001f000700010001",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          177,
+          994
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 23,
+        "shape": "f800fc00fe00fe00fe00fe00fc00f800f000f000f000f000f000fc00fc00fc00",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          179,
+          995
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000c007e01ff83ffc3ffc7ffefffeffffffffffffffff7fff3fff1fff07e0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          181,
+          222,
+          996
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000c107e31ffb3fff3fff7fffffffffffffffffffffff7fff3fff1fff07e1",
+        "front": {
+          "shape": "0000000100030003000300030001000100000000000000000000000000000001",
+          "foot": 23
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          190
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000000007e00ff01ff81ff81ff81ff81ff83ffc3ffc3ffc3ffc1ff807e0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          209
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00010000007f01ff07ff1fff3fff3fff7fff7fff7fff3fff3fff1fff07ff00ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          211,
+          997
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fc007000c000e000e000f800fc00fc00fe00fe00fe00fc00fc00f800e0000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          213,
+          998
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000000000007ffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          226,
+          541,
+          628,
+          750
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "038007c007c007c0038003e003f803fe03ff03fe03fc03f803f003e003c00380",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          240,
+          271,
+          432,
+          434,
+          477,
+          501,
+          503,
+          523,
+          694,
+          696
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe03c007e01ff81ff807e0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          242,
+          589,
+          663,
+          770
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0380038003800380038003800380038003800fe00fe00ff01ffc1ffc1ffc07f0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          251,
+          255,
+          305,
+          458,
+          459,
+          493,
+          498,
+          534,
+          711,
+          738
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "000000ff01ff03ff03ff07ff0fff0fff0fff1fff1fff1fff1fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          256,
+          267,
+          754,
+          1004
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "0000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          258,
+          268,
+          269,
+          755,
+          1005
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "0000ff00ff80ffc0ffc0ffe0fff0fff0fff0fff8fff8fff8fff8fffcfffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          260,
+          270,
+          420,
+          1006
+        ]
+      },
+      {
+        "kind": "slope",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          262,
+          265,
+          283,
+          285,
+          323,
+          326,
+          456,
+          516,
+          936,
+          991,
+          993
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00e007f01ffc7ffeffffffffffffffffffffffffffffffffffffffffffff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          263,
+          431,
+          649,
+          960,
+          973
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "0000078007800fc01fe03ff03ff07ff87ff87ff87ff8fffcfffcfffcfffc7ff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          272
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          298,
+          838,
+          870,
+          874,
+          878,
+          880
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          300,
+          839,
+          871,
+          876,
+          879,
+          881
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          302,
+          872,
+          877,
+          883,
+          884,
+          885
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "3ff00fc000000000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          306
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "000f007f01ff03ff07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          317,
+          576,
+          937,
+          961
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "8001f00ff81ffc3ffe7ffe7fffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          319,
+          479,
+          938
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "f000fe00ff80ffc0ffe0bfe01ff00f70f738ff98ffc8ffe8fffcfffcfffefffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          321,
+          480,
+          939,
+          970
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          336,
+          854,
+          857
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          338,
+          855,
+          858
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          340,
+          856,
+          907
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "1f003f807fc0ffe0ffe0ffe0ffe07fc07fc0ffe0ffe0ffe07fc07fc01f001f00",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          343,
+          435,
+          540
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffdfff9fff3ffa3ff81f703f207f007f003f003f001f000f000f00070003",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          354,
+          499,
+          613,
+          945,
+          962
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffeff7cff38ff1",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          356,
+          946,
+          971
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffbfff9fffcfffc5ff81ffc0efe04fe00fc00fc00f800f000f000e000c000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          358,
+          947,
+          972
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "c000c000e000e000f000f800f800fc00f800fc00fc00fe00fe00ff00ff80ff80",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          360,
+          514
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000f003f00ff01ff07ff07ff3fff3fff3fff3fff3fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          362
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000f000fc00ff00ff80ffe0ffe0fffcfffcfffcfffcfffcfffcfffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          364
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          373
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          375
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          377
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "1f001f001f001f001f001f001f001f001f001f003f803f803ffc3ffc3ffc0000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          379,
+          460,
+          569
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000000030003000700070003000300000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          395,
+          510,
+          648,
+          953,
+          968,
+          975
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0ff00ff00ff00ff00ff00ff01ff8ffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          397,
+          511,
+          954
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000000000000000000000000000c000c000e000e000c000c00000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          399,
+          512,
+          955,
+          974
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffc0ffe0ffc0ffc0ffe0ffe0ffe0fff0fff8fff8fffcfffcfff8fff8fff0fff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          401,
+          525
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          403
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          405
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          414
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          416
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          418
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          14,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          421,
+          423,
+          546,
+          548
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          14,
+          16,
+          16
+        ],
+        "shape": "fffefffefffefffefffefffefffeffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          425,
+          550
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "fffcfffcfffcfffcfffcffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          426,
+          428,
+          568
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "1f803fc07fe0fff0fff0fff0fff0fff0fff0fff0fff8fff8fffcfffcfffc7ff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          429,
+          567
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "ffff1fff00000000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          449,
+          451,
+          606
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "3ff81fe000000000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          452,
+          605
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "3fff3fff7fffffffffffffffffff7fff7fffffffffffffff7fff7fff3fff3fff",
+        "front": {
+          "shape": "1f003f807fc0ffe0ffe0ffe0ffe07fc07fc0ffe0ffe0ffe07fc07fc01f001f00",
+          "foot": 31
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          469
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffefffffffefffcfffcfffcfffcfffcfffc",
+        "front": {
+          "shape": "038007c007c007c0038003e003f803fe03ff03fe03fc03f803f003e003c00380",
+          "foot": 32
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          471
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000ffffffffffff",
+          "foot": 32
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          506
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffff1c383ffe3ffe3ffe3ffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          521,
+          604
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 9,
+        "shape": "ffffffffffffffffffffffffffffffffffff7e007e007e007e007e007e007e00",
+        "front": {
+          "shape": "000000000000000000000000000000007e007e007e007e007e007e007e007e00",
+          "foot": 20
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          535
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 9,
+        "shape": "ffffffffffffffffffffffffffffffffffff0000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          537,
+          723
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 9,
+        "shape": "ffffffffffffffffffffffffffffffffffff7e007e007e007e007e007e007e00",
+        "front": {
+          "shape": "000000000000000000000000000000007e007e007e007e007e007e007e007e00",
+          "foot": 20
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          539,
+          722
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 18,
+        "shape": "0000078007800fc01fe03ff03ff07ff87ff87ff87ff8fffcfffcfffcfffc7ff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          543
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          14,
+          16,
+          16
+        ],
+        "shape": "7fff7fff7fff7fff7fff7fff7fffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          544
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "7e007e00ff007e00000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          562
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 4,
+        "shape": "7e007e00ff007e00000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          564,
+          732,
+          733
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000ffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          565
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "00000000000000000003000f001f003f003f003f001f000f0007000700070007",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          570
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "03c003c003c03ffcffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          572
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000c000f000f800fc00fc00fc00f800f000e000e000e000e000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          574
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "001f001f001f001f001f001f003f003f007f007f00ff00ff01ff01ff03ff03ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          581
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "f800f800f800f800f800f800fc00fc00fe00fe00ff00ff00ff80ff80ffc0ffc0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          587
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 2,
+        "shape": "3ff00fc000000000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          590
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "box": [
+          0,
+          6,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffff7fff7fff7fff7fff7fff7fff7fff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          592
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "box": [
+          0,
+          6,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          594,
+          596,
+          598
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "box": [
+          0,
+          6,
+          16,
+          16
+        ],
+        "shape": "fffffffffffffffffffffffffffffffffffefffefffefffefffefffefffefffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          600
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0007000700070007000f007f00ff01ff01ff01ff00ff003f000f001f001f001f",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          607
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          609,
+          791,
+          793,
+          795
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "e000e000e000e000f000fe00ff00ff80ff80ff80ff00fc00f000f800f800f800",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          611
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          12,
+          16,
+          16
+        ],
+        "shape": "07ff07ff0fff0fff1fff1fff3fff3fff7fff7fffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          618
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          12,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          620,
+          622
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          12,
+          16,
+          16
+        ],
+        "shape": "ffe0ffe0fff0fff0fff8fff8fffcfffcfffefffeffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          624
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          629
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "fffefffefffefffefffefffefffefffefffefffefffefffefffefffefffefffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          637
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "001f001f001f001f001f003f003f003f003f003f003f003f003f003f007f007f",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          642
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          644,
+          828,
+          951
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "f800f800f800f800f800fc00fc00fc00fc00fc00fc00fc00fc00fc00fe00fe00",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          646
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "shape": "03ff03ff03ff03ff03ff03ff03ff03ff03ff03ff03ff03ff03ff03ff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          650
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 32,
+        "shape": "ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffc0fffcfffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          656
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 19,
+        "shape": "00de07ff0fff1fff3fff3fff7fff7fffffffffffffffffffffffffff7fff7fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          659,
+          767,
+          773
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 19,
+        "shape": "00008000c000e000e000f000f800f800fc00fc00fc00fc00fc00fc00f800f800",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          661,
+          768
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "007f007f007f01ff03ff07ff0fff0fff0fff0fff07ff03ff01ff007f000f0000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          673
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          675
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fe00fe00fe00ff80ffc0ffe0fff0fff0fff0fff0ffe0ffc0ff80fe00f0000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          677
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff00000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          680
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff03ff03ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          682
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc0ffc0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          684
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 16,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffc00000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          686
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 3,
+        "shape": "3fff0fff07ff0000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          689,
+          799,
+          805
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 3,
+        "shape": "f000e00000000000000000000000000000000000000000000000000000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          691,
+          800
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3800fe00fe00fe00fe00fe00fe00fe00fe00fe00fe00fe00fe007c0000000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          707,
+          709
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000ff00ff00ff00ff00ff00ff00ff0fff1fff3fff3fff3fff3fff3fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          712
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "00000000fff0fff3fff3fff3fff3fff3fff3ffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          714
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000008000e000f800fe00f800e000c000f800ff00ffc0ffe0fff0fffc",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          716
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff3fff7fff7fff3fff1fff0fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          725
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          727
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "fffefffffffffffffffefffefffcfff4ffe8fff0fff0ffe0ffc0ff00fc00f000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          729
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000000007e01ff83ffc7ffeffffffffffffffffffffffffffff3ff807e0",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          735
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "038007c007c007c0038003e003f803fe03ff03fe03fc03f803f003e003c00380",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          736
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "00000000000000000000000000000000000000000000000100030007000f000f",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          740
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "00000000003700ff01ff03ff07ff07ff0fff0fff3fffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          742
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "1ff83ffcffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          744
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "00000000ec00ff00ff80ffc0ffe0ffe0fff0fff0fffcffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          746
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "000000000000000000000000000000000000000000008000c000e000f000f000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          748
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "001f001f001f003f003f007f00ff01ff03ff03ff07ff07ff07ff03ff0fff1fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          757
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          759,
+          761,
+          763
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "f800f800f800fc00fc00fe00ff00ff80ffc0ffc0ffe0ffe0ffe0ffc0fff0fff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          765
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "0fff8fffdfffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          775
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "3fff7fff7fffffffffffffff7fff7fff3fff3fff1fff0fff0fff1fff1fff1fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          789
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fffcfffefffefffffffffffffffefffefffcfffcfff8fff0fff0fff8fff8fff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          797
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 48,
+        "box": [
+          0,
+          15,
+          16,
+          16
+        ],
+        "shape": "ffffffff7fff7fff7fff7fff7fffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          806
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0fff0fff07ff07ff03ff01ff00b300000000000f007f00ff03ff07ff0fff1fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          824
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffff7fff1fffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          826
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffffffffffffffffffffffffefff8ffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          830
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fff0fff0ffe0ffe0ffc0ff80cd0000000000f000fe00ff00ffc0ffe0fff0fff8",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          832
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "1fff3fff3fff3fff3fff3fff3fff1fff1fff0fff07ff83ffc0ffe07fe00ff000",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          840
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcf",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          842
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          844
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          846
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fff8fffcfffcfffcfffcfffcfffcfff8fff8fff0ffe0ffc0ff00fe00f0000000",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          848
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          862,
+          868,
+          920,
+          987
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          864,
+          869
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          866,
+          921,
+          988
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          902,
+          906,
+          926,
+          982,
+          989
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          904,
+          927,
+          990
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0180018003c007e007e00ff00ff01ff83ffc3ffc7ffeffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          943,
+          966
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0003000300070007000f001f001f003f001f003f003f007f007f00ff01ff01ff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          949
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "03ff07ff03ff03ff07ff07ff07ff0fff1fff1fff3fff3fff1fff1fff0fff1fff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          956
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "steal-draft:tileset/archipelago",
+        "tiles": [
+          958
+        ]
+      }
     ]
   }
 }

@@ -1947,6 +1947,5118 @@
           14
         ]
       }
+    ],
+    "relief": [
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          0,
+          6,
+          90
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          2,
+          107
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          4
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          7,
+          13,
+          69
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          9,
+          14
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          11,
+          15,
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fffc",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000000000e0",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          18
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          20,
+          103,
+          117,
+          487
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f000f00010000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          22,
+          100,
+          115,
+          128,
+          266,
+          489
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fff3fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          24
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          26,
+          32,
+          108,
+          465
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          28,
+          49,
+          50,
+          127
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          30,
+          72,
+          73,
+          88,
+          89,
+          230,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          498,
+          499,
+          505
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          33,
+          87,
+          479,
+          482
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          35,
+          480,
+          483
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          37,
+          74,
+          481,
+          484
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffffffffffffffffffffffffe7ff0ff00ff00ff",
+        "front": {
+          "shape": "0000000000000000000000010007001f001f003f003f007f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          39
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "07f01ffc7ffeffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          41
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000008000e000f000f000f800f800fc00fe00fe00ff00ff00",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          43
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000010007001f001f003f003f007f007f00ff00ff00ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          45
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7ffffffffffffffffffffffffffffffffffffffffffffe7ffe0fff00ff00",
+        "front": {
+          "shape": "000000000000000000008000e000f000f000f800f800fc00fe00fe00ff00ff00",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          47
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          51,
+          469
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          52
+        ]
+      },
+      {
+        "kind": "cliff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          54,
+          55,
+          75,
+          76
+        ]
+      },
+      {
+        "kind": "slope",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          56,
+          68
+        ]
+      },
+      {
+        "kind": "rock",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          57,
+          58
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff007f007f007f007f007f007f007f003f000f000300000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          59,
+          65
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          61
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff80ff80ff80ff80ff80ff80ff80ff80ff80ff80ff80ff00fe00fc00f800c000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          63,
+          66
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          70,
+          467
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          71
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          81,
+          96,
+          502
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          83,
+          97,
+          109,
+          261
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          85,
+          98,
+          234,
+          246,
+          501
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          101,
+          206,
+          208,
+          212,
+          213
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "03c003c003f003f803f803f003c003c003c003c003c007e01ff81ff81ff807e0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          110,
+          114,
+          141,
+          182
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "00000000000000000000e007e007f81fffffffffe7e7ffffffffffff00000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          112,
+          126,
+          180,
+          181
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "03c003c003f003f803f803f003c003c003c003c003c007e01ff81ff81ff807e0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000000000180",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          119,
+          125
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "00000000000000000000e007e007f81fffffffffe7e7ffffffffffff3fff3fff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000003fff3fff3fff3fff",
+          "foot": 28
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          121
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "00000000000000000000e007e007f81fffffffffe7e7ffffffffffff8000c000",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000080008000c000",
+          "foot": 28
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          123
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e007e007e007e007e003e003e003e003e003e003e007e007e007e007e007e0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          129,
+          137
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          131,
+          151,
+          161,
+          211,
+          247,
+          264,
+          286,
+          359,
+          488
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 22,
+        "shape": "0000000000000000000000000000000000000000fffffffff87ff03fe01fe01f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          133
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 22,
+        "shape": "0000000000000000000000000000000000000300030003000300030003c003c0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          135
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          139
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "3fff3fff3fff3fff3fff3fff3fff7fff7fff3fff07ff003f0000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          142,
+          171
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "c000fffefffffffffffffffffffffffffffffffffffeffc00000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          144
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "03c003c003f083f8c3f8c3f0c3c0e3c0e3c0c3c003c007e01ff81ff81ff807e0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          146
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e007e007e007e007e003e003e003e003e003e003e007e007e007e007e007e0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000000000180",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          148
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "0000000000000000000000000000000000000000000000003fff3fff3fff3fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          149
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 22,
+        "shape": "0000000000000001000100010001000100010003000300030003000300030003",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          153
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 22,
+        "shape": "000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          155
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 22,
+        "shape": "07e007e007e0ffe0ffe0ffe0ffe0ffe0fbe0ffe0ffe0ffe0ffe0ffe0ffe0ffe0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          157
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 6,
+        "shape": "e01fe01ff03ff87fffff3fff0000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          163
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 6,
+        "shape": "03c003e003e003c0020000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          165
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "c000c0e0c0f0c0f8c0ffc0ffc0ff807f80008000800080000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          172
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 6,
+        "shape": "0003000300030003c003c000c000e00000000000000000000000000000000000",
+        "front": {
+          "shape": "0000000000000000c000c000c000e00000000000000000000000000000000000",
+          "foot": 12
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          174
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 6,
+        "shape": "ffffffffffffffffffff3fff0000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          176
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffe0ffe0ffe0ffe0ffe0c3e003e003e003e003e003e007e007e007e007e007e0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000000000180",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          178
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          186
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffefffefffffffffffffffffffefffefffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          188,
+          500
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff7fffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          202
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          204
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          219,
+          491
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          220,
+          492
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          229,
+          490
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          231,
+          493
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 52,
+        "shape": "00000000000000000000000000000000000000000000001f007f01ff0fff3fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          236
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 52,
+        "shape": "000000000000000000000000000000000000000007fcffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          238
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 52,
+        "shape": "000000000000000000000000000000000000000000000000c000f000fc00fff8",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          240
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          242,
+          494
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3fff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          243
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ff00ff00ff00ff00ff00ff00fff0fffcfffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          245
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          248,
+          249,
+          250,
+          271,
+          273,
+          274,
+          298,
+          299,
+          300,
+          425,
+          432,
+          433,
+          435,
+          436,
+          438,
+          440,
+          442,
+          448,
+          449,
+          451,
+          461,
+          462,
+          497
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 36,
+        "shape": "000000010001000300070007000f001f003f007f007f00ff01ff03ff07ff07ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          251
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 36,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          253,
+          255,
+          257
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 36,
+        "shape": "e000f000f000f800fc00fe00fe00ff00ff80ffc0ffc0ffe0ffe0ffe0fff0fff0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          259
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "000000000000000000000000000000000000000000000000f800f000e000e000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          262
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          269
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "07ff07ff07ff0fff0fff0fff0fff0fff0fff0fff0fff1fff3fff3fff3fff1fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          275
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          277,
+          279,
+          281
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "fff0fff0fff0fff8fff8fff8fff8fff8fff8fffcfffcfffcfffcfffcfffcfff0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          283
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f000f018103c0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          285
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "e000e01ff03ff87fffffffffffff7ffe00000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          288
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "000002000300038003c003c003c001e001e001c0000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          290
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "0000000000000000000000000000000000030003000700070007000700070007",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          292
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "000000000000000000000000000000000000f000fc00f000ffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          294
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "00000000000000000000000000000000000000001c001c00fc00fc00fc00fc00",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          296
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "07ff007f00000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          301
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "ffffffffffff007f000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          303
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "ffffffffffffffff000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          305
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "fffffffffffffe00000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          307
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 4,
+        "shape": "ffc0ff8000000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          309
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "0000000000000000000000000000000000000000f000ffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          311
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "00000000000000000000000000000000000000000000f800f800fc00fc00fc00",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          313
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "0007000f000f001f001f001f003f003f003f007f007f007f00ff00ff01ff01ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          315
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          317
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "fc00fe00fe00fe00fe00ff00ff00ff00ff80ff80ff80ffc0ffc0ffc0ffc0ffe0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          319
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe0ffc3ff87ff0ff80ff00ff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          322
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff80000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          323
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "f800ff00ff00ff00ff00ff00ffc0ffc0ffc0ffe0ffe0ffc0fe00c00000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          325
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "01ff03ff03ff03ff07ff07ff0fff0fff0fff1fff1fff1fff3fff7fff1fff07ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          329
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          331
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "ffe0ffe0fff0fff0fff0fff8fff8fff8fff8fffcfffcfffefffffffefffcfff0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          333
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          338
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          340
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000f000fe00ff80ffc0ffe0bfe0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          342
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f007f01ff03ff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+          "foot": 64
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          344
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+          "foot": 64
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          345
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbffc",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000f000fe00ff80ffc0ffe0bfe0",
+          "foot": 64
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          346
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000000000001000300030003000100000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          347
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "038003c007e007e00ff00ff01ff87ffeffffffffffffffffffffffff7ffe1ff8",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          349
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "00ff000100000000000000000000000000008000c000c000c000800000000000",
+        "front": {
+          "shape": "0000000000000000000000000000000000008000c000c000c000800000000000",
+          "foot": 16
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          351
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "ffffffff00000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          353
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "ff80c00000000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          355
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfff9fff3f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          361,
+          367,
+          370
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fefffefffffdffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          363,
+          368
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "1ff00f700738f718fe88ffc0ffe8fffcfffcfffefffefffffbfff9fffcfffc5f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          365,
+          369,
+          386
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "1ff00f700738f718fe88ffc0ffe8fffcfffcfffefffefffffbfff9fffcfffddf",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          371
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "0000000000000100119019b24db63dfc9ff97ffe3ffc1ffe3ff80ff007e00000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          373,
+          379,
+          431
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 44,
+        "shape": "0000000000000000000000000000000000000000007e007e007e007e007e007f",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          375
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          380,
+          389
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffffffffffffffffffffffffffffffff7eff3cff18ff00ff00ff00ff00ff0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          382,
+          387
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "f81ffc0efe04fe00fc00fc00f800f000f000e000c00000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          384,
+          388
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fbdfffcefff4fff8fff8fff0fbc0f3c0f3c0e3c0c3c007e01ff81ff81ff807e0",
+        "front": {
+          "shape": "f81ffc0efe04fe00fc00fc00f800f000f000e000c00000000000000000000000",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          390
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "0000007f007f007f007f00ff00ff03ff0fff1fff1fff1fff1fff1fff1fff1fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          392
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "3ffefffefffefffeffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          394
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "6000180004000300fff8ffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          396
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 28,
+        "shape": "000000000000000000000000e000fc00ff80ffe0fff0fff8fffcfff8fff0ffe0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          398
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000300070007000700070003000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          400,
+          406
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0ff00ff00ff00ff00fff3fffffffffffffffffffffffffffffffffff3fff03ff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          402,
+          409
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000100f190ffb2ffb6fffcfff9fffefffcfffefff8fff0ffe0e000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          404
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000e000fe00ff80ffe0fff0fff0fff0fff0ffe0ff80fe00e000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          407,
+          410
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "7fff7fff7fff7fff7fff7fff7fff7fff7fff007f000700000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          412
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffff07ff0000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          414
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffe00000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          416
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 12,
+        "shape": "ffc0ffc0fff0fff8fffcfffcfff8fff0ffc0fe00e00000000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          418
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0000000001c007f007f007f007f007f007f007f007f007f007f007f007f003e0",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          429
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 29,
+        "shape": "00000000000000000000000000000000000000000000007807fc0fff1fff1fff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          443,
+          452,
+          455
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 29,
+        "shape": "00000000000000000000000000000000000000000000000000000000e000f800",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          445,
+          447,
+          453,
+          456
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 13,
+        "shape": "3fff7fff7fffffffffffffffffffffffffff7fff3fff07ff00ff000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          457,
+          463
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 13,
+        "shape": "fc00fe00fe00ff00ff00ff00ff00ff00fe00fe00ff00fc000000000000000000",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          459,
+          464
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          466
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          468
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00ff00ff00ff00",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          477,
+          495
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f00ff00ff00ff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          485,
+          496
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "7fff7fffffffffffffffffff7fff7fff7fffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/frontier-village",
+        "tiles": [
+          503
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          0,
+          265
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          2
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          4,
+          51
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          6,
+          21
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          8,
+          22,
+          25
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          10,
+          13,
+          16,
+          40,
+          55,
+          58,
+          78,
+          81,
+          122,
+          124,
+          126,
+          164,
+          166,
+          168,
+          181,
+          191,
+          208,
+          230,
+          231,
+          254,
+          256,
+          288,
+          301,
+          302,
+          305,
+          349,
+          352
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          19,
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          26,
+          257,
+          280
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          27,
+          351
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          28
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          29,
+          31,
+          33,
+          35,
+          47,
+          48,
+          49,
+          50,
+          70,
+          94,
+          135,
+          161,
+          249,
+          266,
+          267,
+          278,
+          279,
+          297,
+          298,
+          299,
+          323,
+          327,
+          331,
+          356,
+          358,
+          359
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          36,
+          334
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          38,
+          45,
+          332,
+          335,
+          346
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          43,
+          46,
+          333,
+          336
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          66,
+          69,
+          330
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          67
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          68,
+          97,
+          117,
+          329,
+          347
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff00ff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          71
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffefffefffffffffffffffffffefffefffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          73,
+          213
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          75,
+          174,
+          262,
+          273,
+          295
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          93,
+          96,
+          321
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          95,
+          118,
+          328
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f000f00010000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          98,
+          184,
+          274,
+          283,
+          306,
+          340
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          100,
+          186,
+          220,
+          222,
+          275,
+          285,
+          308
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          102,
+          187,
+          276,
+          287,
+          309
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          114
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfff9fff8fff9fffbfff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          116
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          131
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          133
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe7ffe",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          159
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          170,
+          260,
+          269
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          172,
+          261,
+          271,
+          294
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000100010003000300070007000700070007000700030003000100000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          175,
+          200
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          177,
+          202
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffdfff8fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          179
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          196
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000008000c000c000e000e000e000e000e000e000c000c000800000000000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          203,
+          226
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          211
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00fff0fffcfffe",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          214
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          218
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ff8",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          224
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          233,
+          253
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          242,
+          258,
+          264,
+          281,
+          312,
+          319
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          243,
+          259,
+          282,
+          313,
+          320,
+          341
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          250,
+          268,
+          300,
+          324,
+          326,
+          344
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          263,
+          296,
+          311,
+          318,
+          342,
+          343
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          277,
+          310,
+          322,
+          345,
+          355
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          291
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          314,
+          350,
+          357
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          317
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          325
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f00ff00ff00ff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          337
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "frontier-isle:tileset/sunlit-meadow",
+        "tiles": [
+          339,
+          348
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          0,
+          449,
+          479
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          2
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          4,
+          11
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          6,
+          12
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          8,
+          10,
+          170
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          13,
+          390,
+          429
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          15,
+          389,
+          486
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          17,
+          19,
+          39,
+          41,
+          42,
+          43,
+          44,
+          86,
+          201,
+          202,
+          372,
+          411,
+          430,
+          433,
+          448,
+          465,
+          466,
+          469,
+          472,
+          474,
+          480,
+          481,
+          485
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          21
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          23
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          25,
+          351
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00100010001",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000100010001",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          27
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff3fffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          29
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe8000",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000080008000800080008000",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          31
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f06ff3ffc7ffe",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          33
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe3ff8",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+          "foot": 30
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0ff00f38003c007c0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          37
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          45
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          46,
+          83,
+          85,
+          477
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 26,
+        "shape": "000000000000000000000000000007ff07ff07ff07ff07ff07ff3fff3fff3fff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          48
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 26,
+        "shape": "6000f000fffffffffffffffffffffff8fff8fffcfffcfffcfff8ffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          50
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 9,
+        "shape": "0c001e00ffffffffffffffffffff1e000c000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          52
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 9,
+        "shape": "018103c1ffc1ffc7ffcfffcfffdf03df019f001f000f000f0007000100000000",
+        "front": {
+          "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+          "foot": 16
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          54
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff9",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000100010001",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          56
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "800080008000e000f000f000f800f800f800fffcffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          58
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000100010003000300070007000700070007000780038003800180008000",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000080008000800080008000",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          60
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          62
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000008000c000c000e000e000e000e000e000e000c000c000800000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          64
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000000000030007000f000f00070007000700070003000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          67,
+          278,
+          422
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffff7fff00000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          69,
+          280,
+          423
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000c000e000f000f000e000c000c000c000c000c000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          71,
+          281,
+          424
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          75
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          77,
+          406,
+          438
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          79,
+          439
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          82,
+          84,
+          478
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          87,
+          108,
+          145
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 10,
+        "shape": "3fff3fff3fff3fff3fff7fff7fff3fff07ff003f000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          89
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 10,
+        "shape": "fffffffffffffffffffffffffffffffffffeffc0000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          91
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 10,
+        "shape": "00000000c000c000c000e000e000c00000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          93
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          96,
+          401
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          98
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "800080008000e000f000f000f800f800f800f800f000f000e000800000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          100
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          107,
+          109,
+          146
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000000f003f007f00ff00ff01ff01ff01ff01ff07ff0fff1fff3fff3fff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          116
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000600dfc7ffeffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          118
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000e000f800fc00fe00fe00ff00ff00ff00ff00ffc0ffe0fff0fff0fff8",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          120
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "00000000000000000000000000000000000000030007000f001f001f003f003f",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          128
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "07b01ffe3fff7fff7fffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          130
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "7fff7fff7fffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          132
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          134
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "fffcfffcfffeffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          136
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "0de07ff8fffcfffefffeffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          138
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "000000000000000000000000000000000000c000e000f000f800f800fc00fc00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          140
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "0000000000000000000100010003000300030003000f001f003f007f007f00ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          152
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "003f1eff7fffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          154
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          156,
+          158,
+          160,
+          162,
+          164
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "fc00fef0fffcfffeffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          166
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "0000000000000000000000008000800080008000e000f000f800fc00fc00fe00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          171
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "00ff00ff01ff03ff07ff07ff0fff0fff0fff07ff07ff03ff03ff01ff01ff01ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          173
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          175,
+          177,
+          179,
+          181,
+          183,
+          185,
+          187
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "fe00fe00ff00ff80ffc0ffc0ffe0ffe0ffe0ffc0ffc0ff80ff80ff00ff00ff00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          189
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          191,
+          300
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          193,
+          302,
+          392,
+          394,
+          395,
+          396
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1ffff7fffffffe7fffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          195
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          197,
+          226,
+          307,
+          309,
+          311,
+          313,
+          315,
+          317,
+          319
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00ff00ff00ff00",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          199
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "01ff01ff01ff03ff07ff07ff0fff0fff0fff1fff3fff7fff7fffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          204
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          206,
+          208,
+          210,
+          212,
+          214,
+          216,
+          218
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "ff00ff00ff00ff80ffc0ffe0ffe0fff0fff0fff0fff8fffcfffefffeffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          220
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f000f00010000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          222,
+          254,
+          325,
+          425
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3fff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          224
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          227
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ff00ff00ff00ff00ff00ff00fff0fffcfffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          229
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          230,
+          304,
+          397
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "7fff7fff3fff3fff1fff1fff1fff1fff1fff1fff0fff07ff07ff03ff01ff00cc",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          232
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          234,
+          236,
+          238,
+          240,
+          242,
+          244,
+          246
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "fffffffefffefffcfffcfff8fff8fff8fff8fff8fff8fff0ffe0ffe0ffc0ff80",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          248
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          252,
+          400
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          255,
+          259,
+          327,
+          426
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffe7ffc3ff81ff00f80010000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          257
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          260,
+          329,
+          417,
+          427
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "ffffffff7fff7fff3fff3fff1fff1fff1fff1fff1fff1fff0fff07ff07ff03ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          262
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          264,
+          266,
+          268,
+          270,
+          272
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "fffffffffffffffffffffffffffefffefffefffefffefffefffcfff8fff8fff0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          274
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "f300c00080008000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          276
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0000000000000000000000000000000000010007001f003f00ff01ff03ff07ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          282
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "01ff00cc0000000f007f03ff1fff7fffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          284
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "dfff8fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          286
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          288,
+          290,
+          292
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fffefffcffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          294
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffe04cc00000f000fe00ffc0fff8fffeffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          296
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "000000000000000000000000000000008000e000f800fc00ff00ff80ffc0ffe0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          298
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0fff0fff1fff1fff3fff3fff3fff3fff3fff3fff1fff1fff0fff0fff07ff03ff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          305
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fff0fff0fff8fff8fffcfffcfffcfffcfffcfffcfff8fff8fff0fff0ffe0ffc0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          321
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "01ff00ff003f001f000700010000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          330
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffff7fff1fff03ff007f000f00000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          332
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffff0fff007f00000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          334
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff003f",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          336
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          338
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          340
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffff0fe0000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          342
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffefff8ffc0fe00f00000000000000000000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          344
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffefffefffefffefffefffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          346
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          365,
+          388,
+          428,
+          458,
+          482
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          366,
+          456,
+          459,
+          464,
+          483
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          367,
+          450,
+          457
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          371,
+          432,
+          447,
+          468,
+          484
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          373,
+          431,
+          434,
+          467
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          376
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          382
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          384
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          386
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          391
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1fff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          402
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "800080008000e000f000f000fef0fffcfffeffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          404
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000300070007000300030001000100030007f00ffc07fe03ff03ff00ff00",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          405
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ff8",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          408
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f807fc0ffc1ffe7ffefffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          410
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          412,
+          415
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          413,
+          416
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          414
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          419
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          435,
+          436
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          437
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 36,
+        "shape": "0000000000000000000000000000000000000000000000000000000000031e0f",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          441
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 36,
+        "shape": "00000000000000000000000000000000000000000000000000000000bcc0fff0",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          443
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          451
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          452
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          453
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "000000000000000000000000000000000000000000000001000307c71ff73fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          454
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "0fff1fff3fff3fff3fff3fff3fff3fff3fff3fff3fff7fff7fff3fff3fff0fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          460
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          461
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          462
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "fe00ff00ff80ff80ffc0ffc0ffc0ffc0ffc0ffc0ffc0ffe1ffe3ffc7ffc7ff0f",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          463
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff83ffe7ffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          470
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "3fff3fff3fff1fffcfffe7ffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          471
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "03ff007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          473
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffffffffffeff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          475
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc3fe07f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/timber-woods",
+        "tiles": [
+          476
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          0,
+          2,
+          4,
+          6,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          43,
+          70,
+          85,
+          129,
+          204,
+          206,
+          222,
+          224,
+          236,
+          238,
+          240,
+          262,
+          269,
+          274,
+          276,
+          278,
+          279,
+          281,
+          283,
+          285,
+          287,
+          289,
+          290
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000000007807fc0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          23,
+          235,
+          254
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 64,
+        "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          26,
+          38
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 64,
+        "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          28,
+          39
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000f000fe00ff80ffc0ffe0bfe0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          31,
+          40
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          35,
+          173,
+          185,
+          255,
+          259
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000000001e003fe",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          41,
+          261
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000010001000300070007000f000f000f000f000f000f0007000300000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          44,
+          252,
+          264
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "fff0fffeffffffffffffffffffffffffffffffffffffffffffffffff7fff0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          46,
+          265
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000008000c000e000e000f000f000f000f000f000e000e000f000c0000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          48,
+          253,
+          266
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfff9fff3f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          50
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 48,
+        "shape": "fefffefffffdffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          52
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 48,
+        "shape": "1ff00f700738f718fe88ffc0ffe8fffcfffcfffefffefffffbfff9fffcfffc5f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          54
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "0000000000000100119019b24db63dfc9ff97ffe3ffc1ffe3ff80ff007e00000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          59,
+          78,
+          172,
+          183,
+          188,
+          257
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfff9fff3f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          62,
+          216
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fefffefffffdffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          63,
+          192,
+          217
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000000001000300070007000f000f000f000f000f00070007000f00030000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          64,
+          271
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0fff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffe0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          66,
+          272
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000080008000c000e000e000f000f000f000f000f000f000e000c00000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          68,
+          273
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          72
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffffffffffffffffffffffffffffffff7eff3cff18ff00ff00ff00ff00ff0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          74,
+          83,
+          211,
+          231
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "f81ffc0efe04fe00fc00fc00f800f000f000e000c00000000000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          76,
+          84,
+          212,
+          232
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          82,
+          230
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000300070007000700070003000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          87,
+          104,
+          227,
+          248
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0ff00ff00ff00ff00fff3fffffffffffffffffffffffffffffffffff3fff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          89,
+          105,
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000e000fe00ff80ffe0fff0fff0fff0fff0ffe0ff80fe00e000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          91,
+          106,
+          249
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0180018003c007e007e00ff00ff01ff83ffc3ffc7ffeffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          95,
+          99,
+          101
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000000000008001800180018001",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          97,
+          100
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "00000000000007e01ff83ffc7ffeffffffffffffffffffffffffffff3ff807e0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          107
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0003000300070007000f001f001f003f001f003f003f007f007f00ff01ff01ff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          109
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          111,
+          115
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "c003c003e007e007f00ff81ff81ffc3ffc1ffc3ffc3ffe7ffe7fffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          113
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "c000c000e000e000f000f800f800fc00fc00fc00fc00fe00fe00ff00ff80ff80",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          116
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          118
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 29,
+        "shape": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          121,
+          123
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 29,
+        "shape": "0000000000000000800080008000800080008000800080008000800080008000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          125
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000000000fc01fe0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          127
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "03ff07ff03ff03ff07ff07ff07ff0fff1fff1fff3fff3fff1fff1fff0fff1fff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          132
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          134,
+          136
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffc0ffc0ffc0ffc0ffe0ffe0ffe0fff0fff8fff8fffcfffcfffcfff8fff8fff8",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          138
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          140
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 13,
+        "shape": "fffffffffffffffffffffffffbfff8fff83ff807ffffffff1fff000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          143
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 13,
+        "shape": "ffffffffffffffffffffffffffefff8ffe0ff00fffffffffffff000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          145
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 13,
+        "shape": "8000800080008000800080008000800080008000c000c000c000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          147
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "3ff07ff87ff87ff87ff87ff87ff87ff87ffc7ffc7ffe7ffe7ffe3ffc1ffc0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          149
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "3fff7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f0000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          153
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          155
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffe7ff00f0000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          157
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffcfffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f0000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          159
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          174,
+          196
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          175,
+          197
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000f000fe00ff80ffc0ffe0bfe0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          176,
+          198
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000100010003000300070007000700070007000700030003000100000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          177,
+          199
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          179
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000008000c000c000e000e000e000e000e000e000c000c00086f03ffc7ffe",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          181
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          190
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "1ff00f700738f718fe88ffc0ffe8fffcfffcfffefffefffffbfff9fffcfffc5f",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          193,
+          218
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000008000c000c000e000e000e000e000e000e000c000c000800000000000",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          201
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1fff",
+        "front": {
+          "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          209
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "03c007e00ff01ff81ff83ffc3ffc3ffc3ffc7ffe7ffe7ffe7ffe3ffc1ff807e0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          250
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "00000000000007e01ff83ffc7ffeffffffffffffffffffffffffffff1ffc07e0",
+        "tileset": "frontier-isle:tileset/windy-cape",
+        "tiles": [
+          267
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          22,
+          24,
+          25,
+          27,
+          31,
+          48,
+          50,
+          83,
+          129,
+          173,
+          191,
+          229,
+          231,
+          243,
+          245,
+          247,
+          249,
+          251,
+          252,
+          254,
+          256,
+          257,
+          260,
+          261,
+          263,
+          265,
+          267,
+          269,
+          271
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          11,
+          64,
+          114,
+          201,
+          259
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 82,
+        "shape": "00ff01ff03ff03ff07ff07ff07ff07ff0fff0fff1fff1fff1fff1fff1fff1fff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          12
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 82,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 82,
+        "shape": "fff0fff8fffcfffcfffefffefffefffeffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          18
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 82,
+        "shape": "0000000000000000000000000000000000000000800080008000800080008000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          20
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000000007807fc0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          29,
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000001c007f007f007f007f007f007f007f007f007f007f007f007f003e0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          33
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 66,
+        "shape": "1fff1fff1fff0fff0fff07ff07ff03ff01ff007f003f003f003f007f007f007f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 66,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          37,
+          39
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 66,
+        "shape": "fffffffffffffffffffffffefffefffcfff8ffe0ffc0ffc0ffc0ffe0ffe0ffe0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          41
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "8000800081c007f007f007f007f007f007f007f007f007f007f007f007f003e0",
+        "front": {
+          "shape": "8000800080000000000000000000000000000000000000000000000000000000",
+          "foot": 66
+        },
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          43
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000000000001e003fe",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          45,
+          224
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000010001000300070007000f000f000f000f000f000f0007000300000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          52,
+          239
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "fff0fffeffffffffffffffffffffffffffffffffffffffffffffffff7fff0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          54,
+          240
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000008000c000e000e000f000f000f000f000f000e000e00ff07fc1ff03ff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+          "foot": 64
+        },
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          56
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 64,
+        "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          59
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000f000fe00ff80ffc0ffe0bfe0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          61,
+          190,
+          195
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "0f801fc03fe07ff07ff07ff07ff03fe03fe07ff07ff07ff03fe03fe00f800f80",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          65,
+          75
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "007f007f00ff00ff00ff00ff00ff00ff01ff01ff01ff01ff01ff01ff03ff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          67
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          69,
+          71
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 50,
+        "shape": "ffe0ffe0fff0fff0fff0fff0fff0fff0fff8fff8fff8fff8fff8fff8fffcfffc",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          73
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000000001000300070007000f000f000f000f000f00070007000f00030000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          77,
+          233
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0fff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffe0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          79,
+          235
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000080008000c000e000e000f000f000f000f000f000f000e000c00000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          81,
+          236
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfff9fff3f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          85
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fefffefffffdffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          87,
+          197,
+          205
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "1ff00f700738f718fe88ffc0ffe8fffcfffcfffefffefffffbfff9fffcfffc5f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          89,
+          198,
+          206
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "0f800f800f800f800f800f800f800f800f800f801fc01fc01ffe1ffe1ffe0000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          92
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "03ff07ff0fff1fff3fff3fff7fff7fff7fffffffffffffffffffffffffff7fff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          94
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          96,
+          98
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 34,
+        "shape": "fffcfffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          100
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "0f800f800f808f80cf80cf80ef80ff80ff80ff80ffc0ffc0fffefffefffeff00",
+        "front": {
+          "shape": "0000000000008000c000c000e000f000f800fc00fc00fe00fe00ff00ff00ff00",
+          "foot": 34
+        },
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          102
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000007000700078007f007ff07ffe7fff7ffe7ff87fc07e00",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          104
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          108,
+          210
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffffffffffffffffffffffffffffffff7eff3cff18ff00ff00ff00ff00ff0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          110,
+          211,
+          216
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "f81ffc0efe04fe00fc00fc00f800f000f000e000c00000000000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          112,
+          212,
+          217
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "7fff7fff3fff3fff1fff0fff07ff03ff01ff007f003f000f0003000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          116
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff3fff07ff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          118
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          120
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffcfff0ffc0fe00",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          122
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 18,
+        "shape": "ff00ff00ff00fe00fe00fc00fc00f800f000e000c00000010001000100010000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          124
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "78007000700070007000700070007000700070007000fc00fc00fc00fc007000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          126
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000300070007000700070003000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          131,
+          221,
+          225
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0ff00ff00ff00ff00fff3fffffffffffffffffffffffffffffffffff3fff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          133,
+          222,
+          227
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000e000fe00ff80ffe0fff0fff0fff0fff0ffe0ff80fe00e000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          135
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "00ff000300000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          141
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 2,
+        "shape": "fffffffc00000000000000000000000000000000000000000000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          143
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "0000000000000100119019b24db63dfc9ff97ffe3ffc1ffe3ff80ff007e00000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          150,
+          157,
+          238
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "00000000000007e01ff83ffc7ffeffffffffffffffffffffffffffff3ff807e0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          158,
+          248
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000000000fc01fe0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          161
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          163
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "3ff07ff87ff87ff87ff87ff87ff87ff87ffc7ffc7ffe7ffe7ffe3ffcfffcfffc",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000fffcfffc",
+          "foot": 32
+        },
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          177
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          179
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          188
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "00000000000000000000000000000000000000000001000f801ff03ff87ffc7f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          189,
+          194
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffcfffcfffcffffffffffffffffffffffffffffffffffffffffffffffff1fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000f007f01ff03ff",
+          "foot": 64
+        },
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          193
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "07ff07fd0ff80ef01cef19ff13ff17ff3fff3fff7fff7fffffffffdfff9fff3f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          196,
+          204
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "03c007e00ff01ff81ff83ffc3ffc3ffc3ffc7ffe7ffe7ffe7ffe3ffc1ff807e0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          202
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "fa3ff81f703f207f007f003f003f001f000f000f000700030000000000000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          215
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0000000000000000e000fe00ff80ffe0fff0fff0fff0fff0ffe0ff80fe00e000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          223
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "000000008000c000e000e000f000f000f000f000f000e000e000f000c0000000",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          241
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 114,
+        "shape": "0000000000000000000000000000000000000000000100030007000f001f001f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          272
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 114,
+        "shape": "000000000000000000000001001f03ff1fff7fffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          274
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 114,
+        "shape": "00000000f000f000f000f800ff80fffcffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          276
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 114,
+        "shape": "000000000000000000000000000000008000e000f800fc00fe00ff00ff80ff80",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          278
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 98,
+        "shape": "003f003f003f003f003f003f003f001f001f000f000700030003000f003f007f",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          280
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 98,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          282,
+          284
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 98,
+        "shape": "ffc0ffc0ffc0ffc0ffc0ffc0ffc0ff80ff80ff00fe00fc00fc00ff00ffc0ffe0",
+        "tileset": "frontier-isle:tileset/windy-cape-head",
+        "tiles": [
+          286
+        ]
+      }
     ]
   }
 }
