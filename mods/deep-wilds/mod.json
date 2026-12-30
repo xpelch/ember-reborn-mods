@@ -2227,6 +2227,4242 @@
           16
         ]
       }
+    ],
+    "relief": [
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          0,
+          6,
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          2,
+          92
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          4
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          7,
+          13
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          9,
+          14
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          11,
+          23
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          15,
+          21
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fffffffffffffffffffffffffffffe0ffe07fc03f801f000e000e000e000e000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          17
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fffffffffffffffffffffffffffff07fc07f803f001f000f0007000700070007",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          19
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          24,
+          30,
+          146,
+          323
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          26,
+          59,
+          121,
+          324
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          28,
+          93,
+          94,
+          270,
+          315,
+          316,
+          317,
+          320,
+          321,
+          322,
+          326,
+          327,
+          330,
+          331,
+          332,
+          333
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f07cf1ff03ff8",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+          "foot": 30
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          31
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          33
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f000f000f",
+        "front": {
+          "shape": "000000000000000000030007000f001f003f003f003f000f000f000f000f000f",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          37
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          39,
+          190
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffffffffffffffffffffffffffefffefffefffefffefffefffefffefffefffe",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          41
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "e000e00000000000000000000000000000000000000000000000000000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          43
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0007000700000000000000000000000000000000000000000000000000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          45
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffff7fff7fff7fff7fff7fff7fff7fff7fff7fff7fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          47
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff003f",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          49
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "fffefffefffffffffffffffffffefffefffcffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          51
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          55,
+          84,
+          86,
+          88
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f800f800fc00",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          57
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          60,
+          325
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          61,
+          313
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffffffffffbfff0fff8fffc",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          62
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffff7fff00000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          64
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000c000e000f000f000e000c000c000c000c000c000000000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          66
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000f000f000f000f000f000f000f000f000f00030007001f001f001f00070000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          70
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffcfffefffffffffffffffefff0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          72
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffefffefffefffefffefffefffefffefffeffffffffffffffffffff3ffe07f0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          74
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7fff7fff7fff7fff7fff7fff7fff7fff7ffffffffffffffffffffffe7ffc0fe0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          80
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "003f007f007f007f00ff00ff00ff01ff01ff01ff03ff03ff07ff07ff07ff0fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          82
+        ]
+      },
+      {
+        "kind": "thing",
+        "shape": "fc00fe00fe00fe00ff00ff00ff00ff80ff80ff80ffc0ffc0ffe0ffe0ffe0fff0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          90
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          95
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00080008000",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000080008000800080008000",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          97
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000070007000700070007000700070007000700070007",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          99
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000000000000000ffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          101
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000000000000000e000e000e000e000e000e000e000e000e000e000e000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          103
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          109,
+          230
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 47,
+        "box": [
+          0,
+          13,
+          16,
+          16
+        ],
+        "shape": "0fff0fff1fff1fff1fff3fff3fff7fff7fff7fffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          111
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 47,
+        "box": [
+          0,
+          13,
+          16,
+          16
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          113,
+          115,
+          117
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 47,
+        "box": [
+          0,
+          13,
+          16,
+          16
+        ],
+        "shape": "fff0fff0fff8fff8fff8fffcfffcfffefffefffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          119
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffff1fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          122
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          123,
+          265
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "800080008000e000f000f000f800f800f800f800f000f000e0808000004004e0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000800000004004e0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          125
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 31,
+        "shape": "ffff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          136
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          138,
+          140,
+          142
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 31,
+        "shape": "fffffff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          144
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000000000000000000000000000000010003000300030003000100000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          147
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00e801f003f007f00ff00ff83ffcffffffffffffffffffffffffffff7ffe0ff0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          149
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000000000000000000000000000008000c000c000c000c000800000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          153
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 15,
+        "box": [
+          0,
+          0,
+          16,
+          15
+        ],
+        "shape": "1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff0000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          158
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 15,
+        "box": [
+          0,
+          0,
+          16,
+          15
+        ],
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          160,
+          162,
+          164
+        ]
+      },
+      {
+        "kind": "wall",
+        "foot": 15,
+        "box": [
+          0,
+          0,
+          16,
+          15
+        ],
+        "shape": "fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff8fff80000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          166
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          170,
+          281
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "00000000000000000000000000000000000000000fff0fff1fff1fff1fff1fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          172
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0000000000000000000000000000000000000000ffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          174
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0000000000000000000000000000000000000000fff0fff0fff8fff8fff8fff8",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          176
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000100010003000300070007000700070007000700030003000100000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          184,
+          299
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          186
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "3fff3fffbfffffffffffffffffffffffffffffffffffffffffffbfff3fff3fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          188
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fffcfffcfffcfffefffefffefffefffffffffffffffffffffffffffcfffcfffc",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          192
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000000fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          199
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000000fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0fff0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          201
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          203,
+          268
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          205,
+          269
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffbfffffffffffffffffffffffffffbfff3fff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          207
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          209,
+          213
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffcfffefffefffefffe",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          211
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          222,
+          283,
+          292
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000003e003e003e0ffffffffffffffffffff83e0ffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          224
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000003e003e003e0ffffffffffffffffffff03e0ffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          226
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00003fe03fe03fe0ffffffffffffffffffff3fe0ffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          228
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          232,
+          233,
+          234,
+          249,
+          253,
+          257,
+          258,
+          271,
+          274,
+          277,
+          286,
+          289
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000e000e380e380f38",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          235
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          242
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          247
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "4f3a6f3e65be3594359c35bc35bc1db81db81ff87ffeffffffffffff7ffe0ff0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          261
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          263
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "800080008000e000f000f000f800f800f800f800f000f000e000800000000000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          266
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffffffffffdffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          282
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000008000800080008100038003c007c0",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          284
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          300
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          302
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          303
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          304,
+          328
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000030007000700030003000107e13fff7fffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          305
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3fffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          306
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e001e003c0078007000f",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          307
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          308,
+          312
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          309
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          310,
+          311
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          314
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          318
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          319
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          329
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          334
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000007fffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          336
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "0000000000000000000000000000000000000000fe00ffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          338
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/camp",
+        "tiles": [
+          340
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          0,
+          6,
+          207
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          2,
+          111
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          4
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          7,
+          15
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          9,
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          11,
+          25
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          13,
+          82
+        ]
+      },
+      {
+        "kind": "water",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          17,
+          21,
+          135,
+          136,
+          140,
+          144,
+          148,
+          152,
+          156,
+          158,
+          163,
+          167,
+          168,
+          170,
+          185,
+          186,
+          188,
+          196,
+          199,
+          203,
+          205,
+          213,
+          218,
+          222,
+          234,
+          236
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          26,
+          32,
+          155,
+          289
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          28,
+          51,
+          127,
+          288,
+          290
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          30,
+          75,
+          76,
+          77,
+          191,
+          248,
+          249,
+          280,
+          281,
+          284,
+          292,
+          293,
+          294,
+          296,
+          297,
+          298
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f07cf1ff03ff8",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+          "foot": 30
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          33
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          37,
+          50
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          40
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe03c0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          42
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000783",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000000000783",
+          "foot": 36
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          44
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 36,
+        "shape": "00000000000000000000000000000000000000000000000000000000ef30fffc",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          46
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000f00",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000000000000000f00",
+          "foot": 36
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          48
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          52,
+          291
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          54
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffffffffffbfff0fff8fffc",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          55
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffff7fff00000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          57
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000c000e000f000f000e000c000c000c000c000c000000000000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          59
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          62
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "03ff07ff0fff0fff0fff0fff0fff0fff0fff0fff0fff1fff1fff0fff0fff03ff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          64
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 20,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          66,
+          68
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 20,
+        "shape": "ff80ffc0ffe0ffe0fff0fff0fff0fff0fff0fff0fff0fff8fff8fff0fff0ffc0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          70
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000e000e380e380f38",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          72
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff0f9f3fe17ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          85
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 4,
+        "shape": "ffffffffffff1fff000000000000000000008000800080008000000000000000",
+        "front": {
+          "shape": "0000000000000000000000000000000000008000800080008000000000000000",
+          "foot": 16
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          87
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 4,
+        "shape": "ffffffffffffffc0000000000001000100010001000100000000000000000000",
+        "front": {
+          "shape": "0000000000000000000000000001000100010001000100000000000000000000",
+          "foot": 16
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          89
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff80bfe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          91
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "4f3a6f3e65be3594359c35bc35bc1db81db89ff8fffeffffffffffff7ffe0ff0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          93
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffffffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          128
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00000f803fe07ff8fffcfffcfffcfffeffffffffffffffffffff7fff3ffe07f0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          129,
+          210
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          153,
+          254
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          174
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          176,
+          227
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          178,
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffffffffffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          180
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000e00ff83ffe7fffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          181
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000008000c000e000e000f000f000f800f800",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          183
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          192
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "f800fc00fc00fc00fc00fe00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          194
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000008000800080008100038003c007c0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          211
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000e000e380e380f38",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          217
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          225
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "4f3a6f3e65be3594359c35bc35bc1db81db81ff87ffeffffffffffff7ffe0ff0",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          232
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          240
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          241,
+          295,
+          299
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          242,
+          263,
+          266,
+          270,
+          279
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          250,
+          282,
+          285
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          257
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          262
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          264,
+          268,
+          271
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          265,
+          269
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000030007000700030003000107e13fff7fffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          272
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3fffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          273
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          274
+        ]
+      },
+      {
+        "kind": "water",
+        "foot": 16,
+        "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          275
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          277
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "800080008000e000f000f000f800ffe0fffcfffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          278
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-brook",
+        "tiles": [
+          283,
+          287
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          0
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          2
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          4,
+          67
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          6,
+          12
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          8,
+          13,
+          17
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          10,
+          16,
+          18
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          14,
+          38,
+          328,
+          369
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          19,
+          45,
+          363
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          20,
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          21
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          22,
+          24,
+          26,
+          28,
+          42,
+          43,
+          44,
+          68,
+          69,
+          70,
+          88,
+          142,
+          229,
+          257,
+          349,
+          352,
+          360,
+          361,
+          362,
+          366
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          29
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          31,
+          71
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff017f038f03c007c0",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          33
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f000018003c0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          39,
+          41
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000300070007000300030001000100030007000f00070003000300000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          47,
+          322
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          49,
+          323
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          51,
+          324
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000000f003f007f00ff00ff01ff01ff01ff01ff07ff0fff1fff3fff3fff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          78
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000600dfc7ffeffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          80
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 160,
+        "shape": "00000000e000f800fc00fe00fe00ff00ff00ff00ff00ffc0ffe0fff0fff0fff8",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          82
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "00000000000000000000000000000000000000030007000f001f001f003f003f",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          94
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "07b01ffe3fff7fff7fffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          96
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "7fff7fff7fffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          98
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          100
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "fffcfffcfffeffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          102
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "0de07ff8fffcfffefffeffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          104
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 144,
+        "shape": "000000000000000000000000000000000000c000e000f000f800f800fc00fc00",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          106
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          110,
+          354,
+          370
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          111
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f6f03ffc7ffe",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          112
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "0000000000000000000100010003000300030003000f001f003f007f007f00ff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          117
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "003f1eff7fffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          119
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          121,
+          123,
+          125,
+          127,
+          129
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "fc00fef0fffcfffeffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          131
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 128,
+        "shape": "0000000000000000000000008000800080008000e000f000f800fc01fc01fe01",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          133
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          135
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000000008000800086f0bffcfffe",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          137
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          141,
+          357,
+          358,
+          367
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffbfff1fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          143
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          144,
+          172,
+          195,
+          238
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000000008000c000c000e000e000e000e000e000e000c000c000800000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          146,
+          174,
+          196,
+          279
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "00ff00ff01ff03ff07ff07ff0fff0fff0fff07ff07ff03ff03ff01ff01ff01ff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          152
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          154,
+          156,
+          158,
+          160,
+          162,
+          164,
+          166
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 112,
+        "shape": "fe01fe01ff01ff87ffcfffcfffffffffffffffdfffcfff8fff87ff01ff00ff00",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          170
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          176,
+          347,
+          356,
+          359
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "01ff01ff01ff03ff07ff07ff0fff0fff0fff1fff3fff7fff7fffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          177
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          179,
+          181,
+          183,
+          185,
+          187,
+          189,
+          191
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 96,
+        "shape": "ff00ff01ff01ff83ffc3ffe7ffe7fff7fff7fff7ffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          193
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          200
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          201
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          203
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000f003f007f00ff00ff00ff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          205
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00fff0fffcfffe",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          207,
+          255
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "7fff7fff3fff3fff1fff1fff1fff1fff1fff1fff0fff07ff07ff07ff3fff7ffe",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          209
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          211,
+          213,
+          215,
+          217,
+          219,
+          221,
+          223
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 80,
+        "shape": "fffffffefffefffcfffcfff8fff8fff8fff8fff8fff8fff0ffe0ffe0ffc0ff80",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          225
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          227,
+          334,
+          341
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          230
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          232
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff007f003f001f000f00010000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          234
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ff8",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          236,
+          277
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffdfffcfff87ff07ff03ff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          239
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          241,
+          243,
+          245,
+          247,
+          249
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 64,
+        "shape": "fffffffffffffffffffffffffffefffefffefffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          251
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "f300c000800080000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "f300c00080008000000000000000000000000000000000000000000000000000",
+          "foot": 64
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          253
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          256,
+          348
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          258,
+          353,
+          355,
+          368
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "0000000000000000000000000000000000010007001f003f00ff01ff03ff07ff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          259
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "01ff00cc0000000f007f03ff1fff7fffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          261
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "dfff8fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          263
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          265,
+          267,
+          269
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "fffefffcffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          271
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 48,
+        "shape": "ffff4cff00fff0fffeffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          273
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000008000e000f800fc00ff00ff80ffc0ffe0",
+          "foot": 48
+        },
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          275
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0fff0fff1fff1fff3fff3fff3fff3fff3fff3fff3fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          282
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          284,
+          286,
+          288,
+          290,
+          292,
+          294,
+          296
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "fff0fff0fff8fff8fffcfffcfffcfffcfffcfffcfff8fff8fff0fff0ffe0ffc0",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          298
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          300
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0001000100010007000f000f001f001f001f001f000f000f0007000100000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          302
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          304
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffbfff87ff00ff000e000800000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          306
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffff0fff007f00000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          308
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff003f",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          310
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          312
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc00",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          314
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffff0fe0000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          316
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffefff8ffc0fe00f00000000000000000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          318
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff80ff00fc00f800f00080000000000000000000000000000000000000000000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          320
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          335,
+          337,
+          342,
+          345,
+          364
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          336,
+          338,
+          343,
+          344,
+          346,
+          365
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-canopy",
+        "tiles": [
+          350,
+          351
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          0,
+          84
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          2
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          4,
+          45,
+          73
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          6,
+          14,
+          46,
+          134
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          8,
+          136
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          10,
+          15,
+          59,
+          138
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          17,
+          19
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          18,
+          183
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          20,
+          60,
+          72,
+          93
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          22,
+          40,
+          41,
+          42,
+          43,
+          44,
+          119,
+          184,
+          185,
+          186,
+          187,
+          192,
+          194,
+          197,
+          198
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          24,
+          26,
+          85,
+          193
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          27,
+          71,
+          146
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          29,
+          148
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          31,
+          39,
+          150
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          33,
+          34
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f06ff3ffc7ffe",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000000000006f03ffc7ffe",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          35
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe03c0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          37
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0000000100010003000300070007000700070007000700030003000100000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          51
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffefffefffefffefffefffefffefffefffefffefffcfffefffe3ffc0ff0",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          55
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          57
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000000000030007000f000f00070007000700070003000000000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          65
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffff7fff00000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          67
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000c000e000f000f000e000c000c000c000c000c000000000000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          69
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          97,
+          103,
+          172,
+          175,
+          178,
+          181
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          99,
+          104,
+          106,
+          170,
+          173,
+          176,
+          179,
+          182
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          101,
+          105,
+          107,
+          171,
+          177,
+          180
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          108
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          110
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000006f03ffc7ffeffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          111
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000f000fc00fe00ff00ff00ff00",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          113
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          117,
+          123,
+          189,
+          191
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          121,
+          188,
+          190
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe03fe07ff07ff83ffe3fff1fff9ffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          124
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          125
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          127
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff9fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          129
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          130
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00fe00fc00f800f00080000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          132
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff1fff9fffd",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          140
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          142
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffefffcffe07f00100000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          152
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          154
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "800080008000e000f000f000f800f800f800f800f000f000e000800000000000",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          156
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          167
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          168
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-glade",
+        "tiles": [
+          169,
+          195,
+          196
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          0
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          2,
+          211,
+          257
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          4,
+          84
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fff3fff1fff0fff1fff3fff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          6,
+          12,
+          16
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          8,
+          44,
+          165,
+          167,
+          169
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffcfff8fff0fff8fffc",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          10,
+          13,
+          17
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          18
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "fffffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          19,
+          43,
+          233
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffff7fffbfffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          20
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          21,
+          39,
+          40,
+          41,
+          42,
+          58,
+          59,
+          72,
+          73,
+          85,
+          138,
+          151,
+          152,
+          179,
+          249,
+          252,
+          255,
+          256,
+          258,
+          262,
+          263,
+          264
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          23,
+          27,
+          124,
+          259
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          25,
+          99,
+          260
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fff7fffffffffffffffffff7fff7fff3fff1fff07ff03ff007f000f00000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          28,
+          36
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe0000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          30
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfff8ffe0ffc0fe00f00000000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          32,
+          34
+        ]
+      },
+      {
+        "kind": "flat",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          35,
+          69
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffe03c0",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000000000000018003c0",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          37
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 30,
+        "shape": "000000000000000000000000000000000000000000000000000007c01ff03ff8",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          50,
+          232
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe7ffe3ffc7ffe7ffe3ffc0ff0",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          53
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffefffffffffffffffffffffffffffffffffffefffdfffbfff7ffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          56,
+          261
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          57,
+          123
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000000000030007000f000f00070007000700070003000000000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          63
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffff7fff00000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          65
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000c000e000f000f000e000c000c000c000c000c000000000000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          67
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          74,
+          153
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "fffefffefffffffffffffffffffefffefffcfffcffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          86
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000000000000100038003c007c0",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          93,
+          225
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffff1fff8fffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          100
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ff8",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          101
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "800080008000e000f000f000f800f800f800f800f000f000e000800000000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          103,
+          203
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000f003f007f00ff00ff01ff01ff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          105
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000006f03ffc7ffeffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          107,
+          134,
+          142
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000004000f000fc00fe00ff00ff00ff80ff80",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          109
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          111,
+          122,
+          238,
+          241
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000030007000700030003000107e13fff7fffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          113
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3fffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          115
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "c000e000e000e000c000c000c0008000c000e000f000e000e000c00080000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          117,
+          231
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "00000000000000000000000000000000000000000000000006f03ffc7ffeffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          125,
+          178,
+          226
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "01ff01ff01ff01ff01ff01ff01ff01ff01ff01ff00ff007f00ff00ff01ff01ff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000f003f007f00ff00ff01ff01ff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          127
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          128,
+          154,
+          157,
+          163,
+          171,
+          173,
+          189,
+          197,
+          199
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff80ff80ff80ff00ff80ff80ff80ff80ff80ff80ff3bfeffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000003be0ffffffffffffffffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          130
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000000000000000000000000fcc3fff7fffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          132
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff7fffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          136
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          140
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000006f03fff7fffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          144
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000000000000000000006f00ffc0ffe0fff4ffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          146
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000000000000000000000000000000000000c000e000f000f000f800f800",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          148
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "003f007f007f00ff01ff07ff0fff1fff3fff7fff7fffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          150,
+          251,
+          253
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "000080008000c000c000e000e000e000e000f000fc00fe00ff00ff00ff80ff80",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          156
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000f003f007f00ff01ff03ff03ff07ff0fff1fff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          159
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "00000000000000000000e000f800fe00ff80ffc0ffe0ffe0fff0fff0fff8fff8",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          161
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "0000000000000000000000000000000000000ffc3fffffffffffffffffffffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          175
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "f800f800f800f000f800f800f800f800f800f800f000e000c000800080008000",
+        "front": {
+          "shape": "0000000000000000000000000000000000000000000080008000800080008000",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          177
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3ffc",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          180,
+          186,
+          216,
+          220
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ff80ff80ff80ff00ff80ff80ff80ff80ff80ff80ff00fe00fc00f000c0000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          182,
+          218,
+          222
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "01ff01ff01ff01ff01ff01ff01ff01ff01ff01ff00ff007f003f001f00030000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          184
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000006f03ffc7ffeffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          187
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffc",
+        "front": {
+          "shape": "000000000000000000000000000000004000f000fc00fe00ff00ff00ff80ff80",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          191,
+          201
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "fffffffffffffffffffffffffffffffffffffffffffffffffc7ff00fc0000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          193
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fffffff",
+        "front": {
+          "shape": "00000000000000000000000000000000000000000000000006f03ffc7ffeffff",
+          "foot": 32
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          195
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "0001000100030003000300070007000700070007000700030003000100000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          205,
+          213,
+          219
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3ff8",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          207,
+          215
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 15,
+        "shape": "7fffffffffffffffffffffffffffffffffffffffe7ffc3ffc07f800f00000000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          209
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 32,
+        "shape": "0000000300070007000300030001000100030007000f000706f33fff7ffeffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          228
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "07e08fe3ffffffffffffffffffffffffffffffffffffffffffffffffffff1ffc",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          229
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000100010003000300030007000700070007000700078003c003e001e000f000",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          234
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fff3fff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          235
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000080008000c000c000e000e000e7e0fffcfffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          236
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          237,
+          240
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          239,
+          242
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000100010003000300030007000700070007000700070003000300070007000f",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          243
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000007e03ffc7ffeffffffffffffffffffffffff",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          244
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 16,
+        "shape": "000080008000c000c000e000e000e000e000e000e000c000c000e000e000f000",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          245
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 14,
+        "shape": "000000000000000000030007000f000f0007000700070007000300070007000f",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000000001000300070007000f",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          246
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 63,
+        "shape": "3ff83ff83ff81ff3cfe7e78ff7cfffffffffffffffffffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          247
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 31,
+        "shape": "ffff7fffffffffffffffffffffffffffffffffffffffffffdfffefffffffffff",
+        "front": {
+          "shape": "000000000000000000000000000000000000000000008000c000e000e000f000",
+          "foot": 63
+        },
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          248
+        ]
+      },
+      {
+        "kind": "thing",
+        "foot": 47,
+        "shape": "fc00fe00fe00ff00ff80ffe0fff0fff8fffcfffefffeffffffffffffffffffff",
+        "tileset": "deep-wilds:tileset/forest-hollow",
+        "tiles": [
+          250,
+          254
+        ]
+      }
     ]
   }
 }
